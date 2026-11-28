@@ -1,0 +1,41 @@
+{:id            :discord
+ :name          "Discord"
+ :author        "Paradise Chat"
+ :description   "Official Discord protocol engine."
+ :module-id     :engine-discord
+ :version       "0.1.0"
+ :deps-sym      paradise/discord-engine
+ :config-key    "discord"
+ :path          "/engine-discord.js"
+ :i18n          "./i18n-discord.edn"
+ :shadow-module {:entries    [paradise.engine.discord.core]
+                 :web-worker true
+                 :depends-on #{:engine}
+                 :exports    {init paradise.engine.discord.core/bootstrap}}
+ :copy-files    [{:from "dist/libdave.wasm"
+                  :to   "libdave.wasm"}
+                 {:from "dist/push-discord.js"
+                  :to   "push-discord.js"}
+                 {:from "dist/call-driver-discord.js"
+                  :to   "call-driver-discord.js"}
+                 {:from "dist/call-encoder-discord.js"
+                  :to   "call-encoder-discord.js"}]
+ :engine-config
+ {:login
+  {:requires-proxy true
+   :fields
+   [{:id :homeserver   :label "Server URL"                     :type :hidden   :default "https://discord.com"}
+    {:id :username     :label "Email or Phone"                 :type :text}
+    {:id :password     :label "Password"                       :type :password}
+    {:id :mfa-code     :label "2FA / Backup Code (if enabled)" :type :text}
+    {:id :token        :label "Token (Optional Direct Login)"  :type :password}
+    {:id :qr-login     :label "Log in with QR Code"            :type :action   :action-id :qr-login :platforms [:desktop]}
+    {:id :open-browser :label "Open Discord in Browser"        :type :action   :action-id :open-browser}]
+   :register {:prompt    "Need an account? "
+              :label     "Register"
+              :action-id :register}}
+  :notifications
+  {:notification-script "./push-discord.js"}
+  :calling
+  {:driver-script  "./call-driver-discord.js"
+   :encoder-script "./call-encoder-discord.js"}}}
