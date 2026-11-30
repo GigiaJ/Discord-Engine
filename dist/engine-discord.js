@@ -72941,8 +72941,8 @@ paradise.engine.discord.call.request_call_session_BANG_ = function(a2) {
           return cljs$cst$193$recur;
         }
         if (37 === m) {
-          var Rb = cljs.core.boolean$(c2), Jb = r = k;
-          Jb[2] = Rb;
+          var Sb = cljs.core.boolean$(c2), Jb = r = k;
+          Jb[2] = Sb;
           Jb[1] = 38;
           return cljs$cst$193$recur;
         }
@@ -76771,9 +76771,9 @@ paradise.engine.discord.media_previews.handle_gif_favorite_toggle = function(a2)
           return cljs$cst$193$recur;
         }
         if (30 === f) {
-          var Mb = e[2], Rb = n = e;
-          Rb[2] = Mb;
-          Rb[1] = 27;
+          var Mb = e[2], Sb = n = e;
+          Sb[2] = Mb;
+          Sb[1] = 27;
           return cljs$cst$193$recur;
         }
         if (10 === f) {
@@ -76822,8 +76822,8 @@ paradise.engine.discord.media_previews.handle_gif_favorite_toggle = function(a2)
         if (49 === f) {
           sa = e[26];
           sb = e[36];
-          var Sb = e[2], jb = Sb instanceof cljs.core.ExceptionInfo;
-          e[26] = Sb;
+          var Tb = e[2], jb = Tb instanceof cljs.core.ExceptionInfo;
+          e[26] = Tb;
           e[36] = jb;
           n = e;
           cljs.core.truth_(jb) ? n[1] = 50 : n[1] = 51;
@@ -80729,7 +80729,7 @@ paradise.engine.discord.rooms.handle_create_room = function(a2) {
         }
         if (47 === q) {
           r = p[7];
-          var Rb = cljs.core.deref(paradise.engine.discord.state._BANG_guilds), Jb = cljs.core.keys(Rb), Gb = cljs.core.first(Jb);
+          var Sb = cljs.core.deref(paradise.engine.discord.state._BANG_guilds), Jb = cljs.core.keys(Sb), Gb = cljs.core.first(Jb);
           p[7] = Gb;
           C = p;
           cljs.core.truth_(Gb) ? C[1] = 50 : C[1] = 51;
@@ -80764,8 +80764,8 @@ paradise.engine.discord.rooms.handle_create_room = function(a2) {
           return cljs$cst$193$recur;
         }
         if (11 === q) {
-          var Sb = p[2], jb = C = p;
-          jb[2] = Sb;
+          var Tb = p[2], jb = C = p;
+          jb[2] = Tb;
           jb[1] = 8;
           return cljs$cst$193$recur;
         }
@@ -80804,9 +80804,9 @@ paradise.engine.discord.rooms.handle_create_room = function(a2) {
           return cljs$cst$193$recur;
         }
         if (26 === q) {
-          var Tb = C = p;
-          Tb[2] = e;
-          Tb[1] = 27;
+          var Ub = C = p;
+          Ub[2] = e;
+          Ub[1] = 27;
           return cljs$cst$193$recur;
         }
         if (16 === q) return ra = p[30], p[30] = g, C = p, cljs.core.truth_(g) ? C[1] = 25 : C[1] = 26, cljs$cst$193$recur;
@@ -80835,9 +80835,9 @@ paradise.engine.discord.rooms.handle_create_room = function(a2) {
           return cljs$cst$193$recur;
         }
         if (52 === q) {
-          var Wb = p[2], Ub = C = p;
-          Ub[2] = Wb;
-          Ub[1] = 49;
+          var Wb = p[2], Vb = C = p;
+          Vb[2] = Wb;
+          Vb[1] = 49;
           return cljs$cst$193$recur;
         }
         if (67 === q) {
@@ -81243,8 +81243,8 @@ paradise.engine.discord.rooms.handle_join_room = function(a2) {
         }
         if (29 === k) {
           sb = f[28];
-          var Pb = cljs.core.ex_data(sb), Mb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Pb), Rb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Mb, cljs$cst$237$promise_error), Jb = q = f;
-          Jb[2] = Rb;
+          var Pb = cljs.core.ex_data(sb), Mb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Pb), Sb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Mb, cljs$cst$237$promise_error), Jb = q = f;
+          Jb[2] = Sb;
           Jb[1] = 31;
           return cljs$cst$193$recur;
         }
@@ -81280,8 +81280,8 @@ paradise.engine.discord.rooms.handle_join_room = function(a2) {
         }
         if (64 === k) {
           u = f[8];
-          var Sb = cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(u), jb = q = f;
-          jb[2] = Sb;
+          var Tb = cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(u), jb = q = f;
+          jb[2] = Tb;
           jb[1] = 65;
           return cljs$cst$193$recur;
         }
@@ -81303,7 +81303,7 @@ paradise.engine.discord.rooms.handle_join_room = function(a2) {
             "/guilds/",
             cljs.core.str.cljs$core$IFn$_invoke$arity$1(Z),
             "/members/@me"
-          ].join(""), Yb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2184$lurker], [false]), Tb = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2185$put, gc, Yb), $b = cljs.core.async.interop.p__GT_c(Tb);
+          ].join(""), Yb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2184$lurker], [false]), Ub = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2185$put, gc, Yb), $b = cljs.core.async.interop.p__GT_c(Ub);
           q = f;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(q, 28, $b);
         }
@@ -81329,8 +81329,8 @@ paradise.engine.discord.rooms.handle_join_room = function(a2) {
         }
         if (12 === k) {
           Sa = f[30];
-          var Wb = f[36], Ub = f[2], mc = Ub instanceof cljs.core.ExceptionInfo;
-          f[30] = Ub;
+          var Wb = f[36], Vb = f[2], mc = Vb instanceof cljs.core.ExceptionInfo;
+          f[30] = Vb;
           f[36] = mc;
           q = f;
           cljs.core.truth_(mc) ? q[1] = 13 : q[1] = 14;
@@ -81396,10 +81396,10 @@ paradise.engine.discord.rooms.handle_join_room = function(a2) {
         }
         if (19 === k) {
           jc = f[37];
-          var vc = cljs.core.not(c2);
-          f[37] = vc;
+          var uc = cljs.core.not(c2);
+          f[37] = uc;
           q = f;
-          q[1] = vc ? 22 : 23;
+          q[1] = uc ? 22 : 23;
           return cljs$cst$193$recur;
         }
         if (57 === k) throw Q = f[20], Q;
@@ -81606,10 +81606,10 @@ paradise.engine.discord.rooms.handle_join_room = function(a2) {
         if (37 === k) {
           Aa = f[29];
           ra = f[32];
-          var Vb = f[2], Kd = cljs.core.PersistentHashMap.fromArrays([cljs$cst$1963$all_rooms_QMARK_], [true]), qd = paradise.engine.discord.rooms.sync_room_lists_BANG_.cljs$core$IFn$_invoke$arity$1(Kd);
+          var Rb = f[2], Kd = cljs.core.PersistentHashMap.fromArrays([cljs$cst$1963$all_rooms_QMARK_], [true]), qd = paradise.engine.discord.rooms.sync_room_lists_BANG_.cljs$core$IFn$_invoke$arity$1(Kd);
           na = [cljs$cst$109$status, cljs$cst$974$room_id, cljs$cst$880$is_space_QMARK_];
           var Dd = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(Aa);
-          f[47] = Vb;
+          f[47] = Rb;
           f[48] = qd;
           f[33] = na;
           f[32] = Dd;
@@ -81766,7 +81766,7 @@ paradise.engine.discord.rooms.handle_leave_room = function(a2) {
           f = g[7];
           var H = g[2], M = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_guilds, cljs.core.dissoc, f), O = /* @__PURE__ */ (function() {
             var ib = f;
-            return function(Sb) {
+            return function(Tb) {
               return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY, cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(jb) {
                 cljs.core.nth.cljs$core$IFn$_invoke$arity$3(jb, 0, null);
                 jb = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(jb, 1, null);
@@ -81774,7 +81774,7 @@ paradise.engine.discord.rooms.handle_leave_room = function(a2) {
                   cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(jb)),
                   ib
                 );
-              }, Sb));
+              }, Tb));
             };
           })(), S = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$2(paradise.engine.discord.state._BANG_channels, O), P = paradise.engine.discord.rooms.sync_room_lists_BANG_.cljs$core$IFn$_invoke$arity$0(), T = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status, cljs$cst$974$room_id], ["success", f]);
           g[11] = H;
@@ -81904,12 +81904,12 @@ paradise.engine.discord.rooms.handle_leave_room = function(a2) {
           f = g[7];
           var Fa = g[2], Za = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_guilds, cljs.core.dissoc, xa), kb = /* @__PURE__ */ (function() {
             var ib = xa;
-            return function(Sb) {
+            return function(Tb) {
               return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY, cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(jb) {
                 cljs.core.nth.cljs$core$IFn$_invoke$arity$3(jb, 0, null);
                 jb = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(jb, 1, null);
                 return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(jb)), ib);
-              }, Sb));
+              }, Tb));
             };
           })(), fb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$2(
             paradise.engine.discord.state._BANG_channels,
@@ -81990,7 +81990,7 @@ paradise.engine.discord.rooms.handle_leave_room = function(a2) {
             Ma
           ), yb = /* @__PURE__ */ (function() {
             var ib = f;
-            return function(Sb) {
+            return function(Tb) {
               return paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2119$delete, ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(ib)].join(""));
             };
           })(), ja = promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(xb, yb), pb = cljs.core.async.interop.p__GT_c(ja);
@@ -82075,8 +82075,8 @@ paradise.engine.discord.rooms.handle_leave_room = function(a2) {
           return cljs$cst$193$recur;
         }
         if (18 === e) {
-          var Rb = g[2], Jb = n = g;
-          Jb[2] = Rb;
+          var Sb = g[2], Jb = n = g;
+          Jb[2] = Sb;
           Jb[1] = 8;
           return cljs$cst$193$recur;
         }
@@ -82504,7 +82504,7 @@ paradise.engine.discord.rooms.handle_invite_user = function(a2) {
           var qb = paradise.engine.discord.rooms.dm_peer_ids(ia), Fb = cljs.core.vec(qb), Bb = cljs.core.conj.cljs$core$IFn$_invoke$arity$2(Fb, D), Lb = cljs.core.distinct.cljs$core$IFn$_invoke$arity$1(Bb), Pb = cljs.core.vec(Lb), Mb = cljs.core.PersistentHashMap.fromArrays(
             [cljs$cst$2014$recipients],
             [Pb]
-          ), Rb = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2024$post, "/users/@me/channels", Mb), Jb = cljs.core.async.interop.p__GT_c(Rb);
+          ), Sb = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2024$post, "/users/@me/channels", Mb), Jb = cljs.core.async.interop.p__GT_c(Sb);
           r = e;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(r, 12, Jb);
         }
@@ -82539,7 +82539,7 @@ paradise.engine.discord.rooms.handle_invite_user = function(a2) {
         }
         if (26 === f) {
           Ka = e[26];
-          var ib = cljs.core.ex_data(Ka), Sb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(ib), jb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Sb, cljs$cst$237$promise_error), rb = r = e;
+          var ib = cljs.core.ex_data(Ka), Tb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(ib), jb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Tb, cljs$cst$237$promise_error), rb = r = e;
           rb[2] = jb;
           rb[1] = 28;
           return cljs$cst$193$recur;
@@ -82571,10 +82571,10 @@ paradise.engine.discord.rooms.handle_invite_user = function(a2) {
         }
         if (18 === f) {
           Y = e[16];
-          var Yb = e[2], Tb = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(Yb);
+          var Yb = e[2], Ub = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(Yb);
           e[16] = Yb;
           r = e;
-          cljs.core.truth_(Tb) ? r[1] = 19 : r[1] = 20;
+          cljs.core.truth_(Ub) ? r[1] = 19 : r[1] = 20;
           return cljs$cst$193$recur;
         }
         if (52 === f) {
@@ -82607,9 +82607,9 @@ paradise.engine.discord.rooms.handle_invite_user = function(a2) {
         if (8 === f) {
           var Wb = e[2];
           e[4] = cljs.core.rest(e[4]);
-          var Ub = r = e;
-          Ub[2] = Wb;
-          Ub[1] = 3;
+          var Vb = r = e;
+          Vb[2] = Wb;
+          Vb[1] = 3;
           return cljs$cst$193$recur;
         }
         if (49 === f) {
@@ -83266,8 +83266,8 @@ paradise.engine.discord.rooms.handle_update_room_config = function(a2) {
           var qa = /* @__PURE__ */ (function() {
             var pd = Wa;
             return function(dd) {
-              return cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([dd, pd], 0)), cljs$cst$2111$properties, function(Vb) {
-                return cljs.core.truth_(Vb) ? cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([Vb, cljs.core.select_keys(pd, new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$817$name, cljs$cst$825$description, cljs$cst$2112$icon], null))], 0)) : null;
+              return cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([dd, pd], 0)), cljs$cst$2111$properties, function(Rb) {
+                return cljs.core.truth_(Rb) ? cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([Rb, cljs.core.select_keys(pd, new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$817$name, cljs$cst$825$description, cljs$cst$2112$icon], null))], 0)) : null;
               });
             };
           })(), sb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_guilds, cljs.core.update, C, qa), Aa = paradise.engine.discord.spaces.sync_spaces_BANG_.cljs$core$IFn$_invoke$arity$0();
@@ -83370,7 +83370,7 @@ paradise.engine.discord.rooms.handle_update_room_config = function(a2) {
           return cljs$cst$193$recur;
         }
         if (6 === p) {
-          var Rb = n[33], Jb = "string" === typeof h;
+          var Sb = n[33], Jb = "string" === typeof h;
           n[33] = Jb;
           r = n;
           cljs.core.truth_(Jb) ? r[1] = 9 : r[1] = 10;
@@ -83404,7 +83404,7 @@ paradise.engine.discord.rooms.handle_update_room_config = function(a2) {
         }
         if (34 === p) {
           ja = n[29];
-          var Sb = cljs.core.ex_data(ja), jb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Sb), rb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(jb, cljs$cst$237$promise_error), Hb = r = n;
+          var Tb = cljs.core.ex_data(ja), jb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Tb), rb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(jb, cljs$cst$237$promise_error), Hb = r = n;
           Hb[2] = rb;
           Hb[1] = 36;
           return cljs$cst$193$recur;
@@ -83436,8 +83436,8 @@ paradise.engine.discord.rooms.handle_update_room_config = function(a2) {
         if (2 === p) {
           C = n[10];
           n[4] = cljs.core.cons(5, n[4]);
-          var Yb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), Tb = cljs.core.deref(paradise.engine.discord.state._BANG_guilds), $b = cljs.core.contains_QMARK_(
-            Tb,
+          var Yb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), Ub = cljs.core.deref(paradise.engine.discord.state._BANG_guilds), $b = cljs.core.contains_QMARK_(
+            Ub,
             Yb
           );
           n[10] = Yb;
@@ -83474,8 +83474,8 @@ paradise.engine.discord.rooms.handle_update_room_config = function(a2) {
         }
         if (82 === p) {
           v = n[7];
-          var Ub = n[2], mc = cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(v, cljs$cst$2231$paradise_DOT_engine_DOT_discord_DOT_rooms_SLASH_keep);
-          n[34] = Ub;
+          var Vb = n[2], mc = cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(v, cljs$cst$2231$paradise_DOT_engine_DOT_discord_DOT_rooms_SLASH_keep);
+          n[34] = Vb;
           r = n;
           r[1] = mc ? 83 : 84;
           return cljs$cst$193$recur;
@@ -83529,9 +83529,9 @@ paradise.engine.discord.rooms.handle_update_room_config = function(a2) {
           return cljs$cst$193$recur;
         }
         if (83 === p) {
-          Ub = n[34];
+          Vb = n[34];
           v = n[7];
-          var zc = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(Ub, cljs$cst$2112$icon, v), qc = r = n;
+          var zc = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(Vb, cljs$cst$2112$icon, v), qc = r = n;
           qc[2] = zc;
           qc[1] = 85;
           return cljs$cst$193$recur;
@@ -83554,7 +83554,7 @@ paradise.engine.discord.rooms.handle_update_room_config = function(a2) {
         }
         if (53 === p) {
           yb = n[28];
-          var vc = cljs.core.ex_data(yb), wc = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(vc), xc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(wc, cljs$cst$237$promise_error), oc = r = n;
+          var uc = cljs.core.ex_data(yb), wc = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(uc), xc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(wc, cljs$cst$237$promise_error), oc = r = n;
           oc[2] = xc;
           oc[1] = 55;
           return cljs$cst$193$recur;
@@ -83639,9 +83639,9 @@ paradise.engine.discord.rooms.handle_update_room_config = function(a2) {
           return cljs$cst$193$recur;
         }
         if (10 === p) {
-          Rb = n[33];
+          Sb = n[33];
           var Tc = r = n;
-          Tc[2] = Rb;
+          Tc[2] = Sb;
           Tc[1] = 11;
           return cljs$cst$193$recur;
         }
@@ -83718,9 +83718,9 @@ paradise.engine.discord.rooms.handle_update_room_config = function(a2) {
           return cljs$cst$193$recur;
         }
         if (84 === p) {
-          Ub = n[34];
+          Vb = n[34];
           var kd = r = n;
-          kd[2] = Ub;
+          kd[2] = Vb;
           kd[1] = 85;
           return cljs$cst$193$recur;
         }
@@ -84295,11 +84295,11 @@ paradise.engine.discord.rooms.handle_update_room_notifications = function(a2) {
         if (66 === k) {
           x = f[8];
           ja = f[28];
-          var Da = [cljs$cst$2169$channel_overrides], qb = [x], Fb = [cljs$cst$2127$muted], Bb = [cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(ja, cljs$cst$217$mute)], Lb = [cljs.core.PersistentHashMap.fromArrays(Fb, Bb)], Pb = [cljs.core.PersistentHashMap.fromArrays(qb, Lb)], Mb = cljs.core.PersistentHashMap.fromArrays(Da, Pb), Rb = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
+          var Da = [cljs$cst$2169$channel_overrides], qb = [x], Fb = [cljs$cst$2127$muted], Bb = [cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(ja, cljs$cst$217$mute)], Lb = [cljs.core.PersistentHashMap.fromArrays(Fb, Bb)], Pb = [cljs.core.PersistentHashMap.fromArrays(qb, Lb)], Mb = cljs.core.PersistentHashMap.fromArrays(Da, Pb), Sb = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
             cljs$cst$2094$patch,
             "/users/@me/guilds/@me/settings",
             Mb
-          ), Jb = cljs.core.async.interop.p__GT_c(Rb);
+          ), Jb = cljs.core.async.interop.p__GT_c(Sb);
           n = f;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(n, 69, Jb);
         }
@@ -84329,10 +84329,10 @@ paradise.engine.discord.rooms.handle_update_room_notifications = function(a2) {
               Qc = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(Qc, 1, null);
               return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(Qc)), Sc) ? Yc : null;
             };
-          })(), ib = cljs.core.keep.cljs$core$IFn$_invoke$arity$1(Db), Sb = cljs.core.deref(paradise.engine.discord.state._BANG_channels), jb = cljs.core.into.cljs$core$IFn$_invoke$arity$3(
+          })(), ib = cljs.core.keep.cljs$core$IFn$_invoke$arity$1(Db), Tb = cljs.core.deref(paradise.engine.discord.state._BANG_channels), jb = cljs.core.into.cljs$core$IFn$_invoke$arity$3(
             Ib,
             ib,
-            Sb
+            Tb
           ), rb = cljs.core.map_QMARK_(Cb);
           f[27] = Cb;
           f[32] = jb;
@@ -84363,9 +84363,9 @@ paradise.engine.discord.rooms.handle_update_room_notifications = function(a2) {
         if (11 === k) {
           var Yb = f[2];
           f[4] = cljs.core.rest(f[4]);
-          var Tb = n = f;
-          Tb[2] = Yb;
-          Tb[1] = 3;
+          var Ub = n = f;
+          Ub[2] = Yb;
+          Ub[1] = 3;
           return cljs$cst$193$recur;
         }
         if (9 === k) return ja = f[28], Pa = cljs.core.PersistentHashMap.EMPTY, f[22] = Pa, n = f, cljs.core.truth_(ja) ? n[1] = 12 : n[1] = 13, cljs$cst$193$recur;
@@ -84400,7 +84400,7 @@ paradise.engine.discord.rooms.handle_update_room_notifications = function(a2) {
         }
         if (53 === k) {
           Wb = f[33];
-          var Ub = ["/users/@me/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(f[2]), "/settings"].join(""), mc = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2094$patch, Ub, Wb), fc = cljs.core.async.interop.p__GT_c(mc);
+          var Vb = ["/users/@me/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(f[2]), "/settings"].join(""), mc = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2094$patch, Vb, Wb), fc = cljs.core.async.interop.p__GT_c(mc);
           n = f;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(n, 50, fc);
         }
@@ -84432,8 +84432,8 @@ paradise.engine.discord.rooms.handle_update_room_notifications = function(a2) {
           return cljs$cst$193$recur;
         }
         if (81 === k) {
-          var vc = f[2], wc = n = f;
-          wc[2] = vc;
+          var uc = f[2], wc = n = f;
+          wc[2] = uc;
           wc[1] = 68;
           return cljs$cst$193$recur;
         }
@@ -86268,6 +86268,116 @@ paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invok
   } else return null;
 };
 paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$lang$maxFixedArity = 3;
+paradise.engine.discord.timeline.fetch_single_message_BANG_ = function(a2, b2) {
+  var c2 = cljs.core.str.cljs$core$IFn$_invoke$arity$1(a2), d = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2);
+  return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.core.then.cljs$core$IFn$_invoke$arity$2(paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$1832$get, ["/channels/", c2, "/messages?around=", d, "&limit=3"].join("")), function(h) {
+    return cljs.core.some(function(l) {
+      return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
+        cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(l)),
+        d
+      ) ? l : null;
+    }, cljs.core.truth_(h) ? h : cljs.core.PersistentVector.EMPTY);
+  }), function(h) {
+    return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$1832$get, ["/channels/", c2, "/messages/", d].join("")), function(l) {
+      return null;
+    });
+  });
+};
+paradise.engine.discord.timeline.apply_own_poll_votes_BANG_ = function(a2, b2, c2) {
+  a2 = cljs.core.str.cljs$core$IFn$_invoke$arity$1(a2);
+  b2 = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2);
+  b2 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_raw_messages), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [a2, b2], null));
+  if (cljs.core.truth_(b2)) {
+    var d = cljs$cst$2132$poll.cljs$core$IFn$_invoke$arity$1(b2);
+    if (cljs.core.truth_(d)) {
+      var h = cljs.core.into.cljs$core$IFn$_invoke$arity$3(
+        cljs.core.PersistentHashSet.EMPTY,
+        cljs.core.map.cljs$core$IFn$_invoke$arity$1(function(g) {
+          return parseInt(cljs.core.str.cljs$core$IFn$_invoke$arity$1(g), 10);
+        }),
+        cljs.core.truth_(c2) ? c2 : cljs.core.PersistentVector.EMPTY
+      ), l = cljs.core.into.cljs$core$IFn$_invoke$arity$3(cljs.core.PersistentArrayMap.EMPTY, cljs.core.map.cljs$core$IFn$_invoke$arity$1(function(g) {
+        return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [parseInt(
+          cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(g)),
+          10
+        ), g], null);
+      }), cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(d, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$1426$results, cljs$cst$2296$answer_counts], null)));
+      c2 = cljs.core.distinct.cljs$core$IFn$_invoke$arity$1(cljs.core.concat.cljs$core$IFn$_invoke$arity$variadic(
+        cljs.core.map.cljs$core$IFn$_invoke$arity$2(function(g) {
+          return parseInt(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2294$answer_id.cljs$core$IFn$_invoke$arity$1(g)), 10);
+        }, cljs$cst$1238$answers.cljs$core$IFn$_invoke$arity$1(d)),
+        cljs.core.keys(l),
+        cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([h], 0)
+      ));
+      c2 = cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(function(g) {
+        var e = cljs.core.get.cljs$core$IFn$_invoke$arity$3(l, g, new cljs.core.PersistentArrayMap(null, 3, [cljs$cst$505$id, g, cljs$cst$490$count, 0, cljs$cst$2297$me_voted, false], null)), f = cljs.core.boolean$(cljs$cst$2297$me_voted.cljs$core$IFn$_invoke$arity$1(e)), k = cljs.core.contains_QMARK_(h, g), m = (function() {
+          var n = cljs$cst$490$count.cljs$core$IFn$_invoke$arity$1(e);
+          return cljs.core.truth_(n) ? n : 0;
+        })() | 0;
+        f = !f && k ? m + 1 : f && !k ? (function() {
+          var n = m - 1;
+          return 0 > n ? 0 : n;
+        })() : m;
+        return cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(e, cljs$cst$505$id, g, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$490$count, f, cljs$cst$2297$me_voted, k], 0));
+      }, c2);
+      c2 = cljs.core.assoc_in(b2, new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2132$poll, cljs$cst$1426$results, cljs$cst$2296$answer_counts], null), c2);
+      return paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(
+        a2,
+        c2,
+        new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2358$append_live_QMARK_, false], null)
+      );
+    }
+  }
+  return null;
+};
+paradise.engine.discord.timeline.apply_poll_vote_delta_BANG_ = function(a2, b2, c2, d, h) {
+  var l = cljs.core.str.cljs$core$IFn$_invoke$arity$1(a2), g = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), e = parseInt(cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2), 10);
+  a2 = (function() {
+    var p = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_session), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$1954$user, cljs$cst$505$id], null));
+    return null == p ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(p);
+  })();
+  var f = cljs.core.truth_(a2) ? cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(h), a2) : a2;
+  if (cljs.core.truth_((function() {
+    var p = cljs.core.not(isNaN(e));
+    return p ? cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_raw_messages), new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [l, g, cljs$cst$2132$poll], null)) : p;
+  })())) {
+    h = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(
+      cljs.core.deref(paradise.engine.discord.state._BANG_raw_messages),
+      new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [l, g], null)
+    );
+    a2 = cljs$cst$2132$poll.cljs$core$IFn$_invoke$arity$1(h);
+    a2 = cljs.core.into.cljs$core$IFn$_invoke$arity$3(cljs.core.PersistentArrayMap.EMPTY, cljs.core.map.cljs$core$IFn$_invoke$arity$1(function(p) {
+      return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [parseInt(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(p)), 10), p], null);
+    }), cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(
+      a2,
+      new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$1426$results, cljs$cst$2296$answer_counts], null)
+    ));
+    var k = cljs.core.get.cljs$core$IFn$_invoke$arity$3(a2, e, new cljs.core.PersistentArrayMap(null, 3, [cljs$cst$505$id, e, cljs$cst$490$count, 0, cljs$cst$2297$me_voted, false], null));
+    b2 = cljs.core.boolean$(cljs$cst$2297$me_voted.cljs$core$IFn$_invoke$arity$1(k));
+    b2 = cljs.core.truth_(f) ? cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(b2, cljs.core.boolean$(d)) : f;
+    if (cljs.core.truth_(b2)) return null;
+    var m = (function() {
+      var p = cljs$cst$490$count.cljs$core$IFn$_invoke$arity$1(k);
+      return cljs.core.truth_(p) ? p : 0;
+    })() | 0, n = cljs.core.truth_(d) ? m + 1 : (function() {
+      var p = m - 1;
+      return 0 > p ? 0 : p;
+    })();
+    b2 = (function() {
+      var p = cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(k, cljs$cst$505$id, e, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$490$count, n], 0));
+      return cljs.core.truth_(f) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(p, cljs$cst$2297$me_voted, cljs.core.boolean$(d)) : p;
+    })();
+    a2 = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(
+      a2,
+      e,
+      b2
+    );
+    a2 = cljs.core.vec(cljs.core.vals(a2));
+    h = cljs.core.assoc_in(h, new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2132$poll, cljs$cst$1426$results, cljs$cst$2296$answer_counts], null), a2);
+    return paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(l, h, new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2358$append_live_QMARK_, false], null));
+  }
+  return null;
+};
 paradise.engine.discord.timeline.remove_timeline_item_BANG_ = function(a2, b2) {
   a2 = cljs.core.str.cljs$core$IFn$_invoke$arity$1(a2);
   b2 = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2);
@@ -86717,13 +86827,13 @@ paradise.engine.discord.timeline.handle_boot_timeline = function(a2) {
             cljs$cst$236$error,
             "paradise.engine.discord.timeline",
             "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/timeline.cljs",
-            1129,
+            1189,
             13,
             cljs$cst$1917$p,
             cljs$cst$1828$auto,
             ja,
             null,
-            12,
+            2,
             null,
             null,
             null
@@ -86806,9 +86916,9 @@ paradise.engine.discord.timeline.handle_boot_timeline = function(a2) {
                 Fb
               )) : gd : gd;
             };
-          })(), Lb = cljs.core.filter.cljs$core$IFn$_invoke$arity$2(Bb, Da), Pb = cljs.core.vec(Z), Mb = cljs.core.into.cljs$core$IFn$_invoke$arity$2(Pb, Lb), Rb = m = f;
-          Rb[2] = Mb;
-          Rb[1] = 97;
+          })(), Lb = cljs.core.filter.cljs$core$IFn$_invoke$arity$2(Bb, Da), Pb = cljs.core.vec(Z), Mb = cljs.core.into.cljs$core$IFn$_invoke$arity$2(Pb, Lb), Sb = m = f;
+          Sb[2] = Mb;
+          Sb[1] = 97;
           return cljs$cst$193$recur;
         }
         if (43 === k) {
@@ -86852,10 +86962,10 @@ paradise.engine.discord.timeline.handle_boot_timeline = function(a2) {
           y = f[11];
           aa = f[26];
           Ma = f[32];
-          var ib = paradise.engine.discord.timeline.bump_timeline_gen_BANG_(y, cljs$cst$601$focused), Sb = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [
+          var ib = paradise.engine.discord.timeline.bump_timeline_gen_BANG_(y, cljs$cst$601$focused), Tb = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [
             y,
             cljs$cst$601$focused
-          ], null), jb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_timeline_slices, cljs.core.dissoc, Sb), rb = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [y, cljs$cst$601$focused], null), Hb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_timeline_arrays, cljs.core.dissoc, rb), Kb = /* @__PURE__ */ (function() {
+          ], null), jb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_timeline_slices, cljs.core.dissoc, Tb), rb = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [y, cljs$cst$601$focused], null), Hb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_timeline_arrays, cljs.core.dissoc, rb), Kb = /* @__PURE__ */ (function() {
             return function(ed) {
               var wd = cljs.core.conj, gd = wd.cljs$core$IFn$_invoke$arity$2, Cd = cljs.core.disj, Id = Cd.cljs$core$IFn$_invoke$arity$2;
               ed = cljs.core.truth_(ed) ? ed : cljs.core.PersistentHashSet.EMPTY;
@@ -86881,11 +86991,11 @@ paradise.engine.discord.timeline.handle_boot_timeline = function(a2) {
         if (103 === k) {
           aa = f[26];
           Wa = f[23];
-          var Yb = f[2], Tb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(aa, cljs$cst$602$live);
+          var Yb = f[2], Ub = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(aa, cljs$cst$602$live);
           f[41] = Yb;
-          f[23] = Tb;
+          f[23] = Ub;
           m = f;
-          m[1] = Tb ? 105 : 106;
+          m[1] = Ub ? 105 : 106;
           return cljs$cst$193$recur;
         }
         if (51 === k) {
@@ -86902,9 +87012,9 @@ paradise.engine.discord.timeline.handle_boot_timeline = function(a2) {
           return cljs$cst$193$recur;
         }
         if (34 === k) {
-          var Ub = f[43];
+          var Vb = f[43];
           Ta = f[34];
-          var mc = cljs$cst$2148$unread_count.cljs$core$IFn$_invoke$arity$1(Ub);
+          var mc = cljs$cst$2148$unread_count.cljs$core$IFn$_invoke$arity$1(Vb);
           f[34] = mc;
           m = f;
           cljs.core.truth_(mc) ? m[1] = 36 : m[1] = 37;
@@ -86964,13 +87074,13 @@ paradise.engine.discord.timeline.handle_boot_timeline = function(a2) {
           return cljs$cst$193$recur;
         }
         if (23 === k) {
-          Ub = f[43];
+          Vb = f[43];
           ac = f[42];
-          var sc = f[2], tc = cljs$cst$2146$last_message_id.cljs$core$IFn$_invoke$arity$1(sc), vc = null == tc;
+          var sc = f[2], tc = cljs$cst$2146$last_message_id.cljs$core$IFn$_invoke$arity$1(sc), uc = null == tc;
           f[43] = sc;
           f[42] = tc;
           m = f;
-          cljs.core.truth_(vc) ? m[1] = 24 : m[1] = 25;
+          cljs.core.truth_(uc) ? m[1] = 24 : m[1] = 25;
           return cljs$cst$193$recur;
         }
         if (47 === k) {
@@ -87147,9 +87257,9 @@ paradise.engine.discord.timeline.handle_boot_timeline = function(a2) {
         }
         if (98 === k) {
           ma = f[25];
-          var dd = paradise.engine.discord.timeline.sortable_msg_key(ma), Vb = m = f;
-          Vb[2] = dd;
-          Vb[1] = 100;
+          var dd = paradise.engine.discord.timeline.sortable_msg_key(ma), Rb = m = f;
+          Rb[2] = dd;
+          Rb[1] = 100;
           return cljs$cst$193$recur;
         }
         if (87 === k) {
@@ -87207,8 +87317,8 @@ paradise.engine.discord.timeline.handle_boot_timeline = function(a2) {
         }
         if (67 === k) {
           p = f[7];
-          var Ed = cljs.core.ex_data(p), Wd = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Ed), be = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Wd, cljs$cst$237$promise_error), Xd = m = f;
-          Xd[2] = be;
+          var Ed = cljs.core.ex_data(p), Wd = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Ed), ce = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Wd, cljs$cst$237$promise_error), Xd = m = f;
+          Xd[2] = ce;
           Xd[1] = 69;
           return cljs$cst$193$recur;
         }
@@ -87267,10 +87377,10 @@ paradise.engine.discord.timeline.handle_boot_timeline = function(a2) {
         }
         if (8 === k) {
           aa = f[26];
-          var Vd = f[2], ce = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(aa, cljs$cst$601$focused);
+          var Vd = f[2], de = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(aa, cljs$cst$601$focused);
           f[56] = Vd;
           m = f;
-          m[1] = ce ? 9 : 10;
+          m[1] = de ? 9 : 10;
           return cljs$cst$193$recur;
         }
         if (49 === k) {
@@ -87657,7 +87767,7 @@ paradise.engine.discord.timeline.handle_paginate_timeline = function(a2) {
             return function() {
               return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Discord timeline pagination failed:", qa], null);
             };
-          })(), Aa = new cljs.core.Delay(sb, null), Ma = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.timeline", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/timeline.cljs", 1201, 17, cljs$cst$1917$p, cljs$cst$1828$auto, Aa, null, 15, null, null, null), xb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$974$room_id, cljs$cst$109$status], ["pagination-status", r, "Idle"]), yb = paradise.engine.binding.emit_BANG_(cljs$cst$2020$discord, xb), ja = [cljs$cst$109$status, cljs$cst$257$msg], pb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(qa), Ab = cljs.core.PersistentHashMap.fromArrays(ja, [cljs$cst$236$error, pb]);
+          })(), Aa = new cljs.core.Delay(sb, null), Ma = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.timeline", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/timeline.cljs", 1261, 17, cljs$cst$1917$p, cljs$cst$1828$auto, Aa, null, 3, null, null, null), xb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$974$room_id, cljs$cst$109$status], ["pagination-status", r, "Idle"]), yb = paradise.engine.binding.emit_BANG_(cljs$cst$2020$discord, xb), ja = [cljs$cst$109$status, cljs$cst$257$msg], pb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(qa), Ab = cljs.core.PersistentHashMap.fromArrays(ja, [cljs$cst$236$error, pb]);
           f[32] = Ma;
           f[33] = yb;
           var Sa = p = f;
@@ -87770,12 +87880,12 @@ paradise.engine.discord.timeline.handle_paginate_timeline = function(a2) {
           return cljs$cst$193$recur;
         }
         if (11 === k) {
-          var Rb = f[36], Jb = p = f;
-          Jb[2] = Rb;
+          var Sb = f[36], Jb = p = f;
+          Jb[2] = Sb;
           Jb[1] = 13;
           return cljs$cst$193$recur;
         }
-        if (9 === k) return Rb = f[36], f[36] = c2, p = f, cljs.core.truth_(c2) ? p[1] = 11 : p[1] = 12, cljs$cst$193$recur;
+        if (9 === k) return Sb = f[36], f[36] = c2, p = f, cljs.core.truth_(c2) ? p[1] = 11 : p[1] = 12, cljs$cst$193$recur;
         if (5 === k) {
           Ta = f[34];
           var Gb = p = f;
@@ -87834,7 +87944,7 @@ paradise.engine.discord.timeline.handle_paginate_timeline = function(a2) {
           r = f[8];
           ia = f[25];
           f[4] = cljs.core.cons(29, f[4]);
-          var Sb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$974$room_id, cljs$cst$109$status], ["pagination-status", r, "Paginating"]), jb = paradise.engine.binding.emit_BANG_(cljs$cst$2020$discord, Sb);
+          var Tb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$974$room_id, cljs$cst$109$status], ["pagination-status", r, "Paginating"]), jb = paradise.engine.binding.emit_BANG_(cljs$cst$2020$discord, Tb);
           f[37] = jb;
           p = f;
           cljs.core.truth_(ia) ? p[1] = 30 : p[1] = 31;
@@ -87871,11 +87981,11 @@ paradise.engine.discord.timeline.handle_paginate_timeline = function(a2) {
           O = f[16];
           var Yb = clojure.string.lower_case(f[2]);
           K = cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(Yb, "forward");
-          var Tb = cljs.core.contains_QMARK_(O, cljs$cst$601$focused);
+          var Ub = cljs.core.contains_QMARK_(O, cljs$cst$601$focused);
           f[26] = Yb;
           f[14] = K;
           p = f;
-          p[1] = Tb ? 14 : 15;
+          p[1] = Ub ? 14 : 15;
           return cljs$cst$193$recur;
         }
         if (18 === k) {
@@ -87900,11 +88010,11 @@ paradise.engine.discord.timeline.handle_paginate_timeline = function(a2) {
         if (42 === k) {
           Z = f[28];
           ab = f[31];
-          var Wb = f[2], Ub = Wb instanceof cljs.core.ExceptionInfo;
+          var Wb = f[2], Vb = Wb instanceof cljs.core.ExceptionInfo;
           f[28] = Wb;
-          f[31] = Ub;
+          f[31] = Vb;
           p = f;
-          cljs.core.truth_(Ub) ? p[1] = 43 : p[1] = 44;
+          cljs.core.truth_(Vb) ? p[1] = 43 : p[1] = 44;
           return cljs$cst$193$recur;
         }
         if (37 === k) {
@@ -89897,8 +90007,8 @@ paradise.engine.discord.timeline.handle_list_threads = function(a2) {
         if (17 === k) return p = f[7], f[35] = f[2], m = f, cljs.core.truth_(p) ? m[1] = 39 : m[1] = 40, cljs$cst$193$recur;
         if (3 === k) {
           H = f[16];
-          var Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(H), Jb = m = f;
-          Jb[2] = Rb;
+          var Sb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(H), Jb = m = f;
+          Jb[2] = Sb;
           Jb[1] = 4;
           return cljs$cst$193$recur;
         }
@@ -89935,8 +90045,8 @@ paradise.engine.discord.timeline.handle_list_threads = function(a2) {
         }
         if (19 === k) {
           Ja = f[26];
-          var Db = cljs.core.ex_data(Ja), ib = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Db), Sb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(ib, cljs$cst$237$promise_error), jb = m = f;
-          jb[2] = Sb;
+          var Db = cljs.core.ex_data(Ja), ib = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Db), Tb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(ib, cljs$cst$237$promise_error), jb = m = f;
+          jb[2] = Tb;
           jb[1] = 21;
           return cljs$cst$193$recur;
         }
@@ -89978,9 +90088,9 @@ paradise.engine.discord.timeline.handle_list_threads = function(a2) {
           return cljs$cst$193$recur;
         }
         if (53 === k) {
-          var Yb = f[2], Tb = m = f;
-          Tb[2] = Yb;
-          Tb[1] = 51;
+          var Yb = f[2], Ub = m = f;
+          Ub[2] = Yb;
+          Ub[1] = 51;
           return cljs$cst$193$recur;
         }
         if (26 === k) {
@@ -90007,8 +90117,8 @@ paradise.engine.discord.timeline.handle_list_threads = function(a2) {
           Y = f[18];
           Ia = f[23];
           ea = f[28];
-          var ic = cljs.core._nth(pa, La), Wb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2021$guild_id], [Y]), Ub = paradise.engine.discord.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(ic, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([Wb], 0)), mc = Ia, fc = pa, kc = ea, nc = La + 1;
-          f[36] = Ub;
+          var ic = cljs.core._nth(pa, La), Wb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2021$guild_id], [Y]), Vb = paradise.engine.discord.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(ic, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([Wb], 0)), mc = Ia, fc = pa, kc = ea, nc = La + 1;
+          f[36] = Vb;
           f[23] = mc;
           f[27] = fc;
           f[28] = kc;
@@ -90071,9 +90181,9 @@ paradise.engine.discord.timeline.handle_list_threads = function(a2) {
         }
         if (8 === k) {
           Da = f[34];
-          var vc = m = f;
-          vc[2] = Da;
-          vc[1] = 10;
+          var uc = m = f;
+          uc[2] = Da;
+          uc[1] = 10;
           return cljs$cst$193$recur;
         }
         if (49 === k) {
@@ -90521,8 +90631,8 @@ paradise.engine.discord.timeline.handle_boot_thread = function(a2) {
         }
         if (34 === n) {
           la = m[30];
-          var Rb = paradise.engine.discord.timeline.wrap_item(la), Jb = t = m;
-          Jb[2] = Rb;
+          var Sb = paradise.engine.discord.timeline.wrap_item(la), Jb = t = m;
+          Jb[2] = Sb;
           Jb[1] = 36;
           return cljs$cst$193$recur;
         }
@@ -90566,11 +90676,11 @@ paradise.engine.discord.timeline.handle_boot_thread = function(a2) {
         }
         if (47 === n) {
           Fa = m[28];
-          var Db = m[38], ib = m[2], Sb = ib instanceof cljs.core.ExceptionInfo;
+          var Db = m[38], ib = m[2], Tb = ib instanceof cljs.core.ExceptionInfo;
           m[28] = ib;
-          m[38] = Sb;
+          m[38] = Tb;
           t = m;
-          cljs.core.truth_(Sb) ? t[1] = 48 : t[1] = 49;
+          cljs.core.truth_(Tb) ? t[1] = 48 : t[1] = 49;
           return cljs$cst$193$recur;
         }
         if (35 === n) {
@@ -90620,7 +90730,7 @@ paradise.engine.discord.timeline.handle_boot_thread = function(a2) {
           T = m[16];
           ta = m[23];
           sa = m[22];
-          var Tb = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(p), "/messages/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(q)].join(""), $b = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$1832$get, Tb), hc = /* @__PURE__ */ (function() {
+          var Ub = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(p), "/messages/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(q)].join(""), $b = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$1832$get, Ub), hc = /* @__PURE__ */ (function() {
             return function(Yc) {
               return null;
             };
@@ -90644,9 +90754,9 @@ paradise.engine.discord.timeline.handle_boot_thread = function(a2) {
         }
         if (5 === n) {
           aa = m[24];
-          var Ub = t = m;
-          Ub[2] = aa;
-          Ub[1] = 7;
+          var Vb = t = m;
+          Vb[2] = aa;
+          Vb[1] = 7;
           return cljs$cst$193$recur;
         }
         if (83 === n) {
@@ -90703,9 +90813,9 @@ paradise.engine.discord.timeline.handle_boot_thread = function(a2) {
           return cljs$cst$193$recur;
         }
         if (79 === n) {
-          var tc = m[2], vc = t = m;
-          vc[2] = tc;
-          vc[1] = 69;
+          var tc = m[2], uc = t = m;
+          uc[2] = tc;
+          uc[1] = 69;
           return cljs$cst$193$recur;
         }
         if (38 === n) {
@@ -92832,9 +92942,9 @@ paradise.engine.discord.composer.handle_send_message = function(a2) {
           return cljs$cst$193$recur;
         }
         if (17 === q) {
-          var Rb = r = p;
-          Rb[2] = null;
-          Rb[1] = 19;
+          var Sb = r = p;
+          Sb[2] = null;
+          Sb[1] = 19;
           return cljs$cst$193$recur;
         }
         if (3 === q) {
@@ -92866,9 +92976,9 @@ paradise.engine.discord.composer.handle_send_message = function(a2) {
         if (47 === q) {
           H = p[15];
           N = p[14];
-          var ib = paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$2(H, N), Sb = r = p;
-          Sb[2] = ib;
-          Sb[1] = 49;
+          var ib = paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$2(H, N), Tb = r = p;
+          Tb[2] = ib;
+          Tb[1] = 49;
           return cljs$cst$193$recur;
         }
         if (35 === q) {
@@ -92903,8 +93013,8 @@ paradise.engine.discord.composer.handle_send_message = function(a2) {
           return cljs$cst$193$recur;
         }
         if (11 === q) {
-          var Tb = p[41], $b = r = p;
-          $b[2] = Tb;
+          var Ub = p[41], $b = r = p;
+          $b[2] = Ub;
           $b[1] = 13;
           return cljs$cst$193$recur;
         }
@@ -92938,9 +93048,9 @@ paradise.engine.discord.composer.handle_send_message = function(a2) {
         }
         if (45 === q) {
           Ba = p[30];
-          var Ub = r = p;
-          Ub[2] = Ba;
-          Ub[1] = 46;
+          var Vb = r = p;
+          Vb[2] = Ba;
+          Vb[1] = 46;
           return cljs$cst$193$recur;
         }
         if (53 === q) {
@@ -93003,13 +93113,13 @@ paradise.engine.discord.composer.handle_send_message = function(a2) {
           return cljs$cst$193$recur;
         }
         if (73 === q) {
-          var vc = p[2];
+          var uc = p[2];
           r = p;
-          cljs.core.truth_(vc) ? r[1] = 74 : r[1] = 75;
+          cljs.core.truth_(uc) ? r[1] = 74 : r[1] = 75;
           return cljs$cst$193$recur;
         }
         if (10 === q) {
-          Tb = p[41];
+          Ub = p[41];
           var wc = p[2];
           p[41] = wc;
           r = p;
@@ -93594,8 +93704,8 @@ paradise.engine.discord.composer.handle_send_thread_message = function(a2) {
           return cljs$cst$193$recur;
         }
         if (36 === u) {
-          var Rb = r[2], Jb = z = r;
-          Jb[2] = Rb;
+          var Sb = r[2], Jb = z = r;
+          Jb[2] = Sb;
           Jb[1] = 33;
           return cljs$cst$193$recur;
         }
@@ -93632,8 +93742,8 @@ paradise.engine.discord.composer.handle_send_thread_message = function(a2) {
           return cljs$cst$193$recur;
         }
         if (44 === u) {
-          var ib = r[39], Sb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(ib), jb = z = r;
-          jb[2] = Sb;
+          var ib = r[39], Tb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(ib), jb = z = r;
+          jb[2] = Tb;
           jb[1] = 45;
           return cljs$cst$193$recur;
         }
@@ -93661,9 +93771,9 @@ paradise.engine.discord.composer.handle_send_thread_message = function(a2) {
           return cljs$cst$193$recur;
         }
         if (64 === u) {
-          var Tb = r[2];
+          var Ub = r[2];
           z = r;
-          cljs.core.truth_(Tb) ? z[1] = 65 : z[1] = 66;
+          cljs.core.truth_(Ub) ? z[1] = 65 : z[1] = 66;
           return cljs$cst$193$recur;
         }
         if (51 === u) {
@@ -93679,7 +93789,7 @@ paradise.engine.discord.composer.handle_send_thread_message = function(a2) {
           ha = r[16];
           var $b = paradise.engine.discord.composer.upload_via_presigned_BANG_(v, Ya, x), hc = /* @__PURE__ */ (function() {
             var kd = Ya, pd = v, dd = x;
-            return function(Vb) {
+            return function(Rb) {
               return paradise.engine.discord.composer.upload_via_multipart_BANG_(pd, kd, dd);
             };
           })(), cc = promesa.core.catch$.cljs$core$IFn$_invoke$arity$2($b, hc), ac = z = r;
@@ -93693,7 +93803,7 @@ paradise.engine.discord.composer.handle_send_thread_message = function(a2) {
           S = r[12];
           v = r[7];
           Z = r[18];
-          var ic = new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [O, S, cljs$cst$246$thread], null), Wb = cljs.core.deref(paradise.engine.discord.state._BANG_threads), Ub = cljs.core.get.cljs$core$IFn$_invoke$arity$3(Wb, v, Z), mc = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_raw_messages, cljs.core.assoc_in, ic, Ub), fc = z = r;
+          var ic = new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [O, S, cljs$cst$246$thread], null), Wb = cljs.core.deref(paradise.engine.discord.state._BANG_threads), Vb = cljs.core.get.cljs$core$IFn$_invoke$arity$3(Wb, v, Z), mc = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_raw_messages, cljs.core.assoc_in, ic, Vb), fc = z = r;
           fc[2] = mc;
           fc[1] = 36;
           return cljs$cst$193$recur;
@@ -93755,7 +93865,7 @@ paradise.engine.discord.composer.handle_send_thread_message = function(a2) {
         }
         if (76 === u) {
           ab = r[26];
-          var tc = cljs.core.ex_data(ab), vc = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(tc), wc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(vc, cljs$cst$237$promise_error), xc = z = r;
+          var tc = cljs.core.ex_data(ab), uc = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(tc), wc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(uc, cljs$cst$237$promise_error), xc = z = r;
           xc[2] = wc;
           xc[1] = 78;
           return cljs$cst$193$recur;
@@ -94431,7 +94541,7 @@ paradise.engine.discord.composer.handle_create_forum_thread = function(a2) {
           var Pb = m[38];
           G = m[16];
           m[4] = cljs.core.cons(5, m[4]);
-          var Mb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), Rb = cljs.core.deref(paradise.engine.discord.state._BANG_channels), Jb = cljs.core.get.cljs$core$IFn$_invoke$arity$2(Rb, Mb), Gb = cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(Jb), Nb = null == Gb;
+          var Mb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), Sb = cljs.core.deref(paradise.engine.discord.state._BANG_channels), Jb = cljs.core.get.cljs$core$IFn$_invoke$arity$2(Sb, Mb), Gb = cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(Jb), Nb = null == Gb;
           m[10] = Mb;
           m[38] = Jb;
           m[16] = Gb;
@@ -94463,9 +94573,9 @@ paradise.engine.discord.composer.handle_create_forum_thread = function(a2) {
         }
         if (35 === n) {
           X = m[20];
-          var Sb = v = m;
-          Sb[2] = X;
-          Sb[1] = 36;
+          var Tb = v = m;
+          Tb[2] = X;
+          Tb[1] = 36;
           return cljs$cst$193$recur;
         }
         if (76 === n) {
@@ -94503,9 +94613,9 @@ paradise.engine.discord.composer.handle_create_forum_thread = function(a2) {
           return cljs$cst$193$recur;
         }
         if (68 === n) {
-          var Tb = m[2];
+          var Ub = m[2];
           v = m;
-          cljs.core.truth_(Tb) ? v[1] = 69 : v[1] = 70;
+          cljs.core.truth_(Ub) ? v[1] = 69 : v[1] = 70;
           return cljs$cst$193$recur;
         }
         if (11 === n) return Bb = m[37], qa = m[2], m[33] = qa, m[37] = d, v = m, cljs.core.truth_(d) ? v[1] = 12 : v[1] = 13, cljs$cst$193$recur;
@@ -94540,11 +94650,11 @@ paradise.engine.discord.composer.handle_create_forum_thread = function(a2) {
           pa = m[30];
           ca = m[27];
           bb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(m[2]);
-          var Ub = cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(pa);
+          var Vb = cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(pa);
           m[35] = bb;
-          m[27] = Ub;
+          m[27] = Vb;
           v = m;
-          cljs.core.truth_(Ub) ? v[1] = 46 : v[1] = 47;
+          cljs.core.truth_(Vb) ? v[1] = 46 : v[1] = 47;
           return cljs$cst$193$recur;
         }
         if (53 === n) {
@@ -94616,11 +94726,11 @@ paradise.engine.discord.composer.handle_create_forum_thread = function(a2) {
         if (52 === n) {
           x = m[9];
           Y = m[19];
-          var tc = m[2], vc = tc instanceof cljs.core.ExceptionInfo;
+          var tc = m[2], uc = tc instanceof cljs.core.ExceptionInfo;
           m[9] = tc;
-          m[19] = vc;
+          m[19] = uc;
           v = m;
-          cljs.core.truth_(vc) ? v[1] = 59 : v[1] = 60;
+          cljs.core.truth_(uc) ? v[1] = 59 : v[1] = 60;
           return cljs$cst$193$recur;
         }
         if (67 === n) {
@@ -95632,10 +95742,10 @@ paradise.engine.discord.composer.handle_fetch_emotes = function(a2) {
         if (9 === f) {
           R = e[14];
           Pb = e[32];
-          var Rb = null == R;
-          e[32] = Rb;
+          var Sb = null == R;
+          e[32] = Sb;
           p = e;
-          cljs.core.truth_(Rb) ? p[1] = 11 : p[1] = 12;
+          cljs.core.truth_(Sb) ? p[1] = 11 : p[1] = 12;
           return cljs$cst$193$recur;
         }
         if (5 === f) {
@@ -95674,9 +95784,9 @@ paradise.engine.discord.composer.handle_fetch_emotes = function(a2) {
             return function(Eb) {
               return null;
             };
-          })(), ib = promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(Ib, Db), Sb = cljs.core.async.interop.p__GT_c(ib);
+          })(), ib = promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(Ib, Db), Tb = cljs.core.async.interop.p__GT_c(ib);
           p = e;
-          return cljs.core.async.impl.ioc_helpers.take_BANG_(p, 29, Sb);
+          return cljs.core.async.impl.ioc_helpers.take_BANG_(p, 29, Tb);
         }
         if (16 === f) {
           var jb = e[2], rb = p = e;
@@ -95699,11 +95809,11 @@ paradise.engine.discord.composer.handle_fetch_emotes = function(a2) {
         }
         if (10 === f) {
           ea = e[28];
-          var Tb = e[2], $b = [cljs$cst$109$status, cljs$cst$1279$packs, cljs$cst$1444$servers, cljs$cst$795$capabilities], hc = cljs.core.PersistentHashMap.fromArrays([
+          var Ub = e[2], $b = [cljs$cst$109$status, cljs$cst$1279$packs, cljs$cst$1444$servers, cljs$cst$795$capabilities], hc = cljs.core.PersistentHashMap.fromArrays([
             cljs$cst$1130$supports_packs_QMARK_,
             cljs$cst$1131$supports_usage_QMARK_,
             cljs$cst$1132$requires_server_QMARK_
-          ], [false, false, true]), cc = cljs.core.PersistentHashMap.fromArrays($b, [cljs$cst$260$success, Tb, ea, hc]), ac = p = e;
+          ], [false, false, true]), cc = cljs.core.PersistentHashMap.fromArrays($b, [cljs$cst$260$success, Ub, ea, hc]), ac = p = e;
           ac[2] = cc;
           ac[1] = 8;
           return cljs$cst$193$recur;
@@ -95712,10 +95822,10 @@ paradise.engine.discord.composer.handle_fetch_emotes = function(a2) {
           R = e[14];
           ua = e[29];
           Ga = e[30];
-          var ic = cljs.core.next(R), Wb = ua, Ub = Ga;
+          var ic = cljs.core.next(R), Wb = Ga, Vb = ua;
           Sa = ic;
-          zb = Wb;
-          db = Ub;
+          zb = Vb;
+          db = Wb;
           e[14] = Sa;
           e[29] = zb;
           e[30] = db;
@@ -96420,62 +96530,61 @@ paradise.engine.discord.composer.handle_vote_poll = function(a2) {
         }
         if (15 === k) {
           var n = f[8], p = f[9];
+          m = f[10];
           k = f[2];
-          m = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(n), "/messages/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(p)].join("");
-          m = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$1832$get, m);
-          var q = /* @__PURE__ */ (function() {
-            return function(u) {
-              return null;
-            };
-          })();
-          m = promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(m, q);
-          m = cljs.core.async.interop.p__GT_c(m);
+          m = paradise.engine.discord.timeline.apply_own_poll_votes_BANG_(n, p, m);
+          var q = paradise.engine.discord.timeline.fetch_single_message_BANG_(
+            n,
+            p
+          );
+          q = cljs.core.async.interop.p__GT_c(q);
           f[11] = k;
-          return cljs.core.async.impl.ioc_helpers.take_BANG_(f, 16, m);
+          f[12] = m;
+          return cljs.core.async.impl.ioc_helpers.take_BANG_(f, 16, q);
         }
         if (21 === k) return k = f[7], f[2] = k, f[1] = 22, cljs$cst$193$recur;
-        if (13 === k) throw k = f[12], k;
-        if (22 === k) return k = f[13], k = f[2], f[13] = k, cljs.core.truth_(k) ? f[1] = 23 : f[1] = 24, cljs$cst$193$recur;
-        if (6 === k) return k = f[14], f[2] = k, f[1] = 8, cljs$cst$193$recur;
-        if (25 === k) return m = f[2], k = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status], [cljs$cst$260$success]), f[4] = cljs.core.rest(f[4]), f[15] = m, f[2] = k, f[1] = 3, cljs$cst$193$recur;
+        if (13 === k) throw k = f[13], k;
+        if (22 === k) return k = f[14], k = f[2], f[14] = k, cljs.core.truth_(k) ? f[1] = 23 : f[1] = 24, cljs$cst$193$recur;
+        if (6 === k) return k = f[15], f[2] = k, f[1] = 8, cljs$cst$193$recur;
+        if (25 === k) return m = f[2], k = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status], [cljs$cst$260$success]), f[4] = cljs.core.rest(f[4]), f[16] = m, f[2] = k, f[1] = 3, cljs$cst$193$recur;
         if (17 === k) return k = f[7], k = cljs.core.ex_data(k), k = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(k), k = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, cljs$cst$237$promise_error), f[2] = k, f[1] = 19, cljs$cst$193$recur;
         if (3 === k) return cljs.core.async.impl.ioc_helpers.return_chan(f, f[2]);
         if (12 === k) return k = f[2], cljs.core.truth_(k) ? f[1] = 13 : f[1] = 14, cljs$cst$193$recur;
-        if (2 === k) return n = f[8], p = f[9], k = f[14], f[4] = cljs.core.cons(5, f[4]), k = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), m = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2), q = /* @__PURE__ */ (function() {
+        if (2 === k) return n = f[8], p = f[9], k = f[15], f[4] = cljs.core.cons(5, f[4]), m = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), q = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2), k = /* @__PURE__ */ (function() {
           return function(u) {
             return parseInt(cljs.core.str.cljs$core$IFn$_invoke$arity$1(u), 10);
           };
-        })(), f[8] = k, f[9] = m, f[16] = q, f[14] = d, cljs.core.truth_(d) ? f[1] = 6 : f[1] = 7, cljs$cst$193$recur;
-        if (23 === k) return n = f[8], k = f[13], m = cljs.core.PersistentHashMap.fromArrays(
-          [cljs$cst$2358$append_live_QMARK_],
-          [false]
-        ), k = paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(n, k, m), f[2] = k, f[1] = 25, cljs$cst$193$recur;
+        })(), f[8] = m, f[9] = q, f[17] = k, f[15] = d, cljs.core.truth_(d) ? f[1] = 6 : f[1] = 7, cljs$cst$193$recur;
+        if (23 === k) return n = f[8], k = f[14], m = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2358$append_live_QMARK_], [false]), k = paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(n, k, m), f[2] = k, f[1] = 25, cljs$cst$193$recur;
         if (19 === k) return k = f[2], cljs.core.truth_(k) ? f[1] = 20 : f[1] = 21, cljs$cst$193$recur;
-        if (11 === k) return k = f[17], f[2] = k, f[1] = 12, cljs$cst$193$recur;
-        if (9 === k) return k = f[12], k = f[17], m = f[2], k = m instanceof cljs.core.ExceptionInfo, f[12] = m, f[17] = k, cljs.core.truth_(k) ? f[1] = 10 : f[1] = 11, cljs$cst$193$recur;
+        if (11 === k) return k = f[18], f[2] = k, f[1] = 12, cljs$cst$193$recur;
+        if (9 === k) return k = f[13], k = f[18], m = f[2], k = m instanceof cljs.core.ExceptionInfo, f[13] = m, f[18] = k, cljs.core.truth_(k) ? f[1] = 10 : f[1] = 11, cljs$cst$193$recur;
         if (5 === k) return f[4] = cljs.core.rest(f[4]), f[5] = f[2], f[1] = 4, f[5] = null, cljs$cst$193$recur;
-        if (14 === k) return k = f[12], f[2] = k, f[1] = 15, cljs$cst$193$recur;
-        if (16 === k) return k = f[7], k = f[18], m = f[2], k = m instanceof cljs.core.ExceptionInfo, f[7] = m, f[18] = k, cljs.core.truth_(k) ? f[1] = 17 : f[1] = 18, cljs$cst$193$recur;
-        if (10 === k) return k = f[12], k = cljs.core.ex_data(k), k = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(k), k = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, cljs$cst$237$promise_error), f[2] = k, f[1] = 12, cljs$cst$193$recur;
-        if (18 === k) return k = f[18], f[2] = k, f[1] = 19, cljs$cst$193$recur;
+        if (14 === k) return k = f[13], f[2] = k, f[1] = 15, cljs$cst$193$recur;
+        if (16 === k) return k = f[7], k = f[19], m = f[2], k = m instanceof cljs.core.ExceptionInfo, f[7] = m, f[19] = k, cljs.core.truth_(k) ? f[1] = 17 : f[1] = 18, cljs$cst$193$recur;
+        if (10 === k) return k = f[13], k = cljs.core.ex_data(k), k = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(k), k = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, cljs$cst$237$promise_error), f[2] = k, f[1] = 12, cljs$cst$193$recur;
+        if (18 === k) return k = f[19], f[2] = k, f[1] = 19, cljs$cst$193$recur;
         if (8 === k) {
-          q = f[16];
+          k = f[17];
           n = f[8];
           p = f[9];
-          var r = cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(q, f[2]);
-          k = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(n), "/polls/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(p), "/answers"].join("");
+          m = f[10];
+          k = cljs.core.map.cljs$core$IFn$_invoke$arity$2(k, f[2]);
+          k = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(isNaN, k);
+          var r = cljs.core.vec(k);
+          k = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(n), "/polls/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(p), "/answers/@me"].join("");
           m = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2414$answer_ids], [r]);
           k = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2185$put, k, m);
           m = /* @__PURE__ */ (function() {
             var u = n, v = p;
             return function(t) {
-              return promesa.core.all(cljs.core.map.cljs$core$IFn$_invoke$arity$2(function(x) {
-                return paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
-                  cljs$cst$2185$put,
-                  ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(u), "/polls/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(v), "/answers/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(x), "/@me"].join(""),
-                  cljs.core.PersistentArrayMap.EMPTY
-                );
-              }, r));
+              return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
+                cljs$cst$2185$put,
+                ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(u), "/polls/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(v), "/answers"].join(""),
+                new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2414$answer_ids, r], null)
+              ), function(x) {
+                throw t;
+              });
             };
           })();
           k = promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(k, m);
@@ -96488,6 +96597,7 @@ paradise.engine.discord.composer.handle_vote_poll = function(a2) {
       return (function() {
         var f = null, k = function() {
           var n = [
+            null,
             null,
             null,
             null,
@@ -96577,47 +96687,33 @@ paradise.engine.discord.composer.handle_end_poll = function(a2) {
           return cljs$cst$193$recur;
         }
         if (15 === f) return f = e[2], cljs.core.truth_(f) ? e[1] = 16 : e[1] = 17, cljs$cst$193$recur;
-        if (21 === f) return f = e[9], e[2] = f, e[1] = 22, cljs$cst$193$recur;
+        if (21 === f) return e[2] = e[9], e[1] = 22, cljs$cst$193$recur;
         if (13 === f) return k = e[10], f = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(k), e[2] = f, e[1] = 15, cljs$cst$193$recur;
         if (22 === f) return f = e[2], cljs.core.truth_(f) ? e[1] = 23 : e[1] = 24, cljs$cst$193$recur;
-        if (6 === f) return f = e[7], f = e[11], k = e[2], f = k instanceof cljs.core.ExceptionInfo, e[7] = k, e[11] = f, cljs.core.truth_(f) ? e[1] = 7 : e[1] = 8, cljs$cst$193$recur;
+        if (6 === f) return k = e[2], f = k instanceof cljs.core.ExceptionInfo, e[7] = k, e[11] = f, cljs.core.truth_(f) ? e[1] = 7 : e[1] = 8, cljs$cst$193$recur;
         if (28 === f) return e[2] = e[2], e[1] = 18, cljs$cst$193$recur;
-        if (25 === f) return k = e[12], f = e[2], e[12] = f, cljs.core.truth_(f) ? e[1] = 26 : e[1] = 27, cljs$cst$193$recur;
-        if (17 === f) {
-          f = e[13];
-          var m = e[14];
-          k = e[10];
-          f = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(f), "/messages/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(m)].join("");
-          f = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$1832$get, f);
-          k = /* @__PURE__ */ (function() {
-            return function(n) {
-              return null;
-            };
-          })();
-          f = promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(f, k);
-          f = cljs.core.async.interop.p__GT_c(f);
-          return cljs.core.async.impl.ioc_helpers.take_BANG_(e, 19, f);
-        }
+        if (25 === f) return f = e[2], e[12] = f, cljs.core.truth_(f) ? e[1] = 26 : e[1] = 27, cljs$cst$193$recur;
+        if (17 === f) return f = e[13], f = paradise.engine.discord.timeline.fetch_single_message_BANG_(f, e[14]), f = cljs.core.async.interop.p__GT_c(f), cljs.core.async.impl.ioc_helpers.take_BANG_(e, 19, f);
         if (3 === f) return cljs.core.async.impl.ioc_helpers.return_chan(e, e[2]);
-        if (12 === f) return k = e[10], f = e[15], f = e[2], k = cljs.core.map_QMARK_(f), e[10] = f, e[15] = k, e[1] = k ? 13 : 14, cljs$cst$193$recur;
-        if (2 === f) return f = e[13], m = e[14], e[4] = cljs.core.cons(5, e[4]), f = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), k = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2), m = [
-          "/channels/",
-          cljs.core.str.cljs$core$IFn$_invoke$arity$1(f),
-          "/polls/",
-          cljs.core.str.cljs$core$IFn$_invoke$arity$1(k),
-          "/expire"
-        ].join(""), m = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2024$post, m, cljs.core.PersistentHashMap.EMPTY), m = cljs.core.async.interop.p__GT_c(m), e[13] = f, e[14] = k, cljs.core.async.impl.ioc_helpers.take_BANG_(e, 6, m);
+        if (12 === f) return f = e[2], k = cljs.core.map_QMARK_(f), e[10] = f, e[15] = k, e[1] = k ? 13 : 14, cljs$cst$193$recur;
+        if (2 === f) {
+          e[4] = cljs.core.cons(5, e[4]);
+          f = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2);
+          k = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2);
+          var m = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(f), "/polls/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(k), "/expire"].join("");
+          m = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2024$post, m, cljs.core.PersistentHashMap.EMPTY);
+          m = cljs.core.async.interop.p__GT_c(m);
+          e[13] = f;
+          e[14] = k;
+          return cljs.core.async.impl.ioc_helpers.take_BANG_(e, 6, m);
+        }
         if (23 === f) throw f = e[8], f;
-        if (19 === f) return f = e[8], f = e[9], k = e[2], f = k instanceof cljs.core.ExceptionInfo, e[8] = k, e[9] = f, cljs.core.truth_(f) ? e[1] = 20 : e[1] = 21, cljs$cst$193$recur;
+        if (19 === f) return k = e[2], f = k instanceof cljs.core.ExceptionInfo, e[8] = k, e[9] = f, cljs.core.truth_(f) ? e[1] = 20 : e[1] = 21, cljs$cst$193$recur;
         if (11 === f) return f = e[7], e[2] = f, e[1] = 12, cljs$cst$193$recur;
         if (9 === f) return f = e[2], cljs.core.truth_(f) ? e[1] = 10 : e[1] = 11, cljs$cst$193$recur;
         if (5 === f) return e[4] = cljs.core.rest(e[4]), e[5] = e[2], e[1] = 4, e[5] = null, cljs$cst$193$recur;
         if (14 === f) return f = e[15], e[2] = f, e[1] = 15, cljs$cst$193$recur;
-        if (26 === f) return f = e[13], k = e[12], m = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2358$append_live_QMARK_], [false]), f = paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(
-          f,
-          k,
-          m
-        ), e[2] = f, e[1] = 28, cljs$cst$193$recur;
+        if (26 === f) return f = e[13], k = e[12], m = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2358$append_live_QMARK_], [false]), f = paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(f, k, m), e[2] = f, e[1] = 28, cljs$cst$193$recur;
         if (16 === f) return f = e[13], k = e[10], m = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2358$append_live_QMARK_], [false]), f = paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(f, k, m), e[2] = f, e[1] = 18, cljs$cst$193$recur;
         if (10 === f) throw f = e[7], f;
         return 18 === f ? (k = e[2], f = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status], [cljs$cst$260$success]), e[4] = cljs.core.rest(e[4]), e[16] = k, e[2] = f, e[1] = 3, cljs$cst$193$recur) : 8 === f ? (f = e[11], e[2] = f, e[1] = 9, cljs$cst$193$recur) : null;
@@ -97028,7 +97124,7 @@ paradise.engine.discord.composer.handle_send_voice_message = function(a2) {
           ha = q[14];
           ka = q[16];
           var gb = q[2], hb = (400 > gb ? 400 : gb) / 1e3, Oa = paradise.engine.discord.composer.encode_b64_waveform(f), Ta = cljs.core.PersistentVector.EMPTY_NODE, ra = [cljs$cst$2387$mime, cljs$cst$2130$filename, cljs$cst$315$body, cljs$cst$2390$blob, cljs$cst$1797$size], bb = new Blob([db], { type: tb }), ya = [cljs.core.PersistentHashMap.fromArrays(ra, [tb, nb, db, bb, db.byteLength])], wa = new cljs.core.PersistentVector(null, 1, 5, Ta, ya, null), na = /* @__PURE__ */ (function() {
-            var Yb = nb, Tb = Ca, $b = tb, hc = ka, cc = db;
+            var Yb = nb, Ub = Ca, $b = tb, hc = ka, cc = db;
             return function() {
               return promesa.protocols._mcat(promesa.protocols._promise(null), function(ac) {
                 return promesa.protocols._mcat(promesa.protocols._promise(paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
@@ -97040,9 +97136,9 @@ paradise.engine.discord.composer.handle_send_voice_message = function(a2) {
                     var Wb = cljs$cst$256$attachments.cljs$core$IFn$_invoke$arity$1(ic);
                     return cljs.core.truth_(Wb) ? Wb : cljs$cst$2383$files.cljs$core$IFn$_invoke$arity$1(ic);
                   })())), function(Wb) {
-                    var Ub = promesa.protocols, mc = Ub._mcat, fc = promesa.protocols, kc = fc._promise;
+                    var Vb = promesa.protocols, mc = Vb._mcat, fc = promesa.protocols, kc = fc._promise;
                     if (!cljs.core.truth_(cljs$cst$2386$upload_url.cljs$core$IFn$_invoke$arity$1(Wb))) throw Error("No presigned upload_url");
-                    return mc.call(Ub, kc.call(fc, null), function(nc) {
+                    return mc.call(Vb, kc.call(fc, null), function(nc) {
                       return promesa.protocols._mcat(promesa.protocols._promise(net.fetch.cljs$core$IFn$_invoke$arity$2(
                         cljs$cst$2386$upload_url.cljs$core$IFn$_invoke$arity$1(Wb),
                         { method: "PUT", auth: false, credentials: "omit", referrerPolicy: "no-referrer", headers: { "Content-Type": $b, "Content-Length": cljs.core.str.cljs$core$IFn$_invoke$arity$1(cc.byteLength) }, body: cc }
@@ -97053,7 +97149,7 @@ paradise.engine.discord.composer.handle_send_voice_message = function(a2) {
                           return promesa.protocols._promise(paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
                             cljs$cst$2024$post,
                             ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(hc), "/messages"].join(""),
-                            cljs.core.truth_(Tb) ? new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$2010$flags, 8192, cljs$cst$256$attachments, new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentArrayMap(null, 5, [
+                            cljs.core.truth_(Ub) ? new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$2010$flags, 8192, cljs$cst$256$attachments, new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentArrayMap(null, 5, [
                               cljs$cst$505$id,
                               "0",
                               cljs$cst$2130$filename,
@@ -97074,9 +97170,9 @@ paradise.engine.discord.composer.handle_send_voice_message = function(a2) {
               });
             };
           })(), Da = /* @__PURE__ */ (function() {
-            var Yb = nb, Tb = Ca, $b = ka;
+            var Yb = nb, Ub = Ca, $b = ka;
             return function() {
-              return cljs.core.not(Tb) ? paradise.engine.discord.composer.upload_via_multipart_BANG_(
+              return cljs.core.not(Ub) ? paradise.engine.discord.composer.upload_via_multipart_BANG_(
                 $b,
                 wa,
                 ""
@@ -97088,7 +97184,7 @@ paradise.engine.discord.composer.handle_send_voice_message = function(a2) {
                     return promesa.protocols._mcat(promesa.protocols._promise(Wb.append(
                       "payload_json",
                       JSON.stringify(cljs.core.clj__GT_js(new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$2010$flags, 8192, cljs$cst$256$attachments, new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentArrayMap(null, 4, [cljs$cst$505$id, 0, cljs$cst$2130$filename, Yb, cljs$cst$2320$duration_secs, hb, cljs$cst$2321$waveform, Oa], null)], null)], null)))
-                    )), function(Ub) {
+                    )), function(Vb) {
                       return promesa.protocols._mcat(promesa.protocols._promise(Wb.append(
                         "files[0]",
                         cljs$cst$2390$blob.cljs$core$IFn$_invoke$arity$1(cljs.core.first(wa)),
@@ -97130,8 +97226,8 @@ paradise.engine.discord.composer.handle_send_voice_message = function(a2) {
         }
         if (16 === r) {
           ja = q[23];
-          var Rb = cljs.core.first(ja), Jb = t = q;
-          Jb[2] = Rb;
+          var Sb = cljs.core.first(ja), Jb = t = q;
+          Jb[2] = Sb;
           Jb[1] = 17;
           return cljs$cst$193$recur;
         }
@@ -97169,8 +97265,8 @@ paradise.engine.discord.composer.handle_send_voice_message = function(a2) {
           return cljs$cst$193$recur;
         }
         if (42 === r) {
-          var Sb = new Uint8Array(d), jb = t = q;
-          jb[2] = Sb;
+          var Tb = new Uint8Array(d), jb = t = q;
+          jb[2] = Tb;
           jb[1] = 44;
           return cljs$cst$193$recur;
         }
@@ -98181,7 +98277,7 @@ paradise.engine.discord.composer.handle_record_emote_usage = function(a2) {
           v = l[10];
           r = l[8];
           Y = l[21];
-          var Rb = cljs.core.PersistentHashMap.EMPTY, Jb = /* @__PURE__ */ (function() {
+          var Sb = cljs.core.PersistentHashMap.EMPTY, Jb = /* @__PURE__ */ (function() {
             return function(rb) {
               cljs.core.nth.cljs$core$IFn$_invoke$arity$3(rb, 0, null);
               var Hb = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(rb, 1, null);
@@ -98194,7 +98290,7 @@ paradise.engine.discord.composer.handle_record_emote_usage = function(a2) {
                 return cljs.core.truth_(Kb) ? Kb : 0;
               })();
             };
-          })(), Gb = cljs.core.sort_by.cljs$core$IFn$_invoke$arity$2(Jb, Y), Nb = cljs.core.take.cljs$core$IFn$_invoke$arity$2(paradise.engine.discord.composer.max_discord_frequent_emotes, Gb), Ob = cljs.core.into.cljs$core$IFn$_invoke$arity$2(Rb, Nb), Ea = n = l;
+          })(), Gb = cljs.core.sort_by.cljs$core$IFn$_invoke$arity$2(Jb, Y), Nb = cljs.core.take.cljs$core$IFn$_invoke$arity$2(paradise.engine.discord.composer.max_discord_frequent_emotes, Gb), Ob = cljs.core.into.cljs$core$IFn$_invoke$arity$2(Sb, Nb), Ea = n = l;
           Ea[2] = Ob;
           Ea[1] = 54;
           return cljs$cst$193$recur;
@@ -98218,9 +98314,9 @@ paradise.engine.discord.composer.handle_record_emote_usage = function(a2) {
         }
         if (8 === g) {
           fb = l[31];
-          var Sb = n = l;
-          Sb[2] = fb;
-          Sb[1] = 9;
+          var Tb = n = l;
+          Tb[2] = fb;
+          Tb[1] = 9;
           return cljs$cst$193$recur;
         }
         if (49 === g) {
@@ -98838,9 +98934,9 @@ paradise.engine.discord.social.handle_fetch_user_mutuals = function(a2) {
           return cljs$cst$193$recur;
         }
         if (37 === e) {
-          var Rb = g[2];
+          var Sb = g[2];
           m = g;
-          cljs.core.truth_(Rb) ? m[1] = 38 : m[1] = 39;
+          cljs.core.truth_(Sb) ? m[1] = 38 : m[1] = 39;
           return cljs$cst$193$recur;
         }
         if (8 === e) {
@@ -99327,8 +99423,8 @@ paradise.engine.discord.social.handle_search_directory = function(a2) {
           return cljs.core.async.impl.ioc_helpers.return_chan(t, Mb);
         }
         if (12 === m) {
-          var Rb = k[40], Jb = t = k;
-          Jb[2] = Rb;
+          var Sb = k[40], Jb = t = k;
+          Jb[2] = Sb;
           Jb[1] = 14;
           return cljs$cst$193$recur;
         }
@@ -99374,9 +99470,9 @@ paradise.engine.discord.social.handle_search_directory = function(a2) {
         }
         if (76 === m) {
           A = k[13];
-          var Sb = t = k;
-          Sb[2] = A;
-          Sb[1] = 77;
+          var Tb = t = k;
+          Tb[2] = A;
+          Tb[1] = 77;
           return cljs$cst$193$recur;
         }
         if (19 === m) {
@@ -99403,9 +99499,9 @@ paradise.engine.discord.social.handle_search_directory = function(a2) {
           return cljs$cst$193$recur;
         }
         if (11 === m) {
-          Rb = k[40];
-          var Tb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(k[2]);
-          U = clojure.string.trim(Tb);
+          Sb = k[40];
+          var Ub = cljs.core.str.cljs$core$IFn$_invoke$arity$1(k[2]);
+          U = clojure.string.trim(Ub);
           k[22] = U;
           k[40] = d;
           t = k;
@@ -99444,9 +99540,9 @@ paradise.engine.discord.social.handle_search_directory = function(a2) {
         }
         if (45 === m) {
           Ga = k[35];
-          var Ub = t = k;
-          Ub[2] = Ga;
-          Ub[1] = 46;
+          var Vb = t = k;
+          Vb[2] = Ga;
+          Vb[1] = 46;
           return cljs$cst$193$recur;
         }
         if (53 === m) {
@@ -99517,9 +99613,9 @@ paradise.engine.discord.social.handle_search_directory = function(a2) {
           return cljs$cst$193$recur;
         }
         if (18 === m) {
-          var vc = t = k;
-          vc[2] = 0;
-          vc[1] = 20;
+          var uc = t = k;
+          uc[2] = 0;
+          uc[1] = 20;
           return cljs$cst$193$recur;
         }
         if (52 === m) {
@@ -100317,8 +100413,8 @@ paradise.engine.discord.social.handle_create_dm = function(a2) {
                 1
               ) ? (Zb = cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2(function(rc) {
                 var sc = cljs.core.str, tc = sc.cljs$core$IFn$_invoke$arity$1;
-                var vc = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(rc);
-                rc = cljs.core.truth_(vc) ? vc : rc;
+                var uc = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(rc);
+                rc = cljs.core.truth_(uc) ? uc : rc;
                 return tc.call(sc, rc);
               }, (function() {
                 var rc = cljs$cst$2014$recipients.cljs$core$IFn$_invoke$arity$1(qc);
@@ -100568,10 +100664,10 @@ paradise.engine.discord.social.handle_create_dm = function(a2) {
           var Bb = cljs.core.keep.cljs$core$IFn$_invoke$arity$2(
             Da,
             e[2]
-          ), Lb = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(na, Bb), Pb = cljs.core.distinct.cljs$core$IFn$_invoke$arity$1(Lb), Mb = cljs.core.vec(Pb), Rb = cljs.core.empty_QMARK_(Mb);
+          ), Lb = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(na, Bb), Pb = cljs.core.distinct.cljs$core$IFn$_invoke$arity$1(Lb), Mb = cljs.core.vec(Pb), Sb = cljs.core.empty_QMARK_(Mb);
           e[21] = Mb;
           q = e;
-          q[1] = Rb ? 15 : 16;
+          q[1] = Sb ? 15 : 16;
           return cljs$cst$193$recur;
         }
         if (45 === f) {
@@ -100604,9 +100700,9 @@ paradise.engine.discord.social.handle_create_dm = function(a2) {
         }
         if (38 === f) {
           $a = e[23];
-          var ib = cljs.core.str.cljs$core$IFn$_invoke$arity$1($a), Sb = q = e;
-          Sb[2] = ib;
-          Sb[1] = 39;
+          var ib = cljs.core.str.cljs$core$IFn$_invoke$arity$1($a), Tb = q = e;
+          Tb[2] = ib;
+          Tb[1] = 39;
           return cljs$cst$193$recur;
         }
         if (30 === f) {
@@ -100643,8 +100739,8 @@ paradise.engine.discord.social.handle_create_dm = function(a2) {
           return cljs$cst$193$recur;
         }
         if (67 === f) {
-          var Tb = paradise.engine.discord.rooms.ingest_dm_channel_BANG_(e[2]), $b = cljs.core.PersistentHashMap.fromArrays([cljs$cst$1963$all_rooms_QMARK_, cljs$cst$1967$force_home_QMARK_], [true, true]), hc = paradise.engine.discord.rooms.sync_room_lists_BANG_.cljs$core$IFn$_invoke$arity$1($b);
-          e[32] = Tb;
+          var Ub = paradise.engine.discord.rooms.ingest_dm_channel_BANG_(e[2]), $b = cljs.core.PersistentHashMap.fromArrays([cljs$cst$1963$all_rooms_QMARK_, cljs$cst$1967$force_home_QMARK_], [true, true]), hc = paradise.engine.discord.rooms.sync_room_lists_BANG_.cljs$core$IFn$_invoke$arity$1($b);
+          e[32] = Ub;
           var cc = q = e;
           cc[2] = hc;
           cc[1] = 61;
@@ -100675,9 +100771,9 @@ paradise.engine.discord.social.handle_create_dm = function(a2) {
           e[4] = cljs.core.rest(e[4]);
           q = e;
           q[5] = q[2];
-          var Ub = q;
-          Ub[1] = 4;
-          Ub[5] = null;
+          var Vb = q;
+          Vb[1] = 4;
+          Vb[5] = null;
           return cljs$cst$193$recur;
         }
         if (49 === f) {
@@ -101334,10 +101430,10 @@ paradise.engine.discord.social.handle_send_friend_request = function(a2) {
           return cljs$cst$193$recur;
         }
         if (23 === f) {
-          var Rb = e[2];
+          var Sb = e[2];
           e[4] = cljs.core.rest(e[4]);
           var Jb = k = e;
-          Jb[2] = Rb;
+          Jb[2] = Sb;
           Jb[1] = 3;
           return cljs$cst$193$recur;
         }
@@ -101362,8 +101458,8 @@ paradise.engine.discord.social.handle_send_friend_request = function(a2) {
           return cljs$cst$193$recur;
         }
         if (19 === f) {
-          var Sb = paradise.engine.discord.social.parse_friend_target(c2), jb = k = e;
-          jb[2] = Sb;
+          var Tb = paradise.engine.discord.social.parse_friend_target(c2), jb = k = e;
+          jb[2] = Tb;
           jb[1] = 20;
           return cljs$cst$193$recur;
         }
@@ -101386,10 +101482,10 @@ paradise.engine.discord.social.handle_send_friend_request = function(a2) {
         }
         if (11 === f) {
           pa = e[29];
-          var Yb = e[2], Tb = null == Yb;
+          var Yb = e[2], Ub = null == Yb;
           e[29] = Yb;
           k = e;
-          cljs.core.truth_(Tb) ? k[1] = 12 : k[1] = 13;
+          cljs.core.truth_(Ub) ? k[1] = 12 : k[1] = 13;
           return cljs$cst$193$recur;
         }
         if (9 === f) {
@@ -101420,9 +101516,9 @@ paradise.engine.discord.social.handle_send_friend_request = function(a2) {
           return cljs$cst$193$recur;
         }
         if (53 === f) {
-          var Ub = e[2];
+          var Vb = e[2];
           k = e;
-          cljs.core.truth_(Ub) ? k[1] = 54 : k[1] = 55;
+          cljs.core.truth_(Vb) ? k[1] = 54 : k[1] = 55;
           return cljs$cst$193$recur;
         }
         if (78 === f) throw r = e[8], r;
@@ -101483,9 +101579,9 @@ paradise.engine.discord.social.handle_send_friend_request = function(a2) {
         }
         if (18 === f) {
           Sa = e[31];
-          var tc = cljs.core.PersistentHashMap.fromArrays([cljs$cst$492$kind, cljs$cst$844$user_id], [cljs$cst$844$user_id, Sa]), vc = k = e;
-          vc[2] = tc;
-          vc[1] = 20;
+          var tc = cljs.core.PersistentHashMap.fromArrays([cljs$cst$492$kind, cljs$cst$844$user_id], [cljs$cst$844$user_id, Sa]), uc = k = e;
+          uc[2] = tc;
+          uc[1] = 20;
           return cljs$cst$193$recur;
         }
         if (52 === f) {
@@ -102157,7 +102253,7 @@ paradise.engine.discord.gateway.start_heartbeat_BANG_ = function(a2) {
           return new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Discord Gateway missed heartbeat ACK; reconnecting..."], null);
         }, null),
         null,
-        19,
+        4,
         null,
         null,
         null
@@ -102722,11 +102818,11 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         } else break;
       }
       var qb = cljs$cst$2450$user_settings.cljs$core$IFn$_invoke$arity$1(b2), Fb = cljs.core.some(function(J) {
-        return cljs.core.some(function(uc) {
+        return cljs.core.some(function(vc) {
           return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
-            cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(uc),
+            cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(vc),
             4
-          ) ? cljs$cst$259$state.cljs$core$IFn$_invoke$arity$1(uc) : null;
+          ) ? cljs$cst$259$state.cljs$core$IFn$_invoke$arity$1(vc) : null;
         }, cljs$cst$2356$activities.cljs$core$IFn$_invoke$arity$1(J));
       }, cljs$cst$2458$sessions.cljs$core$IFn$_invoke$arity$1(b2)), Bb = (function() {
         var J = cljs$cst$109$status.cljs$core$IFn$_invoke$arity$1(qb);
@@ -102743,8 +102839,8 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
       var Pb = cljs$cst$2460$merged_presences.cljs$core$IFn$_invoke$arity$1(b2);
       if (cljs.core.truth_(Pb)) {
         paradise.engine.discord.rooms.ingest_presence_entries_BANG_(cljs$cst$783$friends.cljs$core$IFn$_invoke$arity$1(Pb));
-        for (var Mb = cljs.core.seq(cljs$cst$2433$guilds.cljs$core$IFn$_invoke$arity$1(Pb)), Rb = null, Jb = 0, Gb = 0; ; ) if (Gb < Jb) {
-          var Nb = Rb.cljs$core$IIndexed$_nth$arity$2(null, Gb);
+        for (var Mb = cljs.core.seq(cljs$cst$2433$guilds.cljs$core$IFn$_invoke$arity$1(Pb)), Sb = null, Jb = 0, Gb = 0; ; ) if (Gb < Jb) {
+          var Nb = Sb.cljs$core$IIndexed$_nth$arity$2(null, Gb);
           paradise.engine.discord.rooms.ingest_presence_entries_BANG_(Nb);
           Gb += 1;
         } else {
@@ -102754,13 +102850,13 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
             if (cljs.core.chunked_seq_QMARK_(Ea)) {
               var Cb = cljs.core.chunk_first(Ea), Ib = cljs.core.chunk_rest(Ea), Db = Cb, ib = cljs.core.count(Cb);
               Mb = Ib;
-              Rb = Db;
+              Sb = Db;
               Jb = ib;
             } else {
-              var Sb = cljs.core.first(Ea);
-              paradise.engine.discord.rooms.ingest_presence_entries_BANG_(Sb);
+              var Tb = cljs.core.first(Ea);
+              paradise.engine.discord.rooms.ingest_presence_entries_BANG_(Tb);
               Mb = cljs.core.next(Ea);
-              Rb = null;
+              Sb = null;
               Jb = 0;
             }
             Gb = 0;
@@ -102793,16 +102889,16 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         } else {
           var Yb = cljs.core.seq(Hb);
           if (Yb) {
-            var Tb = Yb;
-            if (cljs.core.chunked_seq_QMARK_(Tb)) {
-              var $b = cljs.core.chunk_first(Tb), hc = cljs.core.chunk_rest(Tb), cc = $b, ac = cljs.core.count($b);
+            var Ub = Yb;
+            if (cljs.core.chunked_seq_QMARK_(Ub)) {
+              var $b = cljs.core.chunk_first(Ub), hc = cljs.core.chunk_rest(Ub), cc = $b, ac = cljs.core.count($b);
               Hb = hc;
               Kb = cc;
               ec = ac;
             } else {
-              var ic = cljs.core.first(Tb);
+              var ic = cljs.core.first(Ub);
               paradise.engine.discord.rooms.ingest_presence_entries_BANG_(ic);
-              Hb = cljs.core.next(Tb);
+              Hb = cljs.core.next(Ub);
               Kb = null;
               ec = 0;
             }
@@ -102810,8 +102906,8 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
           } else break;
         }
       }
-      for (var Wb = cljs.core.seq(cljs$cst$2433$guilds.cljs$core$IFn$_invoke$arity$1(b2)), Ub = null, mc = 0, fc = 0; ; ) if (fc < mc) {
-        var kc = Ub.cljs$core$IIndexed$_nth$arity$2(null, fc), nc = (function() {
+      for (var Wb = cljs.core.seq(cljs$cst$2433$guilds.cljs$core$IFn$_invoke$arity$1(b2)), Vb = null, mc = 0, fc = 0; ; ) if (fc < mc) {
+        var kc = Vb.cljs$core$IIndexed$_nth$arity$2(null, fc), nc = (function() {
           var J = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(kc);
           return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
         })();
@@ -102843,10 +102939,10 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
           if (zc) {
             var qc = zc;
             if (cljs.core.chunked_seq_QMARK_(qc)) {
-              var rc = cljs.core.chunk_first(qc), sc = cljs.core.chunk_rest(qc), tc = rc, vc = cljs.core.count(rc);
+              var rc = cljs.core.chunk_first(qc), sc = cljs.core.chunk_rest(qc), tc = rc, uc = cljs.core.count(rc);
               lc = sc;
               jc = tc;
-              Qb = vc;
+              Qb = uc;
             } else {
               var wc = cljs.core.first(qc), xc = (function() {
                 var J = cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(wc);
@@ -102880,7 +102976,7 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
           if (cljs.core.chunked_seq_QMARK_(Ac)) {
             var Lc = cljs.core.chunk_first(Ac), Bc = cljs.core.chunk_rest(Ac), Mc = Lc, Oc = cljs.core.count(Lc);
             Wb = Bc;
-            Ub = Mc;
+            Vb = Mc;
             mc = Oc;
           } else {
             var Cc = cljs.core.first(Ac), Dc = (function() {
@@ -102945,7 +103041,7 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
               } else break;
             }
             Wb = cljs.core.next(Ac);
-            Ub = null;
+            Vb = null;
             mc = 0;
           }
           fc = 0;
@@ -102975,9 +103071,9 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
       var ld = cljs.core.into.cljs$core$IFn$_invoke$arity$3(
         cljs.core.PersistentHashSet.EMPTY,
         cljs.core.keep.cljs$core$IFn$_invoke$arity$1(function(J) {
-          var uc = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(J, 0, null);
+          var vc = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(J, 0, null);
           J = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(J, 1, null);
-          return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(J)), ub) ? uc : null;
+          return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(J)), ub) ? vc : null;
         }),
         cljs.core.deref(paradise.engine.discord.state._BANG_channels)
       );
@@ -102989,14 +103085,14 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
       );
       cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_guild_members, cljs.core.dissoc, ub);
       cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$2(paradise.engine.discord.state._BANG_channels, function(J) {
-        return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY, cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(uc) {
-          cljs.core.nth.cljs$core$IFn$_invoke$arity$3(uc, 0, null);
-          uc = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(
-            uc,
+        return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY, cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(vc) {
+          cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vc, 0, null);
+          vc = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(
+            vc,
             1,
             null
           );
-          return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(uc)), ub);
+          return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(vc)), ub);
         }, J));
       });
       return paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$1964$dirty_room_ids, ld, cljs$cst$1965$all_spaces_QMARK_, true], null));
@@ -103023,9 +103119,9 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         var J = ub;
         return cljs.core.truth_(J) ? cljs.core.truth_(ad) ? Zc : ad : J;
       })()) ? (cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_guilds, cljs.core.update_in, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [ub, cljs$cst$1025$roles], null), function(J) {
-        return cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cljs.core.vec(cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(uc) {
+        return cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cljs.core.vec(cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(vc) {
           return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
-            cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(uc)),
+            cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(vc)),
             Zc
           );
         }, cljs.core.truth_(J) ? J : cljs.core.PersistentVector.EMPTY)), ad);
@@ -103041,9 +103137,9 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         var J = ub;
         return cljs.core.truth_(J) ? Zc : J;
       })()) ? (cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_guilds, cljs.core.update_in, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [ub, cljs$cst$1025$roles], null), function(J) {
-        return cljs.core.vec(cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(uc) {
+        return cljs.core.vec(cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(vc) {
           return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
-            cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(uc)),
+            cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(vc)),
             Zc
           );
         }, cljs.core.truth_(J) ? J : cljs.core.PersistentVector.EMPTY));
@@ -103137,7 +103233,7 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
     case "CHANNEL_UPDATE":
     case "THREAD_CREATE":
     case "THREAD_UPDATE":
-      var Vb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2));
+      var Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2));
       ub = (function() {
         var J = cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(b2);
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
@@ -103155,16 +103251,16 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         var J = qd;
         return cljs.core.truth_(J) ? cljs.core.contains_QMARK_(cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_active_timelines), qd), cljs$cst$602$live) : J;
       })()) ? paradise.engine.discord.timeline.sync_timeline_source_BANG_.cljs$core$IFn$_invoke$arity$2(qd, cljs$cst$602$live) : null;
-      if (cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [1, null, 3, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(b2))) return paradise.engine.discord.rooms.ingest_dm_channel_BANG_(b2), paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1964$dirty_room_ids, cljs.core.PersistentHashSet.createAsIfByAssoc([Vb])], null));
+      if (cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [1, null, 3, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(b2))) return paradise.engine.discord.rooms.ingest_dm_channel_BANG_(b2), paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1964$dirty_room_ids, cljs.core.PersistentHashSet.createAsIfByAssoc([Rb])], null));
       var Dd = (function() {
-        var J = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Vb, cljs$cst$2117$parent_id], null));
+        var J = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Rb, cljs$cst$2117$parent_id], null));
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
       })(), Gd = (function() {
-        var J = cljs.core.PersistentHashSet.createAsIfByAssoc([Vb]);
+        var J = cljs.core.PersistentHashSet.createAsIfByAssoc([Rb]);
         J = cljs.core.truth_(qd) ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(J, qd) : J;
         return cljs.core.truth_(Dd) ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(J, Dd) : J;
       })();
-      cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(paradise.engine.discord.state._BANG_channels, cljs.core.update, Vb, cljs.core.merge, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.truth_(ub) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(
+      cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(paradise.engine.discord.state._BANG_channels, cljs.core.update, Rb, cljs.core.merge, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.truth_(ub) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(
         b2,
         cljs$cst$2005$guild_id,
         ub
@@ -103187,9 +103283,9 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         if (sd) {
           var ud = sd;
           if (cljs.core.chunked_seq_QMARK_(ud)) {
-            var Ed = cljs.core.chunk_first(ud), Wd = cljs.core.chunk_rest(ud), be = Ed, Xd = cljs.core.count(Ed);
+            var Ed = cljs.core.chunk_first(ud), Wd = cljs.core.chunk_rest(ud), ce = Ed, Xd = cljs.core.count(Ed);
             Hd = Wd;
-            zd = be;
+            zd = ce;
             Ad = Xd;
           } else Bd = cljs.core.first(ud), paradise.engine.discord.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(Bd, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2021$guild_id, ub], null)], 0)), Hd = cljs.core.next(ud), zd = null, Ad = 0;
           xd = 0;
@@ -103197,11 +103293,11 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
       }
     case "CHANNEL_DELETE":
     case "THREAD_DELETE":
-      Vb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2));
-      var Ld = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), Vb);
+      Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2));
+      var Ld = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), Rb);
       qd = (function() {
         var J = cljs$cst$2117$parent_id.cljs$core$IFn$_invoke$arity$1(b2);
-        J = cljs.core.truth_(J) ? J : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_threads), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Vb, cljs$cst$2117$parent_id], null));
+        J = cljs.core.truth_(J) ? J : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_threads), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Rb, cljs$cst$2117$parent_id], null));
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
       })();
       ub = (function() {
@@ -103209,8 +103305,8 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         J = cljs.core.truth_(J) ? J : cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(Ld);
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
       })();
-      var Qd = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(Ld), 4) ? cljs.core.into.cljs$core$IFn$_invoke$arity$3(cljs.core.PersistentHashSet.createAsIfByAssoc([Vb]), cljs.core.keep.cljs$core$IFn$_invoke$arity$1(function(J) {
-        var uc = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(
+      var Qd = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(Ld), 4) ? cljs.core.into.cljs$core$IFn$_invoke$arity$3(cljs.core.PersistentHashSet.createAsIfByAssoc([Rb]), cljs.core.keep.cljs$core$IFn$_invoke$arity$1(function(J) {
+        var vc = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(
           J,
           0,
           null
@@ -103219,15 +103315,15 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         var rd = J.cljs$core$IFn$_invoke$arity$2;
         fd = cljs$cst$2117$parent_id.cljs$core$IFn$_invoke$arity$1(fd);
         fd = null == fd ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(fd);
-        return rd.call(J, fd, Vb) ? uc : null;
-      }), cljs.core.deref(paradise.engine.discord.state._BANG_channels)) : cljs.core.PersistentHashSet.createAsIfByAssoc([Vb]);
+        return rd.call(J, fd, Rb) ? vc : null;
+      }), cljs.core.deref(paradise.engine.discord.state._BANG_channels)) : cljs.core.PersistentHashSet.createAsIfByAssoc([Rb]);
       cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(
         paradise.engine.discord.state._BANG_threads,
         cljs.core.dissoc,
-        Vb
+        Rb
       );
-      cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_dm_channels, cljs.core.dissoc, Vb);
-      cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_channels, cljs.core.dissoc, Vb);
+      cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_dm_channels, cljs.core.dissoc, Rb);
+      cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.discord.state._BANG_channels, cljs.core.dissoc, Rb);
       cljs.core.truth_((function() {
         var J = qd;
         return cljs.core.truth_(J) ? cljs.core.contains_QMARK_(cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_active_timelines), qd), cljs$cst$602$live) : J;
@@ -103241,47 +103337,47 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
       })());
     case "CHANNEL_RECIPIENT_ADD":
     case "CHANNEL_RECIPIENT_REMOVE":
-      return Vb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), c2 = cljs$cst$1954$user.cljs$core$IFn$_invoke$arity$1(b2), Sc = (function() {
+      return Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), c2 = cljs$cst$1954$user.cljs$core$IFn$_invoke$arity$1(b2), Sc = (function() {
         var J = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(c2);
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
       })(), cljs.core.truth_(c2) && paradise.engine.discord.rooms.cache_user_BANG_(c2), cljs.core.truth_((function() {
         var J = Sc;
-        return cljs.core.truth_(J) ? cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels), Vb) : J;
+        return cljs.core.truth_(J) ? cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels), Rb) : J;
       })()) ? (cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(
         paradise.engine.discord.state._BANG_dm_channels,
         cljs.core.update,
-        Vb,
+        Rb,
         function(J) {
-          var uc = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function($d) {
+          var vc = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function($d) {
             return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1($d)), Sc);
           }, cljs$cst$2014$recipients.cljs$core$IFn$_invoke$arity$1(J)), fd = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function($d) {
             return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1($d), Sc);
           }, cljs$cst$2125$recipient_ids.cljs$core$IFn$_invoke$arity$1(J)), rd = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(a2, "CHANNEL_RECIPIENT_ADD");
-          uc = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(J, cljs$cst$2014$recipients, rd ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cljs.core.vec(uc), c2) : cljs.core.vec(uc));
-          return cljs.core.contains_QMARK_(J, cljs$cst$2125$recipient_ids) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(uc, cljs$cst$2125$recipient_ids, rd ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cljs.core.vec(fd), Sc) : cljs.core.vec(fd)) : uc;
+          vc = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(J, cljs$cst$2014$recipients, rd ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cljs.core.vec(vc), c2) : cljs.core.vec(vc));
+          return cljs.core.contains_QMARK_(J, cljs$cst$2125$recipient_ids) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(vc, cljs$cst$2125$recipient_ids, rd ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cljs.core.vec(fd), Sc) : cljs.core.vec(fd)) : vc;
         }
       ), paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(
         null,
         1,
-        [cljs$cst$1964$dirty_room_ids, cljs.core.PersistentHashSet.createAsIfByAssoc([Vb])],
+        [cljs$cst$1964$dirty_room_ids, cljs.core.PersistentHashSet.createAsIfByAssoc([Rb])],
         null
       ))) : null;
     case "CHANNEL_PINS_UPDATE":
-      return Vb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_active_timelines), Vb) ? promesa.protocols._mcat(promesa.protocols._promise(null), function(J) {
+      return Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_active_timelines), Rb) ? promesa.protocols._mcat(promesa.protocols._promise(null), function(J) {
         return promesa.protocols._mcat(promesa.protocols._promise(promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(
-          paradise.engine.discord.timeline.fetch_channel_pins_BANG_(Vb),
-          function(uc) {
+          paradise.engine.discord.timeline.fetch_channel_pins_BANG_(Rb),
+          function(vc) {
             return null;
           }
-        )), function(uc) {
-          return promesa.protocols._promise(cljs.core.truth_(uc) ? cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_pinned_messages, cljs.core.assoc, Vb, cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(function(fd) {
+        )), function(vc) {
+          return promesa.protocols._promise(cljs.core.truth_(vc) ? cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_pinned_messages, cljs.core.assoc, Rb, cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(function(fd) {
             return cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(fd));
-          }, uc)) : null);
+          }, vc)) : null);
         });
       }) : null;
     case "MESSAGE_CREATE":
     case "MESSAGE_UPDATE":
-      Vb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2));
+      Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2));
       Qc = (function() {
         var J = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_session), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$1954$user, cljs$cst$505$id], null));
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
@@ -103299,12 +103395,12 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
       })(), Md = cljs$cst$906$mentions.cljs$core$IFn$_invoke$arity$1(b2), Nd = cljs.core.boolean$((function() {
         var J = Qc;
-        return cljs.core.truth_(J) ? cljs.core.some(function(uc) {
-          return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(uc)), Qc);
+        return cljs.core.truth_(J) ? cljs.core.some(function(vc) {
+          return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(vc)), Qc);
         }, Md) : J;
       })()), Rd = cljs.core.boolean$(cljs$cst$2462$mention_everyone.cljs$core$IFn$_invoke$arity$1(b2)), Yd = (function() {
         var J = cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(b2);
-        J = cljs.core.truth_(J) ? J : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Vb, cljs$cst$2005$guild_id], null));
+        J = cljs.core.truth_(J) ? J : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Rb, cljs$cst$2005$guild_id], null));
         J = null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
         return cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2(cljs.core.str, cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(
           cljs.core.deref(paradise.engine.discord.state._BANG_guild_members),
@@ -103312,25 +103408,25 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         )));
       })(), Sd = cljs.core.boolean$((function() {
         var J = cljs.core.seq(Yd);
-        return J ? cljs.core.some(function(uc) {
-          return cljs.core.contains_QMARK_(Yd, cljs.core.str.cljs$core$IFn$_invoke$arity$1(uc));
+        return J ? cljs.core.some(function(vc) {
+          return cljs.core.contains_QMARK_(Yd, cljs.core.str.cljs$core$IFn$_invoke$arity$1(vc));
         }, cljs$cst$2463$mention_roles.cljs$core$IFn$_invoke$arity$1(b2)) : J;
       })()), Td = cljs.core.boolean$(Nd || Rd || Sd);
-      paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(Vb, b2, new cljs.core.PersistentArrayMap(
+      paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(Rb, b2, new cljs.core.PersistentArrayMap(
         null,
         1,
         [cljs$cst$2358$append_live_QMARK_, cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(a2, "MESSAGE_CREATE")],
         null
       ));
       if (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(a2, "MESSAGE_CREATE")) {
-        var Jd = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2)), Ud = cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_active_timelines), Vb), yd = cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels), Vb);
+        var Jd = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2)), Ud = cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_active_timelines), Rb), yd = cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels), Rb);
         ub = yd ? null : (function() {
           var J = cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(b2);
-          J = cljs.core.truth_(J) ? J : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Vb, cljs$cst$2005$guild_id], null));
+          J = cljs.core.truth_(J) ? J : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Rb, cljs$cst$2005$guild_id], null));
           return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
         })();
-        yd ? cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_dm_channels, cljs.core.update, Vb, function(J) {
-          var uc = (function() {
+        yd ? cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_dm_channels, cljs.core.update, Rb, function(J) {
+          var vc = (function() {
             var fd = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(J, cljs$cst$2146$last_message_id, Jd);
             return cljs.core.truth_((function() {
               var rd = Qc;
@@ -103343,11 +103439,11 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
           return cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(
             td,
             Qc
-          ) && !Ud && cljs.core.not(paradise.engine.discord.rooms.spam_dm_QMARK_(uc)) && cljs.core.not(paradise.engine.discord.rooms.message_request_dm_QMARK_(uc)) && cljs.core.not(paradise.engine.discord.rooms.blocked_or_ignored_user_QMARK_(td)) ? cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.update.cljs$core$IFn$_invoke$arity$3(uc, cljs$cst$2148$unread_count, cljs.core.fnil.cljs$core$IFn$_invoke$arity$2(cljs.core.inc, 0)), cljs$cst$2147$mention_count, cljs.core.fnil.cljs$core$IFn$_invoke$arity$2(
+          ) && !Ud && cljs.core.not(paradise.engine.discord.rooms.spam_dm_QMARK_(vc)) && cljs.core.not(paradise.engine.discord.rooms.message_request_dm_QMARK_(vc)) && cljs.core.not(paradise.engine.discord.rooms.blocked_or_ignored_user_QMARK_(td)) ? cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.update.cljs$core$IFn$_invoke$arity$3(vc, cljs$cst$2148$unread_count, cljs.core.fnil.cljs$core$IFn$_invoke$arity$2(cljs.core.inc, 0)), cljs$cst$2147$mention_count, cljs.core.fnil.cljs$core$IFn$_invoke$arity$2(
             cljs.core.inc,
             0
-          )) : uc;
-        }) : cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_channels), Vb) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_channels, cljs.core.update, Vb, function(J) {
+          )) : vc;
+        }) : cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_channels), Rb) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_channels, cljs.core.update, Rb, function(J) {
           J = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(J, cljs$cst$2146$last_message_id, Jd);
           J = cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(td, Qc) && !Ud ? cljs.core.update.cljs$core$IFn$_invoke$arity$3(J, cljs$cst$2148$unread_count, cljs.core.fnil.cljs$core$IFn$_invoke$arity$2(
             cljs.core.inc,
@@ -103362,13 +103458,13 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
               if (J = cljs.core.not(paradise.engine.discord.rooms.blocked_or_ignored_user_QMARK_(td))) {
                 J = yd ? cljs.core.get.cljs$core$IFn$_invoke$arity$2(
                   cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels),
-                  Vb
+                  Rb
                 ) : null;
-                var uc = !yd;
-                J = uc ? uc : cljs.core.truth_(J) ? cljs.core.not(paradise.engine.discord.rooms.spam_dm_QMARK_(J)) && cljs.core.not(paradise.engine.discord.rooms.message_request_dm_QMARK_(J)) : J;
+                var vc = !yd;
+                J = vc ? vc : cljs.core.truth_(J) ? cljs.core.not(paradise.engine.discord.rooms.spam_dm_QMARK_(J)) && cljs.core.not(paradise.engine.discord.rooms.message_request_dm_QMARK_(J)) : J;
                 return cljs.core.truth_(J) ? paradise.engine.discord.rooms.should_notify_message_QMARK_(new cljs.core.PersistentArrayMap(null, 6, [
                   cljs$cst$2133$ch_id,
-                  Vb,
+                  Rb,
                   cljs$cst$2021$guild_id,
                   ub,
                   cljs$cst$2134$dm_QMARK_,
@@ -103396,24 +103492,24 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
             if (cljs.core.truth_(J)) return J;
             J = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_users), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [td, cljs$cst$817$name], null));
             return cljs.core.truth_(J) ? J : td;
-          })(), ce = (function() {
+          })(), de = (function() {
             var J = cljs.core.truth_(Fd) ? paradise.engine.discord.api.avatar_url.cljs$core$IFn$_invoke$arity$3(td, cljs$cst$878$avatar.cljs$core$IFn$_invoke$arity$1(Fd), cljs$cst$2126$discriminator.cljs$core$IFn$_invoke$arity$1(Fd)) : null;
             return cljs.core.truth_(J) ? J : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_users), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [td, cljs$cst$878$avatar], null));
-          })(), Od = yd ? cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels), Vb) : cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), Vb), Zd = yd ? (function() {
+          })(), Od = yd ? cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels), Rb) : cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_channels), Rb), Zd = yd ? (function() {
             var J = cljs.core.not_empty(cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(Od));
             return cljs.core.truth_(J) ? J : Vd;
           })() : (function() {
             var J = (function() {
               var fd = cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(Od);
-              return cljs.core.truth_(fd) ? fd : Vb;
-            })(), uc = cljs.core.truth_(ub) ? (function() {
+              return cljs.core.truth_(fd) ? fd : Rb;
+            })(), vc = cljs.core.truth_(ub) ? (function() {
               var fd = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_guilds), new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [ub, cljs$cst$2111$properties, cljs$cst$817$name], null));
               return cljs.core.truth_(fd) ? fd : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(
                 cljs.core.deref(paradise.engine.discord.state._BANG_guilds),
                 new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [ub, cljs$cst$817$name], null)
               );
             })() : null;
-            return cljs.core.truth_(uc) ? ["#", cljs.core.str.cljs$core$IFn$_invoke$arity$1(J), " \u2022 ", cljs.core.str.cljs$core$IFn$_invoke$arity$1(uc)].join("") : ["#", cljs.core.str.cljs$core$IFn$_invoke$arity$1(J)].join("");
+            return cljs.core.truth_(vc) ? ["#", cljs.core.str.cljs$core$IFn$_invoke$arity$1(J), " \u2022 ", cljs.core.str.cljs$core$IFn$_invoke$arity$1(vc)].join("") : ["#", cljs.core.str.cljs$core$IFn$_invoke$arity$1(J)].join("");
           })();
           paradise.engine.binding.emit_BANG_(cljs$cst$2020$discord, cljs.core.PersistentHashMap.fromArrays([
             cljs$cst$1219$event_id,
@@ -103426,35 +103522,35 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
             cljs$cst$1510$room_name,
             cljs$cst$315$body,
             cljs$cst$921$is_dm_QMARK_
-          ], [Jd, ce, "in-app-notification", cljs.core.boolean$(Td || yd), Vd, Date.now(), Vb, Zd, paradise.engine.discord.rooms.summarize_message_body(b2), yd]));
+          ], [Jd, de, "in-app-notification", cljs.core.boolean$(Td || yd), Vd, Date.now(), Rb, Zd, paradise.engine.discord.rooms.summarize_message_body(b2), yd]));
         }
-        return paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1964$dirty_room_ids, cljs.core.PersistentHashSet.createAsIfByAssoc([Vb])], null));
+        return paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1964$dirty_room_ids, cljs.core.PersistentHashSet.createAsIfByAssoc([Rb])], null));
       }
       return null;
     case "MESSAGE_DELETE":
       return paradise.engine.discord.timeline.remove_timeline_item_BANG_(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2)));
     case "MESSAGE_DELETE_BULK":
-      Vb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2));
+      Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2));
       for (var ed = cljs.core.seq(cljs$cst$2464$ids.cljs$core$IFn$_invoke$arity$1(b2)), wd = null, gd = 0, Cd = 0; ; ) if (Cd < gd) {
         var Id = wd.cljs$core$IIndexed$_nth$arity$2(null, Cd);
-        paradise.engine.discord.timeline.remove_timeline_item_BANG_(Vb, cljs.core.str.cljs$core$IFn$_invoke$arity$1(Id));
+        paradise.engine.discord.timeline.remove_timeline_item_BANG_(Rb, cljs.core.str.cljs$core$IFn$_invoke$arity$1(Id));
         Cd += 1;
       } else if (sd = cljs.core.seq(ed)) {
         var Pd = sd;
         if (cljs.core.chunked_seq_QMARK_(Pd)) {
           Ed = cljs.core.chunk_first(Pd);
-          var de = cljs.core.chunk_rest(Pd), ke = Ed, ee = cljs.core.count(Ed);
-          ed = de;
+          var ee = cljs.core.chunk_rest(Pd), ke = Ed, fe = cljs.core.count(Ed);
+          ed = ee;
           wd = ke;
-          gd = ee;
-        } else Id = cljs.core.first(Pd), paradise.engine.discord.timeline.remove_timeline_item_BANG_(Vb, cljs.core.str.cljs$core$IFn$_invoke$arity$1(Id)), ed = cljs.core.next(Pd), wd = null, gd = 0;
+          gd = fe;
+        } else Id = cljs.core.first(Pd), paradise.engine.discord.timeline.remove_timeline_item_BANG_(Rb, cljs.core.str.cljs$core$IFn$_invoke$arity$1(Id)), ed = cljs.core.next(Pd), wd = null, gd = 0;
         Cd = 0;
       } else return null;
     case "MESSAGE_ACK":
-      return Vb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), Jd = (function() {
+      return Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), Jd = (function() {
         var J = cljs$cst$2124$message_id.cljs$core$IFn$_invoke$arity$1(b2);
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
-      })(), cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_read_states, cljs.core.assoc, Vb, new cljs.core.PersistentArrayMap(null, 2, [
+      })(), cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.discord.state._BANG_read_states, cljs.core.assoc, Rb, new cljs.core.PersistentArrayMap(null, 2, [
         cljs$cst$2146$last_message_id,
         Jd,
         cljs$cst$2147$mention_count,
@@ -103462,17 +103558,17 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
           var J = cljs$cst$2147$mention_count.cljs$core$IFn$_invoke$arity$1(b2);
           return cljs.core.truth_(J) ? J : 0;
         })()
-      ], null)), cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_channels), Vb) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(paradise.engine.discord.state._BANG_channels, cljs.core.update, Vb, cljs.core.assoc, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([
+      ], null)), cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_channels), Rb) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(paradise.engine.discord.state._BANG_channels, cljs.core.update, Rb, cljs.core.assoc, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([
         cljs$cst$2148$unread_count,
         0,
         cljs$cst$2147$mention_count,
         0,
         cljs$cst$2149$is_marked_unread,
         false
-      ], 0)), cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels), Vb) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(paradise.engine.discord.state._BANG_dm_channels, cljs.core.update, Vb, cljs.core.assoc, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$2148$unread_count, 0, cljs$cst$2147$mention_count, 0, cljs$cst$2149$is_marked_unread, false], 0)), cljs.core.truth_(paradise.engine.discord.timeline.clear_boot_read_marker_BANG_(Vb)) && cljs.core.contains_QMARK_(cljs.core.get.cljs$core$IFn$_invoke$arity$2(
+      ], 0)), cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels), Rb) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(paradise.engine.discord.state._BANG_dm_channels, cljs.core.update, Rb, cljs.core.assoc, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$2148$unread_count, 0, cljs$cst$2147$mention_count, 0, cljs$cst$2149$is_marked_unread, false], 0)), cljs.core.truth_(paradise.engine.discord.timeline.clear_boot_read_marker_BANG_(Rb)) && cljs.core.contains_QMARK_(cljs.core.get.cljs$core$IFn$_invoke$arity$2(
         cljs.core.deref(paradise.engine.discord.state._BANG_active_timelines),
-        Vb
-      ), cljs$cst$602$live) && paradise.engine.discord.timeline.sync_timeline_source_BANG_.cljs$core$IFn$_invoke$arity$2(Vb, cljs$cst$602$live), paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1964$dirty_room_ids, cljs.core.PersistentHashSet.createAsIfByAssoc([Vb])], null));
+        Rb
+      ), cljs$cst$602$live) && paradise.engine.discord.timeline.sync_timeline_source_BANG_.cljs$core$IFn$_invoke$arity$2(Rb, cljs$cst$602$live), paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1964$dirty_room_ids, cljs.core.PersistentHashSet.createAsIfByAssoc([Rb])], null));
     case "RELATIONSHIP_ADD":
     case "RELATIONSHIP_UPDATE":
       return paradise.engine.discord.rooms.ingest_relationship_BANG_(b2), paradise.engine.discord.social.emit_relationships_BANG_(), paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$1963$all_rooms_QMARK_, true, cljs$cst$1967$force_home_QMARK_, true], null));
@@ -103495,7 +103591,7 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         k
       ), cljs.core.seq(m) && cljs.core.reset_BANG_(paradise.engine.discord.state._BANG_guild_positions, m), paradise.engine.discord.spaces.emit_space_layout_BANG_(f, k), paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1965$all_spaces_QMARK_, true], null))) : null;
     case "USER_SETTINGS_PROTO_UPDATE":
-      var fe = (function() {
+      var ge = (function() {
         var J = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(b2, new cljs.core.PersistentVector(
           null,
           2,
@@ -103512,7 +103608,7 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         return cljs.core.truth_(J) ? J : cljs$cst$2465$proto.cljs$core$IFn$_invoke$arity$1(b2);
       })();
       return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
-        fe,
+        ge,
         1
       ) && !clojure.string.blank_QMARK_(cljs.core.str.cljs$core$IFn$_invoke$arity$1(ae)) ? paradise.engine.discord.spaces.apply_settings_proto_b64_BANG_(ae) : null;
     case "USER_GUILD_SETTINGS_UPDATE":
@@ -103520,37 +103616,29 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         var J = cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(b2);
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
       })(), $c = cljs.core.truth_(ub) ? cljs.core.into.cljs$core$IFn$_invoke$arity$3(cljs.core.PersistentHashSet.EMPTY, cljs.core.keep.cljs$core$IFn$_invoke$arity$1(function(J) {
-        var uc = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(J, 0, null);
+        var vc = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(J, 0, null);
         J = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(J, 1, null);
-        return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(J)), ub) ? uc : null;
+        return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2005$guild_id.cljs$core$IFn$_invoke$arity$1(J)), ub) ? vc : null;
       }), cljs.core.deref(paradise.engine.discord.state._BANG_channels)) : cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentHashSet.EMPTY, cljs.core.keys(cljs.core.deref(paradise.engine.discord.state._BANG_dm_channels))), paradise.engine.discord.rooms.ingest_guild_settings_BANG_(b2), paradise.engine.discord.rooms.schedule_room_sync_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1964$dirty_room_ids, $c], null));
+    case "MESSAGE_POLL_VOTE_ADD":
+    case "MESSAGE_POLL_VOTE_REMOVE":
+      Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2));
+      var be = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2124$message_id.cljs$core$IFn$_invoke$arity$1(b2));
+      return paradise.engine.discord.timeline.apply_poll_vote_delta_BANG_(Rb, be, cljs$cst$2294$answer_id.cljs$core$IFn$_invoke$arity$1(b2), cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(a2, "MESSAGE_POLL_VOTE_ADD"), cljs$cst$2017$user_id.cljs$core$IFn$_invoke$arity$1(b2));
     case "MESSAGE_REACTION_ADD":
     case "MESSAGE_REACTION_REMOVE":
     case "MESSAGE_REACTION_REMOVE_ALL":
     case "MESSAGE_REACTION_REMOVE_EMOJI":
-    case "MESSAGE_POLL_VOTE_ADD":
-    case "MESSAGE_POLL_VOTE_REMOVE":
-      Vb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2));
-      var ge = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2124$message_id.cljs$core$IFn$_invoke$arity$1(b2));
-      return cljs.core.seq(cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_active_timelines), Vb)) ? promesa.protocols._mcat(promesa.protocols._promise(null), function(J) {
-        return promesa.protocols._mcat(promesa.protocols._promise(promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(
-          cljs$cst$1832$get,
-          ["/channels/", Vb, "/messages/", ge].join("")
-        ), function(uc) {
-          return null;
-        })), function(uc) {
-          return promesa.protocols._promise(cljs.core.truth_(uc) ? paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(Vb, uc, new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2358$append_live_QMARK_, false], null)) : null);
+      return Rb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), be = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2124$message_id.cljs$core$IFn$_invoke$arity$1(b2)), cljs.core.seq(cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_active_timelines), Rb)) ? promesa.protocols._mcat(promesa.protocols._promise(null), function(J) {
+        return promesa.protocols._mcat(promesa.protocols._promise(paradise.engine.discord.timeline.fetch_single_message_BANG_(Rb, be)), function(vc) {
+          return promesa.protocols._promise(cljs.core.truth_(vc) ? paradise.engine.discord.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(Rb, vc, new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2358$append_live_QMARK_, false], null)) : null);
         });
       }) : null;
     case "TYPING_START":
-      return paradise.engine.discord.timeline.handle_typing_start_BANG_(
-        cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)),
-        cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2017$user_id.cljs$core$IFn$_invoke$arity$1(b2)),
-        (function() {
-          var J = cljs$cst$2114$member.cljs$core$IFn$_invoke$arity$1(b2);
-          return cljs.core.truth_(J) ? J : cljs$cst$1954$user.cljs$core$IFn$_invoke$arity$1(b2);
-        })()
-      );
+      return paradise.engine.discord.timeline.handle_typing_start_BANG_(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2006$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2017$user_id.cljs$core$IFn$_invoke$arity$1(b2)), (function() {
+        var J = cljs$cst$2114$member.cljs$core$IFn$_invoke$arity$1(b2);
+        return cljs.core.truth_(J) ? J : cljs$cst$1954$user.cljs$core$IFn$_invoke$arity$1(b2);
+      })());
     case "VOICE_STATE_UPDATE":
       return paradise.engine.discord.gateway.update_voice_state_BANG_(b2), paradise.engine.discord.call.on_voice_state_update_BANG_(b2);
     case "VOICE_SERVER_UPDATE":
@@ -103559,22 +103647,30 @@ paradise.engine.discord.gateway.handle_dispatch_BANG_ = function(a2, b2) {
       return sd = (function() {
         var J = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2);
         return null == J ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(J);
-      })(), cljs.core.truth_(sd) ? (Sc = sd, paradise.engine.discord.rooms.cache_user_BANG_(b2), cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Sc, cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_session), new cljs.core.PersistentVector(
-        null,
-        2,
-        5,
-        cljs.core.PersistentVector.EMPTY_NODE,
-        [cljs$cst$1954$user, cljs$cst$505$id],
-        null
-      ))) ? cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(paradise.engine.discord.state._BANG_session, cljs.core.update, cljs$cst$1954$user, cljs.core.merge, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentArrayMap(null, 5, [cljs$cst$505$id, Sc, cljs$cst$1050$username, cljs$cst$1050$username.cljs$core$IFn$_invoke$arity$1(b2), cljs$cst$2013$global_name, cljs$cst$2012$global_name.cljs$core$IFn$_invoke$arity$1(b2), cljs$cst$1020$display_name, (function() {
-        var J = cljs$cst$2012$global_name.cljs$core$IFn$_invoke$arity$1(b2);
-        return cljs.core.truth_(J) ? J : cljs$cst$1050$username.cljs$core$IFn$_invoke$arity$1(b2);
-      })(), cljs$cst$878$avatar, paradise.engine.discord.api.avatar_url.cljs$core$IFn$_invoke$arity$3(Sc, cljs$cst$878$avatar.cljs$core$IFn$_invoke$arity$1(b2), cljs$cst$2126$discriminator.cljs$core$IFn$_invoke$arity$1(b2))], null), cljs.core.contains_QMARK_(b2, cljs$cst$1168$banner) ? new cljs.core.PersistentArrayMap(
-        null,
-        1,
-        [cljs$cst$1168$banner, paradise.engine.discord.api.banner_url(Sc, cljs$cst$1168$banner.cljs$core$IFn$_invoke$arity$1(b2))],
-        null
-      ) : null, cljs.core.contains_QMARK_(b2, cljs$cst$2451$banner_color) || cljs.core.contains_QMARK_(b2, cljs$cst$2452$accent_color) ? new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2453$banner_color, paradise.engine.discord.api.accent_color__GT_hex(cljs$cst$2451$banner_color.cljs$core$IFn$_invoke$arity$1(b2), cljs$cst$2452$accent_color.cljs$core$IFn$_invoke$arity$1(b2))], null) : null], 0)) : null) : null;
+      })(), cljs.core.truth_(sd) ? (Sc = sd, paradise.engine.discord.rooms.cache_user_BANG_(b2), cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Sc, cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.state._BANG_session), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$1954$user, cljs$cst$505$id], null))) ? cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(
+        paradise.engine.discord.state._BANG_session,
+        cljs.core.update,
+        cljs$cst$1954$user,
+        cljs.core.merge,
+        cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentArrayMap(null, 5, [
+          cljs$cst$505$id,
+          Sc,
+          cljs$cst$1050$username,
+          cljs$cst$1050$username.cljs$core$IFn$_invoke$arity$1(b2),
+          cljs$cst$2013$global_name,
+          cljs$cst$2012$global_name.cljs$core$IFn$_invoke$arity$1(b2),
+          cljs$cst$1020$display_name,
+          (function() {
+            var J = cljs$cst$2012$global_name.cljs$core$IFn$_invoke$arity$1(b2);
+            return cljs.core.truth_(J) ? J : cljs$cst$1050$username.cljs$core$IFn$_invoke$arity$1(b2);
+          })(),
+          cljs$cst$878$avatar,
+          paradise.engine.discord.api.avatar_url.cljs$core$IFn$_invoke$arity$3(Sc, cljs$cst$878$avatar.cljs$core$IFn$_invoke$arity$1(b2), cljs$cst$2126$discriminator.cljs$core$IFn$_invoke$arity$1(b2))
+        ], null), cljs.core.contains_QMARK_(b2, cljs$cst$1168$banner) ? new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1168$banner, paradise.engine.discord.api.banner_url(Sc, cljs$cst$1168$banner.cljs$core$IFn$_invoke$arity$1(b2))], null) : null, cljs.core.contains_QMARK_(b2, cljs$cst$2451$banner_color) || cljs.core.contains_QMARK_(
+          b2,
+          cljs$cst$2452$accent_color
+        ) ? new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2453$banner_color, paradise.engine.discord.api.accent_color__GT_hex(cljs$cst$2451$banner_color.cljs$core$IFn$_invoke$arity$1(b2), cljs$cst$2452$accent_color.cljs$core$IFn$_invoke$arity$1(b2))], null) : null], 0)
+      ) : null) : null;
     default:
       return null;
   }
@@ -103664,7 +103760,7 @@ paradise.engine.discord.gateway.connect_gateway_BANG_ = function() {
                   }
                 } catch (u) {
                   var r = u;
-                  return taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$1558$warn, "paradise.engine.discord.gateway", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/gateway.cljs", 826, 17, cljs$cst$1917$p, cljs$cst$1828$auto, new cljs.core.Delay(function() {
+                  return taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$1558$warn, "paradise.engine.discord.gateway", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/gateway.cljs", 833, 17, cljs$cst$1917$p, cljs$cst$1828$auto, new cljs.core.Delay(function() {
                     return new cljs.core.PersistentVector(
                       null,
                       2,
@@ -103673,7 +103769,7 @@ paradise.engine.discord.gateway.connect_gateway_BANG_ = function() {
                       ["Discord Gateway message parse error:", r],
                       null
                     );
-                  }, null), null, 20, null, null, null);
+                  }, null), null, 5, null, null, null);
                 }
               }), function(l) {
                 return promesa.protocols._mcat(promesa.protocols._promise(d.onclose = function(g) {
@@ -103687,7 +103783,7 @@ paradise.engine.discord.gateway.connect_gateway_BANG_ = function() {
                     null,
                     cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$1952$heartbeat_timer, null], 0)
                   );
-                  return cljs.core.contains_QMARK_(paradise.engine.discord.gateway.fatal_close_codes, e) ? taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.gateway", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/gateway.cljs", 835, 17, cljs$cst$1917$p, cljs$cst$1828$auto, new cljs.core.Delay(function() {
+                  return cljs.core.contains_QMARK_(paradise.engine.discord.gateway.fatal_close_codes, e) ? taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.gateway", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/gateway.cljs", 842, 17, cljs$cst$1917$p, cljs$cst$1828$auto, new cljs.core.Delay(function() {
                     return new cljs.core.PersistentVector(
                       null,
                       3,
@@ -103696,12 +103792,12 @@ paradise.engine.discord.gateway.connect_gateway_BANG_ = function() {
                       ["Discord Gateway closed with fatal code", e, "- stopping automatic reconnect."],
                       null
                     );
-                  }, null), null, 21, null, null, null) : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(e, 4014) && cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.gateway._BANG_bot_intents), 37377) ? (taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(
+                  }, null), null, 6, null, null, null) : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(e, 4014) && cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.discord.gateway._BANG_bot_intents), 37377) ? (taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(
                     taoensso.timbre._STAR_config_STAR_,
                     cljs$cst$1558$warn,
                     "paradise.engine.discord.gateway",
                     "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/gateway.cljs",
-                    840,
+                    847,
                     19,
                     cljs$cst$1917$p,
                     cljs$cst$1828$auto,
@@ -103709,7 +103805,7 @@ paradise.engine.discord.gateway.connect_gateway_BANG_ = function() {
                       return new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Bot token lacks MESSAGE_CONTENT intent; retrying with 37377"], null);
                     }, null),
                     null,
-                    22,
+                    7,
                     null,
                     null,
                     null
@@ -104422,9 +104518,9 @@ paradise.engine.discord.media.handle_get_media = function(a2) {
         }
         if (53 === p) {
           u = n[7];
-          var Mb = u.arrayBuffer(), Rb = cljs.core.async.interop.p__GT_c(Mb);
+          var Mb = u.arrayBuffer(), Sb = cljs.core.async.interop.p__GT_c(Mb);
           q = n;
-          return cljs.core.async.impl.ioc_helpers.take_BANG_(q, 56, Rb);
+          return cljs.core.async.impl.ioc_helpers.take_BANG_(q, 56, Sb);
         }
         if (26 === p) {
           aa = n[20];
@@ -104471,7 +104567,7 @@ paradise.engine.discord.media.handle_get_media = function(a2) {
         }
         if (18 === p) {
           Gb = n[24];
-          var ib = [cljs$cst$109$status, cljs$cst$257$msg], Sb = ["error", cljs.core.str.cljs$core$IFn$_invoke$arity$1(Gb)], jb = cljs.core.PersistentHashMap.fromArrays(ib, Sb), rb = q = n;
+          var ib = [cljs$cst$109$status, cljs$cst$257$msg], Tb = ["error", cljs.core.str.cljs$core$IFn$_invoke$arity$1(Gb)], jb = cljs.core.PersistentHashMap.fromArrays(ib, Tb), rb = q = n;
           rb[2] = jb;
           rb[1] = 19;
           return cljs$cst$193$recur;
@@ -104498,9 +104594,9 @@ paradise.engine.discord.media.handle_get_media = function(a2) {
           return cljs$cst$193$recur;
         }
         if (42 === p) {
-          var Yb = n[2], Tb = q = n;
-          Tb[2] = Yb;
-          Tb[1] = 33;
+          var Yb = n[2], Ub = q = n;
+          Ub[2] = Yb;
+          Ub[1] = 33;
           return cljs$cst$193$recur;
         }
         if (37 === p) {
@@ -104519,7 +104615,7 @@ paradise.engine.discord.media.handle_get_media = function(a2) {
         }
         if (8 === p) {
           O = n[12];
-          var Wb = [cljs$cst$109$status, cljs$cst$283$url], Ub = ["direct", cljs.core.str.cljs$core$IFn$_invoke$arity$1(O)], mc = cljs.core.PersistentHashMap.fromArrays(Wb, Ub), fc = q = n;
+          var Wb = [cljs$cst$109$status, cljs$cst$283$url], Vb = ["direct", cljs.core.str.cljs$core$IFn$_invoke$arity$1(O)], mc = cljs.core.PersistentHashMap.fromArrays(Wb, Vb), fc = q = n;
           fc[2] = mc;
           fc[1] = 10;
           return cljs$cst$193$recur;
@@ -104844,18 +104940,18 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
           throw t;
         }
         if (20 === e) {
-          var x = g[12];
+          var x = g[11];
           r = g[9];
-          var y = g[13], B = g[14], D = g[16];
+          var y = g[12], B = g[13], D = g[15];
           f = g[7];
-          var C = g[17], w = g[2], A = cljs.core.PersistentHashMap.EMPTY, z = /* @__PURE__ */ (function() {
+          var C = g[16], w = g[2], A = cljs.core.PersistentHashMap.EMPTY, z = /* @__PURE__ */ (function() {
             return function(dd) {
               return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(dd)), dd], null);
             };
           })(), G = cljs.core.map.cljs$core$IFn$_invoke$arity$2(z, w), F = cljs.core.into.cljs$core$IFn$_invoke$arity$2(A, G), I = cljs.core.vals(F), E = cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core._, cljs$cst$1023$power_level), K = cljs.core.juxt.cljs$core$IFn$_invoke$arity$2(E, cljs$cst$1021$sort_name), N = /* @__PURE__ */ (function() {
             var dd = D;
-            return function(Vb) {
-              return paradise.engine.discord.members.member__GT_entry(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1954$user, Vb], null), dd);
+            return function(Rb) {
+              return paradise.engine.discord.members.member__GT_entry(new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$1954$user, Rb], null), dd);
             };
           })(), H = cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(N, I), M = cljs.core.sort_by.cljs$core$IFn$_invoke$arity$2(K, H), O = cljs.core.vec(M), S = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status, cljs$cst$1061$members], [cljs$cst$260$success, O]), P = n = g;
           P[2] = S;
@@ -104986,8 +105082,8 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
         if (31 === e) {
           f = g[7];
           r = g[9];
-          B = g[14];
-          C = g[17];
+          B = g[13];
+          C = g[16];
           var $a = g[30], lb = g[31], Na = ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(f), "/members?limit=1000"].join(""), Ja = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$1832$get, Na), la = /* @__PURE__ */ (function() {
             return function(dd) {
               return null;
@@ -104998,7 +105094,7 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
         }
         if (32 === e) {
           f = g[7];
-          C = g[17];
+          C = g[16];
           var pa = cljs.core.deref(paradise.engine.discord.state._BANG_guild_members), ea = cljs.core.get.cljs$core$IFn$_invoke$arity$2(pa, f);
           g[33] = ea;
           n = g;
@@ -105100,9 +105196,9 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
           return cljs$cst$193$recur;
         }
         if (6 === e) {
-          y = g[13];
+          y = g[12];
           var wa = cljs.core.deref(paradise.engine.discord.state._BANG_session), na = cljs$cst$1954$user.cljs$core$IFn$_invoke$arity$1(wa);
-          g[13] = na;
+          g[12] = na;
           n = g;
           cljs.core.truth_(na) ? n[1] = 9 : n[1] = 10;
           return cljs$cst$193$recur;
@@ -105128,9 +105224,9 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
         }
         if (25 === e) {
           ha = g[19];
-          var Lb = cljs.core.ex_data(ha), Pb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Lb), Mb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Pb, cljs$cst$237$promise_error), Rb = n = g;
-          Rb[2] = Mb;
-          Rb[1] = 27;
+          var Lb = cljs.core.ex_data(ha), Pb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Lb), Mb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Pb, cljs$cst$237$promise_error), Sb = n = g;
+          Sb[2] = Mb;
+          Sb[1] = 27;
           return cljs$cst$193$recur;
         }
         if (34 === e) {
@@ -105144,9 +105240,9 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
           return cljs$cst$193$recur;
         }
         if (17 === e) {
-          x = g[12];
+          x = g[11];
           var Nb = g[2], Ob = cljs.core.vec(Nb);
-          g[15] = Nb;
+          g[14] = Nb;
           g[40] = Ob;
           n = g;
           cljs.core.truth_(x) ? n[1] = 18 : n[1] = 19;
@@ -105158,24 +105254,24 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
           return cljs.core.async.impl.ioc_helpers.return_chan(n, Ea);
         }
         if (12 === e) {
-          B = g[14];
+          B = g[13];
           var Cb = [cljs$cst$2115$owner_id], Ib = [cljs$cst$2115$owner_id.cljs$core$IFn$_invoke$arity$1(B)], Db = cljs.core.PersistentHashMap.fromArrays(Cb, Ib), ib = n = g;
           ib[2] = Db;
           ib[1] = 14;
           return cljs$cst$193$recur;
         }
         if (2 === e) {
-          B = g[14];
+          B = g[13];
           g[4] = cljs.core.cons(5, g[4]);
-          var Sb = paradise.engine.discord.members.resolve_room_context(b2), jb = cljs.core.__destructure_map(Sb);
+          var Tb = paradise.engine.discord.members.resolve_room_context(b2), jb = cljs.core.__destructure_map(Tb);
           r = cljs.core.get.cljs$core$IFn$_invoke$arity$2(jb, cljs$cst$2513$rid);
           var rb = cljs.core.get.cljs$core$IFn$_invoke$arity$2(jb, cljs$cst$2514$dm);
           C = cljs.core.get.cljs$core$IFn$_invoke$arity$2(jb, cljs$cst$2515$ch);
           f = cljs.core.get.cljs$core$IFn$_invoke$arity$2(jb, cljs$cst$2516$gid);
-          g[11] = jb;
+          g[17] = jb;
           g[9] = r;
-          g[14] = rb;
-          g[17] = C;
+          g[13] = rb;
+          g[16] = C;
           g[7] = f;
           n = g;
           cljs.core.truth_(rb) ? n[1] = 6 : n[1] = 7;
@@ -105201,8 +105297,8 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
         }
         if (35 === e) {
           ta = g[22];
-          var gc = cljs.core.ex_data(ta), Yb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(gc), Tb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Yb, cljs$cst$237$promise_error), $b = n = g;
-          $b[2] = Tb;
+          var gc = cljs.core.ex_data(ta), Yb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(gc), Ub = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Yb, cljs$cst$237$promise_error), $b = n = g;
+          $b[2] = Ub;
           $b[1] = 37;
           return cljs$cst$193$recur;
         }
@@ -105240,16 +105336,16 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
           return cljs.core.async.impl.ioc_helpers.take_BANG_(n, 71, Wb);
         }
         if (11 === e) {
-          B = g[14];
+          B = g[13];
           x = g[2];
-          var Ub = cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(B), mc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Ub, 3);
-          g[12] = x;
+          var Vb = cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(B), mc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Vb, 3);
+          g[11] = x;
           n = g;
           n[1] = mc ? 12 : 13;
           return cljs$cst$193$recur;
         }
         if (9 === e) {
-          y = g[13];
+          y = g[12];
           var fc = [cljs$cst$505$id, cljs$cst$1050$username, cljs$cst$2012$global_name, cljs$cst$878$avatar], kc = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(y), nc = cljs$cst$1050$username.cljs$core$IFn$_invoke$arity$1(y), lc = cljs$cst$1020$display_name.cljs$core$IFn$_invoke$arity$1(y), jc = cljs$cst$878$avatar.cljs$core$IFn$_invoke$arity$1(y), Qb = cljs.core.PersistentHashMap.fromArrays(fc, [kc, nc, lc, jc]), Eb = n = g;
           Eb[2] = Qb;
           Eb[1] = 11;
@@ -105271,11 +105367,11 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
           return cljs$cst$193$recur;
         }
         if (14 === e) {
-          B = g[14];
+          B = g[13];
           Ia = g[24];
           D = g[2];
           var zc = cljs$cst$2014$recipients.cljs$core$IFn$_invoke$arity$1(B), qc = cljs.core.seq(zc);
-          g[16] = D;
+          g[15] = D;
           g[24] = qc;
           n = g;
           n[1] = qc ? 15 : 16;
@@ -105295,9 +105391,9 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
         }
         if (78 === e) {
           qa = g[35];
-          var vc = n = g;
-          vc[2] = qa;
-          vc[1] = 80;
+          var uc = n = g;
+          uc[2] = qa;
+          uc[1] = 80;
           return cljs$cst$193$recur;
         }
         if (26 === e) {
@@ -105308,13 +105404,13 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
           return cljs$cst$193$recur;
         }
         if (16 === e) {
-          x = g[12];
+          x = g[11];
           r = g[9];
-          y = g[13];
-          B = g[14];
-          D = g[16];
+          y = g[12];
+          B = g[13];
+          D = g[15];
           f = g[7];
-          C = g[17];
+          C = g[16];
           Ia = g[24];
           var xc = /* @__PURE__ */ (function() {
             return function(dd) {
@@ -105369,7 +105465,7 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
         }
         if (18 === e) {
           Ob = g[40];
-          x = g[12];
+          x = g[11];
           var Hc = cljs.core.conj.cljs$core$IFn$_invoke$arity$2(
             Ob,
             x
@@ -105413,22 +105509,22 @@ paradise.engine.discord.members.handle_fetch_room_members = function(a2) {
           r = g[9];
           qa = g[35];
           sb = g[36];
-          B = g[14];
+          B = g[13];
           f = g[7];
-          C = g[17];
+          C = g[16];
           lb = g[31];
           var ub = g[2], $c = cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core._, cljs$cst$1023$power_level), ld = cljs.core.juxt.cljs$core$IFn$_invoke$arity$2($c, cljs$cst$1021$sort_name), ad = /* @__PURE__ */ (function() {
             var dd = lb;
-            return function(Vb) {
+            return function(Rb) {
               return paradise.engine.discord.members.member__GT_entry(
-                Vb,
+                Rb,
                 dd
               );
             };
           })(), Zc = /* @__PURE__ */ (function() {
             return function(dd) {
-              var Vb = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(dd, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$1954$user, cljs$cst$505$id], null));
-              return cljs.core.truth_(Vb) ? Vb : cljs$cst$2017$user_id.cljs$core$IFn$_invoke$arity$1(dd);
+              var Rb = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(dd, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$1954$user, cljs$cst$505$id], null));
+              return cljs.core.truth_(Rb) ? Rb : cljs$cst$2017$user_id.cljs$core$IFn$_invoke$arity$1(dd);
             };
           })(), Sc = cljs.core.filter.cljs$core$IFn$_invoke$arity$2(Zc, ub), Qc = cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(ad, Sc), Yc = cljs.core.sort_by.cljs$core$IFn$_invoke$arity$2(ld, Qc), bd = cljs.core.vec(Yc), id = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status, cljs$cst$1061$members], [cljs$cst$260$success, bd]), hd = n = g;
           hd[2] = id;
@@ -106476,7 +106572,7 @@ paradise.engine.discord.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (23 === f) {
-          var Mb = e[2], Rb = cljs$cst$1059$permissions.cljs$core$IFn$_invoke$arity$1(c2), Jb = paradise.engine.discord.members.merge_perm_map__GT_bitfield_str(Mb, Rb), Gb = m = e;
+          var Mb = e[2], Sb = cljs$cst$1059$permissions.cljs$core$IFn$_invoke$arity$1(c2), Jb = paradise.engine.discord.members.merge_perm_map__GT_bitfield_str(Mb, Sb), Gb = m = e;
           Gb[2] = Jb;
           Gb[1] = 20;
           return cljs$cst$193$recur;
@@ -106518,9 +106614,9 @@ paradise.engine.discord.members.handle_upsert_role = function(a2) {
           v = e[10];
           t = e[11];
           B = e[14];
-          var Sb = ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(v), "/roles/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(t)].join(""), jb = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
+          var Tb = ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(v), "/roles/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(t)].join(""), jb = paradise.engine.discord.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
             cljs$cst$2094$patch,
-            Sb,
+            Tb,
             B
           ), rb = cljs.core.async.interop.p__GT_c(jb);
           m = e;
@@ -106542,9 +106638,9 @@ paradise.engine.discord.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (9 === f) {
-          var Tb = m = e;
-          Tb[2] = null;
-          Tb[1] = 11;
+          var Ub = m = e;
+          Ub[2] = null;
+          Ub[1] = 11;
           return cljs$cst$193$recur;
         }
         if (5 === f) {
@@ -106570,7 +106666,7 @@ paradise.engine.discord.members.handle_upsert_role = function(a2) {
             return function(Jc) {
               return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(Jc)), ac) ? Jc : null;
             };
-          })(), Wb = cljs.core.deref(paradise.engine.discord.state._BANG_guilds), Ub = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [v, cljs$cst$1025$roles], null), mc = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(Wb, Ub);
+          })(), Wb = cljs.core.deref(paradise.engine.discord.state._BANG_guilds), Vb = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [v, cljs$cst$1025$roles], null), mc = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(Wb, Vb);
           y = cljs.core.some(ic, mc);
           var fc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(ac, v);
           e[11] = ac;
@@ -106633,9 +106729,9 @@ paradise.engine.discord.members.handle_upsert_role = function(a2) {
         }
         if (30 === f) {
           Ca = e[35];
-          var vc = m = e;
-          vc[2] = Ca;
-          vc[1] = 32;
+          var uc = m = e;
+          uc[2] = Ca;
+          uc[1] = 32;
           return cljs$cst$193$recur;
         }
         if (73 === f) {
@@ -107151,11 +107247,11 @@ paradise.engine.discord.members.handle_update_room_permissions = function(a2) {
             null
           ), nb = /* @__PURE__ */ (function() {
             var ec = fa, bc = aa, gc = ka, Yb = vb;
-            return function(Tb) {
-              Tb = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function($b) {
+            return function(Ub) {
+              Ub = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function($b) {
                 return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1($b)), bc);
-              }, cljs.core.truth_(Tb) ? Tb : cljs.core.PersistentVector.EMPTY);
-              return cljs.core.vec(cljs.core.conj.cljs$core$IFn$_invoke$arity$2(Tb, new cljs.core.PersistentArrayMap(
+              }, cljs.core.truth_(Ub) ? Ub : cljs.core.PersistentVector.EMPTY);
+              return cljs.core.vec(cljs.core.conj.cljs$core$IFn$_invoke$arity$2(Ub, new cljs.core.PersistentArrayMap(
                 null,
                 4,
                 [cljs$cst$505$id, bc, cljs$cst$139$type, ec, cljs$cst$1691$allow, gc, cljs$cst$1779$deny, Yb],
@@ -107338,9 +107434,9 @@ paradise.engine.discord.members.handle_update_room_permissions = function(a2) {
         }
         if (53 === k) {
           ta = f[22];
-          var Lb = cljs.core.ex_data(ta), Pb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Lb), Mb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Pb, cljs$cst$237$promise_error), Rb = m = f;
-          Rb[2] = Mb;
-          Rb[1] = 55;
+          var Lb = cljs.core.ex_data(ta), Pb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Lb), Mb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Pb, cljs$cst$237$promise_error), Sb = m = f;
+          Sb[2] = Mb;
+          Sb[1] = 55;
           return cljs$cst$193$recur;
         }
         if (26 === k) throw v = f[8], v;
@@ -107382,11 +107478,11 @@ paradise.engine.discord.members.handle_update_room_permissions = function(a2) {
         if (52 === k) {
           ta = f[22];
           H = f[12];
-          var ib = f[2], Sb = ib instanceof cljs.core.ExceptionInfo;
+          var ib = f[2], Tb = ib instanceof cljs.core.ExceptionInfo;
           f[22] = ib;
-          f[12] = Sb;
+          f[12] = Tb;
           m = f;
-          cljs.core.truth_(Sb) ? m[1] = 53 : m[1] = 54;
+          cljs.core.truth_(Tb) ? m[1] = 53 : m[1] = 54;
           return cljs$cst$193$recur;
         }
         if (42 === k) {
@@ -108339,7 +108435,7 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
           return cljs$cst$193$recur;
         }
         if (31 === m) {
-          var Rb = k[34], Jb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(Rb), Gb = n = k;
+          var Sb = k[34], Jb = cljs.core.str.cljs$core$IFn$_invoke$arity$1(Sb), Gb = n = k;
           Gb[2] = Jb;
           Gb[1] = 32;
           return cljs$cst$193$recur;
@@ -108375,8 +108471,8 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
           return cljs$cst$193$recur;
         }
         if (129 === m) {
-          var Sb = k[39], jb = n = k;
-          jb[2] = Sb;
+          var Tb = k[39], jb = n = k;
+          jb[2] = Tb;
           jb[1] = 130;
           return cljs$cst$193$recur;
         }
@@ -108421,9 +108517,9 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
           return cljs$cst$193$recur;
         }
         if (22 === m) {
-          var Tb = n = k;
-          Tb[2] = null;
-          Tb[1] = 23;
+          var Ub = n = k;
+          Ub[2] = null;
+          Ub[1] = 23;
           return cljs$cst$193$recur;
         }
         if (168 === m) {
@@ -108446,14 +108542,14 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
         }
         if (143 === m) {
           ma = k[20];
-          var ic = [cljs$cst$505$id, cljs$cst$786$label_key, cljs$cst$2112$icon, cljs$cst$1113$command], Wb = [cljs$cst$139$type, cljs$cst$1517$event], Ub = new cljs.core.PersistentVector(
+          var ic = [cljs$cst$505$id, cljs$cst$786$label_key, cljs$cst$2112$icon, cljs$cst$1113$command], Wb = [cljs$cst$139$type, cljs$cst$1517$event], Vb = new cljs.core.PersistentVector(
             null,
             2,
             5,
             cljs.core.PersistentVector.EMPTY_NODE,
             [cljs$cst$2651$social_SLASH_remove_relationship, ma],
             null
-          ), mc = cljs.core.PersistentHashMap.fromArrays(Wb, [cljs$cst$2248$dispatch, Ub]), fc = cljs.core.PersistentHashMap.fromArrays(ic, ["cancel-friend", cljs$cst$2653$navigation_DOT_room_list_DOT_social_SLASH_cancel, cljs$cst$2251$leave, mc]), kc = n = k;
+          ), mc = cljs.core.PersistentHashMap.fromArrays(Wb, [cljs$cst$2248$dispatch, Vb]), fc = cljs.core.PersistentHashMap.fromArrays(ic, ["cancel-friend", cljs$cst$2653$navigation_DOT_room_list_DOT_social_SLASH_cancel, cljs$cst$2251$leave, mc]), kc = n = k;
           kc[2] = fc;
           kc[1] = 140;
           return cljs$cst$193$recur;
@@ -108506,9 +108602,9 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
           return cljs$cst$193$recur;
         }
         if (100 === m) {
-          var tc = k[2], vc = n = k;
-          vc[2] = tc;
-          vc[1] = 97;
+          var tc = k[2], uc = n = k;
+          uc[2] = tc;
+          uc[1] = 97;
           return cljs$cst$193$recur;
         }
         if (131 === m) {
@@ -108538,7 +108634,7 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
           return cljs$cst$193$recur;
         }
         if (29 === m) {
-          Rb = k[34];
+          Sb = k[34];
           var Lc = k[2], Bc = null == Lc;
           k[34] = Lc;
           n = k;
@@ -108617,11 +108713,11 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
           return cljs$cst$193$recur;
         }
         if (166 === m) {
-          Sb = k[39];
+          Tb = k[39];
           var ub = k[2];
           k[41] = ub;
           n = k;
-          cljs.core.truth_(Sb) ? n[1] = 167 : n[1] = 168;
+          cljs.core.truth_(Tb) ? n[1] = 167 : n[1] = 168;
           return cljs$cst$193$recur;
         }
         if (34 === m) {
@@ -108712,7 +108808,7 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
         }
         if (142 === m) {
           ma = k[20];
-          var pd = [cljs$cst$505$id, cljs$cst$786$label_key, cljs$cst$2112$icon, cljs$cst$1113$command], dd = [cljs$cst$139$type, cljs$cst$1517$event], Vb = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2659$social_SLASH_accept_friend_request, ma], null), Kd = cljs.core.PersistentHashMap.fromArrays(dd, [cljs$cst$2248$dispatch, Vb]), qd = cljs.core.PersistentHashMap.fromArrays(pd, [
+          var pd = [cljs$cst$505$id, cljs$cst$786$label_key, cljs$cst$2112$icon, cljs$cst$1113$command], dd = [cljs$cst$139$type, cljs$cst$1517$event], Rb = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2659$social_SLASH_accept_friend_request, ma], null), Kd = cljs.core.PersistentHashMap.fromArrays(dd, [cljs$cst$2248$dispatch, Rb]), qd = cljs.core.PersistentHashMap.fromArrays(pd, [
             "accept-friend",
             cljs$cst$2660$navigation_DOT_room_list_DOT_social_SLASH_incoming_request,
             cljs$cst$2254$check,
@@ -108767,7 +108863,7 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
         if (68 === m) {
           u = k[8];
           q = k[7];
-          var Wd = cljs.core.deref(paradise.engine.discord.state._BANG_guild_members), be = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [u, q], null), Xd = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(Wd, be), Ld = n = k;
+          var Wd = cljs.core.deref(paradise.engine.discord.state._BANG_guild_members), ce = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [u, q], null), Xd = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(Wd, ce), Ld = n = k;
           Ld[2] = Xd;
           Ld[1] = 70;
           return cljs$cst$193$recur;
@@ -108782,7 +108878,7 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
           cljs.core.truth_(td) ? n[1] = 15 : n[1] = 16;
           return cljs$cst$193$recur;
         }
-        if (115 === m) return ad = k[42], Sb = cljs.core.boolean$(k[2]), k[39] = Sb, n = k, cljs.core.truth_(ad) ? n[1] = 125 : n[1] = 126, cljs$cst$193$recur;
+        if (115 === m) return ad = k[42], Tb = cljs.core.boolean$(k[2]), k[39] = Tb, n = k, cljs.core.truth_(ad) ? n[1] = 125 : n[1] = 126, cljs$cst$193$recur;
         if (9 === m) {
           var Md = k[45], Nd = n = k;
           Nd[2] = Md;
@@ -108809,8 +108905,8 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
           return cljs$cst$193$recur;
         }
         if (112 === m) {
-          var ce = k[2], Od = n = k;
-          Od[2] = ce;
+          var de = k[2], Od = n = k;
+          Od[2] = de;
           Od[1] = 109;
           return cljs$cst$193$recur;
         }
@@ -108844,9 +108940,9 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
         if (78 === m) return v = k[9], n = k, cljs.core.truth_(v) ? n[1] = 80 : n[1] = 81, cljs$cst$193$recur;
         if (132 === m) {
           ma = k[20];
-          var de = cljs.core.deref(paradise.engine.discord.state._BANG_relationships), ke = cljs.core.get.cljs$core$IFn$_invoke$arity$2(de, ma), ee = cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(ke), fe = n = k;
-          fe[2] = ee;
-          fe[1] = 133;
+          var ee = cljs.core.deref(paradise.engine.discord.state._BANG_relationships), ke = cljs.core.get.cljs$core$IFn$_invoke$arity$2(ee, ma), fe = cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(ke), ge = n = k;
+          ge[2] = fe;
+          ge[1] = 133;
           return cljs$cst$193$recur;
         }
         if (26 === m) return q = k[7], ib = k[2], k[38] = ib, n = k, cljs.core.truth_(q) ? n[1] = 33 : n[1] = 34, cljs$cst$193$recur;
@@ -108858,15 +108954,15 @@ paradise.engine.discord.members.handle_get_member_options = function(a2) {
           return cljs$cst$193$recur;
         }
         if (140 === m) {
-          var ge = k[2], J = n = k;
-          J[2] = ge;
+          var be = k[2], J = n = k;
+          J[2] = be;
           J[1] = 139;
           return cljs$cst$193$recur;
         }
         if (16 === m) {
           Qd = k[44];
-          var uc = cljs.core.str.cljs$core$IFn$_invoke$arity$1(Qd), fd = n = k;
-          fd[2] = uc;
+          var vc = cljs.core.str.cljs$core$IFn$_invoke$arity$1(Qd), fd = n = k;
+          fd[2] = vc;
           fd[1] = 17;
           return cljs$cst$193$recur;
         }
@@ -111103,7 +111199,7 @@ paradise.engine.discord.core.handle_bootstrap = function(a2) {
                 null
               );
             };
-          })(), oa = new cljs.core.Delay(Ua, null), za = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.core", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/core.cljs", 245, 11, cljs$cst$1917$p, cljs$cst$1828$auto, oa, null, 23, null, null, null), sa = [cljs$cst$109$status, cljs$cst$257$msg], ta = cljs.core.str.cljs$core$IFn$_invoke$arity$1(ia), Va = cljs.core.PersistentHashMap.fromArrays(sa, [cljs$cst$236$error, ta]);
+          })(), oa = new cljs.core.Delay(Ua, null), za = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.core", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/core.cljs", 245, 11, cljs$cst$1917$p, cljs$cst$1828$auto, oa, null, 8, null, null, null), sa = [cljs$cst$109$status, cljs$cst$257$msg], ta = cljs.core.str.cljs$core$IFn$_invoke$arity$1(ia), Va = cljs.core.PersistentHashMap.fromArrays(sa, [cljs$cst$236$error, ta]);
           f[22] = za;
           var ca = p = f;
           ca[2] = Va;
@@ -111275,12 +111371,12 @@ paradise.engine.discord.core.handle_bootstrap = function(a2) {
           la = cljs$cst$2814$homeserver_url.cljs$core$IFn$_invoke$arity$1(X);
           var Mb = cljs$cst$250$token.cljs$core$IFn$_invoke$arity$1(X);
           q = paradise.engine.discord.api.format_auth_header(Mb);
-          var Rb = cljs$cst$1941$device_id.cljs$core$IFn$_invoke$arity$1(X);
+          var Sb = cljs$cst$1941$device_id.cljs$core$IFn$_invoke$arity$1(X);
           f[28] = la;
           f[8] = q;
-          f[34] = Rb;
+          f[34] = Sb;
           p = f;
-          cljs.core.truth_(Rb) ? p[1] = 31 : p[1] = 32;
+          cljs.core.truth_(Sb) ? p[1] = 31 : p[1] = 32;
           return cljs$cst$193$recur;
         }
         if (44 === k) {
@@ -111315,9 +111411,9 @@ paradise.engine.discord.core.handle_bootstrap = function(a2) {
           return cljs$cst$193$recur;
         }
         if (51 === k) {
-          var ib = f[40], Sb = p = f;
-          Sb[2] = ib;
-          Sb[1] = 52;
+          var ib = f[40], Tb = p = f;
+          Tb[2] = ib;
+          Tb[1] = 52;
           return cljs$cst$193$recur;
         }
         if (25 === k) {
@@ -111371,9 +111467,9 @@ paradise.engine.discord.core.handle_bootstrap = function(a2) {
         }
         if (2 === k) {
           f[4] = cljs.core.cons(5, f[4]);
-          var Yb = paradise.engine.discord.gateway.disconnect_gateway_BANG_(), Tb = paradise.engine.discord.state.reset_runtime_state_BANG_(), $b = paradise.engine.discord.core.load_hydrated_sessions(), hc = cljs.core.async.interop.p__GT_c($b);
+          var Yb = paradise.engine.discord.gateway.disconnect_gateway_BANG_(), Ub = paradise.engine.discord.state.reset_runtime_state_BANG_(), $b = paradise.engine.discord.core.load_hydrated_sessions(), hc = cljs.core.async.interop.p__GT_c($b);
           f[43] = Yb;
-          f[44] = Tb;
+          f[44] = Ub;
           p = f;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(p, 6, hc);
         }
@@ -111401,8 +111497,8 @@ paradise.engine.discord.core.handle_bootstrap = function(a2) {
           );
         }
         if (82 === k) {
-          var Ub = f[45];
-          throw Ub;
+          var Vb = f[45];
+          throw Vb;
         }
         if (76 === k) {
           var mc = p = f;
@@ -111447,9 +111543,9 @@ paradise.engine.discord.core.handle_bootstrap = function(a2) {
           return cljs$cst$193$recur;
         }
         if (83 === k) {
-          Ub = f[45];
+          Vb = f[45];
           var Xb = p = f;
-          Xb[2] = Ub;
+          Xb[2] = Vb;
           Xb[1] = 84;
           return cljs$cst$193$recur;
         }
@@ -111473,7 +111569,7 @@ paradise.engine.discord.core.handle_bootstrap = function(a2) {
         }
         if (53 === k) throw $a = f[26], $a;
         if (78 === k) {
-          Ub = f[45];
+          Vb = f[45];
           var qc = f[46], rc = f[2], sc = rc instanceof cljs.core.ExceptionInfo;
           f[45] = rc;
           f[46] = sc;
@@ -111489,7 +111585,7 @@ paradise.engine.discord.core.handle_bootstrap = function(a2) {
         }
         if (16 === k) {
           qa = f[33];
-          var vc = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), wc = cljs.core.get.cljs$core$IFn$_invoke$arity$2(qa, vc), xc = p = f;
+          var uc = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), wc = cljs.core.get.cljs$core$IFn$_invoke$arity$2(qa, uc), xc = p = f;
           xc[2] = wc;
           xc[1] = 18;
           return cljs$cst$193$recur;
@@ -111501,8 +111597,8 @@ paradise.engine.discord.core.handle_bootstrap = function(a2) {
           return cljs$cst$193$recur;
         }
         if (79 === k) {
-          Ub = f[45];
-          var pc = cljs.core.ex_data(Ub), Ac = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(pc), Lc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Ac, cljs$cst$237$promise_error), Bc = p = f;
+          Vb = f[45];
+          var pc = cljs.core.ex_data(Vb), Ac = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(pc), Lc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Ac, cljs$cst$237$promise_error), Bc = p = f;
           Bc[2] = Lc;
           Bc[1] = 81;
           return cljs$cst$193$recur;
@@ -111900,7 +111996,7 @@ paradise.engine.discord.core.handle_login = function(a2) {
             };
           })();
           g = new cljs.core.Delay(g, null);
-          e = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.core", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/core.cljs", 403, 11, cljs$cst$1917$p, cljs$cst$1828$auto, g, null, 24, null, null, null);
+          e = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.core", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/core.cljs", 403, 11, cljs$cst$1917$p, cljs$cst$1828$auto, g, null, 9, null, null, null);
           g = cljs.core.ex_cause(k);
           l[10] = k;
           l[12] = e;
@@ -112317,10 +112413,10 @@ paradise.engine.discord.core.handle_login_action = function(a2) {
           return cljs.core.async.impl.ioc_helpers.return_chan(r, Mb);
         }
         if (12 === f) {
-          var Rb = e[2];
+          var Sb = e[2];
           e[4] = cljs.core.rest(e[4]);
           var Jb = r = e;
-          Jb[2] = Rb;
+          Jb[2] = Sb;
           Jb[1] = 3;
           return cljs$cst$193$recur;
         }
@@ -112377,9 +112473,9 @@ paradise.engine.discord.core.handle_login_action = function(a2) {
         }
         if (76 === f) {
           fb = e[23];
-          var Sb = r = e;
-          Sb[2] = fb;
-          Sb[1] = 78;
+          var Tb = r = e;
+          Tb[2] = fb;
+          Tb[1] = 78;
           return cljs$cst$193$recur;
         }
         if (19 === f) {
@@ -112425,8 +112521,8 @@ paradise.engine.discord.core.handle_login_action = function(a2) {
           return cljs$cst$193$recur;
         }
         if (83 === f) {
-          var Tb = e[38];
-          throw Tb;
+          var Ub = e[38];
+          throw Ub;
         }
         if (14 === f) {
           La = e[29];
@@ -112447,9 +112543,9 @@ paradise.engine.discord.core.handle_login_action = function(a2) {
         }
         if (53 === f) {
           pa = e[28];
-          var ac = cljs.core.ex_data(pa), ic = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(ac), Wb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(ic, cljs$cst$237$promise_error), Ub = r = e;
-          Ub[2] = Wb;
-          Ub[1] = 55;
+          var ac = cljs.core.ex_data(pa), ic = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(ac), Wb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(ic, cljs$cst$237$promise_error), Vb = r = e;
+          Vb[2] = Wb;
+          Vb[1] = 55;
           return cljs$cst$193$recur;
         }
         if (78 === f) {
@@ -112492,7 +112588,7 @@ paradise.engine.discord.core.handle_login_action = function(a2) {
           return cljs$cst$193$recur;
         }
         if (79 === f) {
-          Tb = e[38];
+          Ub = e[38];
           qc = e[41];
           var sc = e[2], tc = sc instanceof cljs.core.ExceptionInfo;
           e[38] = sc;
@@ -112504,8 +112600,8 @@ paradise.engine.discord.core.handle_login_action = function(a2) {
         if (38 === f) {
           Wa = e[18];
           Ra = e[27];
-          var vc = e[2], wc = vc instanceof cljs.core.ExceptionInfo;
-          e[18] = vc;
+          var uc = e[2], wc = uc instanceof cljs.core.ExceptionInfo;
+          e[18] = uc;
           e[27] = wc;
           r = e;
           cljs.core.truth_(wc) ? r[1] = 39 : r[1] = 40;
@@ -112558,8 +112654,8 @@ paradise.engine.discord.core.handle_login_action = function(a2) {
         }
         if (42 === f) throw Wa = e[18], Wa;
         if (80 === f) {
-          Tb = e[38];
-          var Gc = cljs.core.ex_data(Tb), Pc = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Gc), Nc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Pc, cljs$cst$237$promise_error), yc = r = e;
+          Ub = e[38];
+          var Gc = cljs.core.ex_data(Ub), Pc = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Gc), Nc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Pc, cljs$cst$237$promise_error), yc = r = e;
           yc[2] = Nc;
           yc[1] = 82;
           return cljs$cst$193$recur;
@@ -112592,9 +112688,9 @@ paradise.engine.discord.core.handle_login_action = function(a2) {
         }
         if (49 === f) throw fa = e[19], fa;
         if (84 === f) {
-          Tb = e[38];
+          Ub = e[38];
           var Kc = r = e;
-          Kc[2] = Tb;
+          Kc[2] = Ub;
           Kc[1] = 85;
           return cljs$cst$193$recur;
         }
@@ -112738,7 +112834,7 @@ paradise.engine.discord.core.handle_start_sync = function(a2) {
             };
           })();
           g = new cljs.core.Delay(g, null);
-          g = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.core", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/core.cljs", 485, 11, cljs$cst$1917$p, cljs$cst$1828$auto, g, null, 25, null, null, null);
+          g = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.discord.core", "file:/workspace/Code/Discord-Engine/src/paradise/engine/discord/core.cljs", 485, 11, cljs$cst$1917$p, cljs$cst$1828$auto, g, null, 10, null, null, null);
           var f = [
             cljs$cst$109$status,
             cljs$cst$257$msg
@@ -113160,9 +113256,9 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
           }
           if (50 === k) {
             ea = f[38];
-            var Lb = cljs.core.ex_data(ea), Pb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Lb), Mb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Pb, cljs$cst$237$promise_error), Rb = p = f;
-            Rb[2] = Mb;
-            Rb[1] = 52;
+            var Lb = cljs.core.ex_data(ea), Pb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Lb), Mb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Pb, cljs$cst$237$promise_error), Sb = p = f;
+            Sb[2] = Mb;
+            Sb[1] = 52;
             return cljs$cst$193$recur;
           }
           if (116 === k) {
@@ -113188,8 +113284,8 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
             return cljs$cst$193$recur;
           }
           if (21 === k) {
-            var Db = f[49], ib = f[50], Sb = f[2], jb = Sb instanceof cljs.core.ExceptionInfo;
-            f[49] = Sb;
+            var Db = f[49], ib = f[50], Tb = f[2], jb = Tb instanceof cljs.core.ExceptionInfo;
+            f[49] = Tb;
             f[50] = jb;
             p = f;
             cljs.core.truth_(jb) ? p[1] = 22 : p[1] = 23;
@@ -113204,8 +113300,8 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
           }
           if (113 === k) {
             Ha = f[30];
-            var Yb = f[53], Tb = f[2], $b = cljs$cst$2451$banner_color.cljs$core$IFn$_invoke$arity$1(Ha);
-            f[54] = Tb;
+            var Yb = f[53], Ub = f[2], $b = cljs$cst$2451$banner_color.cljs$core$IFn$_invoke$arity$1(Ha);
+            f[54] = Ub;
             f[53] = $b;
             p = f;
             cljs.core.truth_($b) ? p[1] = 117 : p[1] = 118;
@@ -113237,8 +113333,8 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
             return cljs$cst$193$recur;
           }
           if (129 === k) {
-            var Ub = f[55], mc = p = f;
-            mc[2] = Ub;
+            var Vb = f[55], mc = p = f;
+            mc[2] = Vb;
             mc[1] = 131;
             return cljs$cst$193$recur;
           }
@@ -113296,8 +113392,8 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
           }
           if (90 === k) {
             ta = f[27];
-            var vc = cljs$cst$878$avatar.cljs$core$IFn$_invoke$arity$1(ta), wc = p = f;
-            wc[2] = vc;
+            var uc = cljs$cst$878$avatar.cljs$core$IFn$_invoke$arity$1(ta), wc = p = f;
+            wc[2] = uc;
             wc[1] = 92;
             return cljs$cst$193$recur;
           }
@@ -113488,9 +113584,9 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
           if (125 === k) {
             Sa = f[44];
             Ha = f[30];
-            Ub = f[55];
-            var Vb = paradise.engine.discord.api.accent_color__GT_hex(Sa, f[2]), Kd = cljs$cst$1053$bio.cljs$core$IFn$_invoke$arity$1(Ha);
-            f[68] = Vb;
+            Vb = f[55];
+            var Rb = paradise.engine.discord.api.accent_color__GT_hex(Sa, f[2]), Kd = cljs$cst$1053$bio.cljs$core$IFn$_invoke$arity$1(Ha);
+            f[68] = Rb;
             f[55] = Kd;
             p = f;
             cljs.core.truth_(Kd) ? p[1] = 129 : p[1] = 130;
@@ -113531,13 +113627,13 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
             fa = f[33];
             cd = f[67];
             var Bd = f[71];
-            Vb = f[68];
-            Tb = f[54];
+            Rb = f[68];
+            Ub = f[54];
             Ac = f[60];
             pc = f[59];
             var sd = cljs.core.PersistentHashMap.fromArrays(
               Ac,
-              [Bc, xd, Ga, ma, Z, oc, fa, cd, f[2], Bd, Vb, Tb]
+              [Bc, xd, Ga, ma, Z, oc, fa, cd, f[2], Bd, Rb, Ub]
             ), ud = cljs.core.PersistentHashMap.fromArrays(pc, [cljs$cst$260$success, sd]), Ed = p = f;
             Ed[2] = ud;
             Ed[1] = 74;
@@ -113549,11 +113645,11 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
             f[4] = cljs.core.cons(5, f[4]);
             var Wd = cljs$cst$844$user_id.cljs$core$IFn$_invoke$arity$1(d);
             rb = cljs$cst$974$room_id.cljs$core$IFn$_invoke$arity$1(d);
-            var be = cljs.core.deref(paradise.engine.discord.state._BANG_session), Xd = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [
+            var ce = cljs.core.deref(paradise.engine.discord.state._BANG_session), Xd = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [
               cljs$cst$1954$user,
               cljs$cst$505$id
             ], null);
-            F = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(be, Xd);
+            F = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(ce, Xd);
             var Ld = null == Wd;
             f[10] = Wd;
             f[51] = rb;
@@ -113622,9 +113718,9 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
           }
           if (97 === k) return m = f[7], p = f, cljs.core.truth_(m) ? p[1] = 99 : p[1] = 100, cljs$cst$193$recur;
           if (19 === k) {
-            var Vd = paradise.engine.discord.core.fetch_me_user_BANG_(), ce = cljs.core.async.interop.p__GT_c(Vd);
+            var Vd = paradise.engine.discord.core.fetch_me_user_BANG_(), de = cljs.core.async.interop.p__GT_c(Vd);
             p = f;
-            return cljs.core.async.impl.ioc_helpers.take_BANG_(p, 21, ce);
+            return cljs.core.async.impl.ioc_helpers.take_BANG_(p, 21, de);
           }
           if (57 === k) {
             fa = f[33];
@@ -113653,23 +113749,23 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
           }
           if (115 === k) {
             m = f[7];
-            var Pd = cljs$cst$1168$banner.cljs$core$IFn$_invoke$arity$1(m), de = p = f;
-            de[2] = Pd;
-            de[1] = 116;
+            var Pd = cljs$cst$1168$banner.cljs$core$IFn$_invoke$arity$1(m), ee = p = f;
+            ee[2] = Pd;
+            ee[1] = 116;
             return cljs$cst$193$recur;
           }
           if (9 === k) {
             Da = f[48];
-            var ke = cljs.core.deref(paradise.engine.discord.state._BANG_session), ee = cljs$cst$1954$user.cljs$core$IFn$_invoke$arity$1(ke);
-            f[48] = ee;
+            var ke = cljs.core.deref(paradise.engine.discord.state._BANG_session), fe = cljs$cst$1954$user.cljs$core$IFn$_invoke$arity$1(ke);
+            f[48] = fe;
             p = f;
-            cljs.core.truth_(ee) ? p[1] = 12 : p[1] = 13;
+            cljs.core.truth_(fe) ? p[1] = 12 : p[1] = 13;
             return cljs$cst$193$recur;
           }
           if (145 === k) {
             m = f[7];
-            var fe = cljs$cst$1054$pronouns.cljs$core$IFn$_invoke$arity$1(m), ae = p = f;
-            ae[2] = fe;
+            var ge = cljs$cst$1054$pronouns.cljs$core$IFn$_invoke$arity$1(m), ae = p = f;
+            ae[2] = ge;
             ae[1] = 146;
             return cljs$cst$193$recur;
           }
@@ -113677,17 +113773,17 @@ paradise.engine.discord.core.handle_fetch_profile = (function() {
             f[4] = cljs.core.rest(f[4]);
             p = f;
             p[5] = p[2];
-            var ge = p;
-            ge[1] = 4;
-            ge[5] = null;
+            var be = p;
+            be[1] = 4;
+            be[5] = null;
             return cljs$cst$193$recur;
           }
           if (112 === k) {
             ca = f[29];
-            var J = f[73], uc = cljs$cst$1168$banner.cljs$core$IFn$_invoke$arity$1(ca);
-            f[73] = uc;
+            var J = f[73], vc = cljs$cst$1168$banner.cljs$core$IFn$_invoke$arity$1(ca);
+            f[73] = vc;
             p = f;
-            cljs.core.truth_(uc) ? p[1] = 114 : p[1] = 115;
+            cljs.core.truth_(vc) ? p[1] = 114 : p[1] = 115;
             return cljs$cst$193$recur;
           }
           if (83 === k) {
@@ -114359,7 +114455,7 @@ paradise.engine.discord.core.handle_update_profile = function(a2) {
             cljs$cst$1828$auto,
             xa,
             null,
-            26,
+            11,
             null,
             null,
             null
@@ -114565,9 +114661,9 @@ paradise.engine.discord.core.handle_update_profile = function(a2) {
           return cljs$cst$193$recur;
         }
         if (3 === x) {
-          var Rb = t[2];
+          var Sb = t[2];
           w = t;
-          return cljs.core.async.impl.ioc_helpers.return_chan(w, Rb);
+          return cljs.core.async.impl.ioc_helpers.return_chan(w, Sb);
         }
         if (12 === x) {
           var Jb = t[35], Gb = w = t;
@@ -114602,7 +114698,7 @@ paradise.engine.discord.core.handle_update_profile = function(a2) {
         if (35 === x) return xb = t[2], t[31] = xb, w = t, cljs.core.truth_(p) ? w[1] = 39 : w[1] = 40, cljs$cst$193$recur;
         if (82 === x) {
           O = t[11];
-          var Sb = cljs.core.ex_data(O), jb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Sb), rb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(jb, cljs$cst$237$promise_error), Hb = w = t;
+          var Tb = cljs.core.ex_data(O), jb = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(Tb), rb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(jb, cljs$cst$237$promise_error), Hb = w = t;
           Hb[2] = rb;
           Hb[1] = 84;
           return cljs$cst$193$recur;
@@ -114627,9 +114723,9 @@ paradise.engine.discord.core.handle_update_profile = function(a2) {
           return cljs.core.async.impl.ioc_helpers.take_BANG_(w, 65, Yb);
         }
         if (68 === x) {
-          var Tb = t[2];
+          var Ub = t[2];
           w = t;
-          cljs.core.truth_(Tb) ? w[1] = 69 : w[1] = 70;
+          cljs.core.truth_(Ub) ? w[1] = 69 : w[1] = 70;
           return cljs$cst$193$recur;
         }
         if (11 === x) return Ja = t[2], t[23] = Ja, w = t, cljs.core.truth_(h) ? w[1] = 15 : w[1] = 16, cljs$cst$193$recur;
@@ -114649,8 +114745,8 @@ paradise.engine.discord.core.handle_update_profile = function(a2) {
         }
         if (14 === x) {
           Nb = t[36];
-          var ac = cljs.core.str.cljs$core$IFn$_invoke$arity$1(t[2]), ic = clojure.string.trim(ac), Wb = cljs.core.not_empty(ic), Ub = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(Nb, cljs$cst$2012$global_name, Wb), mc = w = t;
-          mc[2] = Ub;
+          var ac = cljs.core.str.cljs$core$IFn$_invoke$arity$1(t[2]), ic = clojure.string.trim(ac), Wb = cljs.core.not_empty(ic), Vb = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(Nb, cljs$cst$2012$global_name, Wb), mc = w = t;
+          mc[2] = Vb;
           mc[1] = 11;
           return cljs$cst$193$recur;
         }
@@ -114728,8 +114824,8 @@ paradise.engine.discord.core.handle_update_profile = function(a2) {
           return cljs$cst$193$recur;
         }
         if (87 === x) {
-          var vc = t[2], wc = w = t;
-          wc[2] = vc;
+          var uc = t[2], wc = w = t;
+          wc[2] = uc;
           wc[1] = 77;
           return cljs$cst$193$recur;
         }
@@ -115063,7 +115159,7 @@ paradise.engine.discord.core.handle_logout_client = function(a2) {
             cljs$cst$1828$auto,
             e,
             null,
-            27,
+            12,
             null,
             null,
             null
