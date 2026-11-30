@@ -23,12 +23,15 @@
  :engine-config
  {:login
   {:requires-proxy true
+   :modes
+   [{:id :credentials :label "Password"}
+    {:id :token :label "Token" :username-hint "discord-token"}]
    :fields
    [{:id :homeserver   :label "Server URL"                     :type :hidden   :default "https://discord.com"}
-    {:id :username     :label "Email or Phone"                 :type :text}
-    {:id :password     :label "Password"                       :type :password}
-    {:id :mfa-code     :label "2FA / Backup Code (if enabled)" :type :text}
-    {:id :token        :label "Token (Optional Direct Login)"  :type :password}
+    {:id :username     :label "Email or Phone"                 :type :text     :mode :credentials :autocomplete "username" :input-mode "email"}
+    {:id :password     :label "Password"                       :type :password :mode :credentials :autocomplete "current-password"}
+    {:id :mfa-code     :label "2FA / Backup Code (if enabled)" :type :text     :mode :credentials :autocomplete "one-time-code" :input-mode "numeric"}
+    {:id :token        :label "Token"                          :type :password :mode :token :autocomplete "current-password"}
     {:id :qr-login     :label "Log in with QR Code"            :type :action   :action-id :qr-login :platforms [:desktop]}
     {:id :open-browser :label "Open Discord in Browser"        :type :action   :action-id :open-browser}]
    :register {:prompt    "Need an account? "
