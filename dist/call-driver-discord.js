@@ -4634,6 +4634,7 @@ var DiscordVoiceClient = class {
     this.localAudioTrack = null;
     this.localRawAudioTrack = null;
     this.localVideoTrack = null;
+    this.localRawVideoTrack = null;
     this.localScreenTrack = null;
     this.localScreenAudioTrack = null;
     this.audioSender = null;
@@ -4641,8 +4642,20 @@ var DiscordVoiceClient = class {
     this.audioEnabled = false;
     this.videoEnabled = false;
     this.screenEnabled = false;
+    this.selfDeaf = Boolean(this.cfg.selfDeaf || this.cfg["self-deaf"] || false);
+    this.pttMuted = false;
+    this.audioConstraints = Object.assign(
+      { echoCancellation: true, noiseSuppression: false, autoGainControl: true },
+      this.cfg.audioConstraints || {}
+    );
+    this.videoConstraints = this.cfg.videoConstraints || { width: 1280, height: 720, frameRate: 30 };
+    this.screenShareConstraints = this.cfg.screenShareConstraints || { width: 1920, height: 1080, frameRate: 30 };
+    this.statsTimer = null;
+    this._prevStatsBytes = 0;
+    this._prevStatsTs = 0;
     this.localSpeaking = false;
     this.audioProcessor = null;
+    this.videoProcessor = null;
     this.localVadTimer = null;
     this.localVadLastActive = 0;
     this.localAnalyser = null;
@@ -5190,6 +5203,7 @@ var DiscordVoiceClient = class {
           this.connected = true;
           this._emitParticipants();
           this._emitLocalMedia();
+          this._startStatsMonitor();
           if (this.bridge && typeof this.bridge.onConnected === "function") {
             this.bridge.onConnected();
           }
@@ -5372,13 +5386,18 @@ var DiscordVoiceClient = class {
       }
     }
     this.localVadTimer = setInterval(() => {
-      if (this.closed || !this.audioEnabled) return;
+      if (this.closed || !this.audioEnabled || this.pttMuted) return;
       let rms = 0;
       let gateOpen = true;
+      let procThresh = null;
       if (this.audioProcessor && typeof this.audioProcessor.getLevel === "function") {
         rms = Number(this.audioProcessor.getLevel() || 0);
         if (typeof this.audioProcessor.isGateOpen === "function") {
           gateOpen = Boolean(this.audioProcessor.isGateOpen());
+        }
+        if (typeof this.audioProcessor.getThreshold === "function") {
+          const t = Number(this.audioProcessor.getThreshold());
+          if (Number.isFinite(t) && t > 0) procThresh = t;
         }
       } else if (this.localAnalyser && this.localAnalyserSamples) {
         this.localAnalyser.getFloatTimeDomainData(this.localAnalyserSamples);
@@ -5390,8 +5409,8 @@ var DiscordVoiceClient = class {
         rms = Math.sqrt(sum / this.localAnalyserSamples.length);
       }
       const now = performance.now();
-      const openThresh = 0.022;
-      const closeThresh = 0.014;
+      const openThresh = procThresh != null ? Math.max(2e-3, procThresh) : 0.018;
+      const closeThresh = openThresh * 0.65;
       const hangoverMs = 220;
       let speaking = false;
       if (gateOpen && rms >= openThresh) {
@@ -5416,14 +5435,116 @@ var DiscordVoiceClient = class {
       }
     }, 60);
   }
+  _startStatsMonitor() {
+    this._stopStatsMonitor();
+    if (!this.bridge || typeof this.bridge.onCallStats !== "function") return;
+    this.statsTimer = setInterval(async () => {
+      if (this.closed || !this.pc || typeof this.pc.getStats !== "function") return;
+      try {
+        const stats = await this.pc.getStats();
+        let rttMs = null;
+        let codec = null;
+        let totalBytes = 0;
+        let codecId = null;
+        const codecs = /* @__PURE__ */ new Map();
+        stats.forEach((report) => {
+          if (report.type === "codec" && report.mimeType) {
+            codecs.set(report.id, report.mimeType.replace(/^(audio|video)\//i, ""));
+          } else if (report.type === "candidate-pair" && report.state === "succeeded") {
+            if (typeof report.currentRoundTripTime === "number") {
+              rttMs = Math.round(report.currentRoundTripTime * 1e3);
+            }
+          } else if (report.type === "outbound-rtp") {
+            if (typeof report.bytesSent === "number") totalBytes += report.bytesSent;
+            if (!codecId && report.codecId) codecId = report.codecId;
+          } else if (report.type === "inbound-rtp") {
+            if (typeof report.bytesReceived === "number") totalBytes += report.bytesReceived;
+            if (!codecId && report.codecId) codecId = report.codecId;
+          }
+        });
+        if (codecId && codecs.has(codecId)) codec = codecs.get(codecId);
+        const now = performance.now();
+        let bitrateKbps = null;
+        if (this._prevStatsTs > 0 && now > this._prevStatsTs && totalBytes >= this._prevStatsBytes) {
+          const dtSec = (now - this._prevStatsTs) / 1e3;
+          bitrateKbps = Math.round((totalBytes - this._prevStatsBytes) * 8 / (dtSec * 1e3));
+        }
+        this._prevStatsBytes = totalBytes;
+        this._prevStatsTs = now;
+        if (rttMs != null || codec != null || bitrateKbps != null) {
+          this.bridge.onCallStats({
+            "rtt-ms": rttMs,
+            codec: codec || "opus",
+            "bitrate-kbps": bitrateKbps
+          });
+        }
+      } catch (_) {
+      }
+    }, 3e3);
+  }
+  _stopStatsMonitor() {
+    if (this.statsTimer) {
+      clearInterval(this.statsTimer);
+      this.statsTimer = null;
+    }
+    this._prevStatsBytes = 0;
+    this._prevStatsTs = 0;
+  }
+  async applyAudioConstraints(opts) {
+    if (!opts || typeof opts !== "object") return false;
+    this.audioConstraints = Object.assign({}, this.audioConstraints, opts);
+    if (this.localRawAudioTrack && typeof this.localRawAudioTrack.applyConstraints === "function") {
+      try {
+        await this.localRawAudioTrack.applyConstraints({
+          echoCancellation: Boolean(this.audioConstraints.echoCancellation),
+          noiseSuppression: Boolean(this.audioConstraints.noiseSuppression),
+          autoGainControl: Boolean(this.audioConstraints.autoGainControl)
+        });
+        return true;
+      } catch (_) {
+        return false;
+      }
+    }
+    return false;
+  }
+  setDeafened(deaf) {
+    this.selfDeaf = Boolean(deaf);
+  }
+  setPttMuted(muted) {
+    const isMuted = Boolean(muted);
+    this.pttMuted = isMuted;
+    const trackEnabled = Boolean(this.audioEnabled && !isMuted);
+    if (this.localRawAudioTrack) this.localRawAudioTrack.enabled = trackEnabled;
+    if (this.localAudioTrack) this.localAudioTrack.enabled = trackEnabled;
+    if (isMuted && this.localSpeaking) {
+      this.localSpeaking = false;
+      this._emitParticipants();
+      if (this.localAudioSsrc > 0) {
+        this._sendJson(OP_SPEAKING, {
+          speaking: 0,
+          delay: 0,
+          ssrc: this.localAudioSsrc >>> 0
+        });
+      }
+    } else if (!isMuted && this.audioEnabled && this.localAudioSsrc > 0) {
+      this.localSpeaking = true;
+      this._emitParticipants();
+      this._sendJson(OP_SPEAKING, {
+        speaking: 1,
+        delay: 0,
+        ssrc: this.localAudioSsrc >>> 0
+      });
+    }
+  }
   async setMicrophoneEnabled(enabled) {
     const on = Boolean(enabled);
     if (on) {
+      this.selfDeaf = false;
       if (!this.localRawAudioTrack || this.localRawAudioTrack.readyState !== "live") {
         const constraints = {
-          echoCancellation: true,
-          noiseSuppression: false,
-          autoGainControl: true,
+          echoCancellation: Boolean(this.audioConstraints.echoCancellation),
+          noiseSuppression: Boolean(this.audioConstraints.noiseSuppression),
+          autoGainControl: Boolean(this.audioConstraints.autoGainControl),
           channelCount: 1,
           sampleRate: 48e3
         };
@@ -5457,8 +5578,9 @@ var DiscordVoiceClient = class {
           }
         }
       }
-      if (this.localRawAudioTrack) this.localRawAudioTrack.enabled = true;
-      if (this.localAudioTrack) this.localAudioTrack.enabled = true;
+      const allowAudio = !this.pttMuted;
+      if (this.localRawAudioTrack) this.localRawAudioTrack.enabled = allowAudio;
+      if (this.localAudioTrack) this.localAudioTrack.enabled = allowAudio;
       if (this.audioSender && this.localAudioTrack) {
         await this.audioSender.replaceTrack(this.localAudioTrack);
       }
@@ -5477,37 +5599,100 @@ var DiscordVoiceClient = class {
     this._emitSignalOut({
       type: "voice-state",
       "self-mute": !this.audioEnabled,
-      "self-deaf": false,
+      "self-deaf": Boolean(this.selfDeaf),
       "self-video": this.videoEnabled
     });
     this._emitLocalMedia();
     this._emitParticipants();
   }
+  async refreshVideoProcessor() {
+    if (!this.videoEnabled || !this.localRawVideoTrack) return false;
+    let vproc = this.videoProcessor;
+    if (!vproc && this.bridge && typeof this.bridge.getVideoProcessor === "function") {
+      try {
+        vproc = this.bridge.getVideoProcessor();
+        if (vproc && typeof vproc.init === "function") {
+          await vproc.init({ track: this.localRawVideoTrack, kind: "video" });
+          this.videoProcessor = vproc;
+        }
+      } catch (_) {
+        vproc = null;
+      }
+    }
+    const nextTrack = vproc && vproc.processedTrack && vproc.processedTrack.readyState === "live" ? vproc.processedTrack : this.localRawVideoTrack;
+    if (nextTrack && nextTrack !== this.localVideoTrack) {
+      this.localVideoTrack = nextTrack;
+      if (this.videoSender && !this.screenEnabled) {
+        await this.videoSender.replaceTrack(nextTrack);
+      }
+      this._emitParticipants();
+    }
+    return true;
+  }
   async setCameraEnabled(enabled) {
     const on = Boolean(enabled);
     if (on) {
-      const videoConstraints = { width: { ideal: 1280 }, height: { ideal: 720 }, frameRate: { ideal: 30 } };
+      const vc = this.videoConstraints || {};
+      const videoConstraints = {
+        width: { ideal: Number(vc.width) || 1280 },
+        height: { ideal: Number(vc.height) || 720 },
+        frameRate: { ideal: Number(vc.frameRate) || 30 }
+      };
       if (this.selectedVideoDeviceId && this.selectedVideoDeviceId !== "default") {
         videoConstraints.deviceId = { exact: this.selectedVideoDeviceId };
       }
       const stream = await navigator.mediaDevices.getUserMedia({ video: videoConstraints });
-      const track = stream.getVideoTracks()[0] || null;
-      if (this.localVideoTrack && this.localVideoTrack !== track) {
-        this.localVideoTrack.stop();
+      const rawTrack = stream.getVideoTracks()[0] || null;
+      if (this.localRawVideoTrack && this.localRawVideoTrack !== rawTrack) {
+        this.localRawVideoTrack.stop();
       }
-      this.localVideoTrack = track;
-      this.videoEnabled = Boolean(track);
-      if (this.videoSender && track) {
-        await this.videoSender.replaceTrack(track);
+      this.localRawVideoTrack = rawTrack;
+      let outTrack = rawTrack;
+      if (rawTrack && this.bridge && typeof this.bridge.getVideoProcessor === "function") {
+        try {
+          const vproc = this.bridge.getVideoProcessor();
+          if (vproc && typeof vproc.init === "function") {
+            await vproc.init({ track: rawTrack, kind: "video" });
+            this.videoProcessor = vproc;
+            if (vproc.processedTrack && vproc.processedTrack.readyState === "live") {
+              outTrack = vproc.processedTrack;
+            }
+          }
+        } catch (_) {
+          this.videoProcessor = null;
+          outTrack = rawTrack;
+        }
+      }
+      this.localVideoTrack = outTrack;
+      this.videoEnabled = Boolean(outTrack);
+      if (this.videoSender && outTrack && !this.screenEnabled) {
+        await this.videoSender.replaceTrack(outTrack);
       }
       await this._queueRenegotiation();
       this._announceLocalMediaState(true);
       setTimeout(() => this._syncLocalSsrcsFromStats(), 350);
     } else {
-      if (this.localVideoTrack) {
-        this.localVideoTrack.stop();
-        this.localVideoTrack = null;
+      if (this.videoProcessor && typeof this.videoProcessor.destroy === "function") {
+        try {
+          await this.videoProcessor.destroy();
+        } catch (_) {
+        }
       }
+      this.videoProcessor = null;
+      if (this.localVideoTrack && this.localVideoTrack !== this.localRawVideoTrack) {
+        try {
+          this.localVideoTrack.stop();
+        } catch (_) {
+        }
+      }
+      if (this.localRawVideoTrack) {
+        try {
+          this.localRawVideoTrack.stop();
+        } catch (_) {
+        }
+      }
+      this.localVideoTrack = null;
+      this.localRawVideoTrack = null;
       this.videoEnabled = false;
       if (this.videoSender && !this.screenEnabled) {
         await this.videoSender.replaceTrack(null);
@@ -5519,7 +5704,7 @@ var DiscordVoiceClient = class {
     this._emitSignalOut({
       type: "voice-state",
       "self-mute": !this.audioEnabled,
-      "self-deaf": false,
+      "self-deaf": Boolean(this.selfDeaf),
       "self-video": this.videoEnabled
     });
     this._emitLocalMedia();
@@ -5528,11 +5713,25 @@ var DiscordVoiceClient = class {
   async setScreenShareEnabled(enabled) {
     const on = Boolean(enabled);
     if (on) {
-      const stream = await navigator.mediaDevices.getDisplayMedia({ video: true, audio: false });
+      const ssc = this.screenShareConstraints || {};
+      const videoOpts = {};
+      if (ssc.width) videoOpts.width = { ideal: Number(ssc.width) };
+      if (ssc.height) videoOpts.height = { ideal: Number(ssc.height) };
+      if (ssc.frameRate) videoOpts.frameRate = { ideal: Number(ssc.frameRate) };
+      const videoArg = Object.keys(videoOpts).length > 0 ? videoOpts : true;
+      let stream;
+      try {
+        stream = await navigator.mediaDevices.getDisplayMedia({ video: videoArg, audio: true });
+      } catch (_) {
+        stream = await navigator.mediaDevices.getDisplayMedia({ video: videoArg, audio: false });
+      }
       const track = stream.getVideoTracks()[0] || null;
+      const audioTrack = stream.getAudioTracks()[0] || null;
       if (!track) return;
       if (this.localScreenTrack) this.localScreenTrack.stop();
+      if (this.localScreenAudioTrack) this.localScreenAudioTrack.stop();
       this.localScreenTrack = track;
+      this.localScreenAudioTrack = audioTrack;
       this.screenEnabled = true;
       track.onended = () => {
         this.setScreenShareEnabled(false).catch(() => {
@@ -5642,7 +5841,15 @@ var DiscordVoiceClient = class {
     this.closed = true;
     this.connected = false;
     this._stopLocalVadMonitor();
+    this._stopStatsMonitor();
     this.audioProcessor = null;
+    if (this.videoProcessor && typeof this.videoProcessor.destroy === "function") {
+      try {
+        this.videoProcessor.destroy();
+      } catch (_) {
+      }
+    }
+    this.videoProcessor = null;
     if (this.heartbeatTimer) {
       clearInterval(this.heartbeatTimer);
       this.heartbeatTimer = null;
@@ -5665,6 +5872,7 @@ var DiscordVoiceClient = class {
     for (const track of [
       this.localRawAudioTrack,
       this.localAudioTrack,
+      this.localRawVideoTrack,
       this.localVideoTrack,
       this.localScreenTrack,
       this.localScreenAudioTrack
@@ -5678,6 +5886,7 @@ var DiscordVoiceClient = class {
     }
     this.localRawAudioTrack = null;
     this.localAudioTrack = null;
+    this.localRawVideoTrack = null;
     this.localVideoTrack = null;
     this.localScreenTrack = null;
     this.localScreenAudioTrack = null;
@@ -32689,6 +32898,9 @@ paradise.engine.discord.call_driver = {};
 paradise.engine.discord.call_driver.createCallDriver = function(a2) {
   var b2 = createDiscordVoiceClient(a2), c2 = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(null);
   return {
+    setDeafened: function(d) {
+      return b2.setDeafened(cljs.core.boolean$(d));
+    },
     onEngineSignal: function(d) {
       b2.onEngineSignal(d);
       return promesa.core.resolved(null);
@@ -32699,21 +32911,24 @@ paradise.engine.discord.call_driver.createCallDriver = function(a2) {
     setCameraEnabled: function(d) {
       return b2.setCameraEnabled(cljs.core.boolean$(d));
     },
+    refreshVideoProcessor: function() {
+      return b2.refreshVideoProcessor();
+    },
     connect: function() {
-      return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(
-        b2.connect(),
-        function(d) {
-          var e = cljs.core.truth_(a2) ? a2.onError : a2;
-          cljs.core.truth_(e) && (e.cljs$core$IFn$_invoke$arity$2 ? e.cljs$core$IFn$_invoke$arity$2("connect", d) : e.call(null, "connect", d));
-          return promesa.core.rejected(d);
-        }
-      );
+      return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(b2.connect(), function(d) {
+        var e = cljs.core.truth_(a2) ? a2.onError : a2;
+        cljs.core.truth_(e) && (e.cljs$core$IFn$_invoke$arity$2 ? e.cljs$core$IFn$_invoke$arity$2("connect", d) : e.call(null, "connect", d));
+        return promesa.core.rejected(d);
+      });
     },
     setScreenShareEnabled: function(d) {
       return b2.setScreenShareEnabled(cljs.core.boolean$(d));
     },
     setDataListener: function(d) {
-      cljs.core.reset_BANG_(c2, d);
+      cljs.core.reset_BANG_(
+        c2,
+        d
+      );
       return null;
     },
     unpublishCustomStream: function(d) {
@@ -32721,6 +32936,9 @@ paradise.engine.discord.call_driver.createCallDriver = function(a2) {
     },
     switchDevice: function(d, e) {
       return b2.switchDevice(d, e);
+    },
+    setPttMuted: function(d) {
+      return b2.setPttMuted(cljs.core.boolean$(d));
     },
     injectCryptoMaterial: function(d) {
       return promesa.core.resolved(null);
@@ -32730,6 +32948,9 @@ paradise.engine.discord.call_driver.createCallDriver = function(a2) {
     },
     publishCustomStream: function(d, e, f) {
       return b2.publishCustomStream(d, e);
+    },
+    applyAudioConstraints: function(d) {
+      return b2.applyAudioConstraints(d);
     },
     publishData: function(d, e) {
       return promesa.core.resolved(null);

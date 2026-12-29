@@ -1,0 +1,1 @@
+{:id :discord-core-settings, :name "Discord Core Settings", :version "0.1.0", :description "Discord account details, MFA & logged-in devices, privacy & safety controls, connected accounts, and authorized OAuth2 apps.", :author "Paradise Chat", :path "plugin.edn"}

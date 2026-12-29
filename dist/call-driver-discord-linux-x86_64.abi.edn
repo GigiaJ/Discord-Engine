@@ -1,0 +1,41 @@
+{:abi-version 1
+ :target :lib-c
+ :imports []
+ :exports [{:clank-name paradise.engine.discord.call-driver-entry/clank-rtc-ext-start
+            :symbol-name "clank_rtc_ext_start"
+            :params [{:name "cfg_ptr", :tag i64, :abi :i64}
+                     {:name "cfg_len", :tag i32, :abi :i32}]
+            :ret-abi :i64
+            :fip? false}
+           {:clank-name paradise.engine.discord.call-driver-entry/clank-rtc-ext-cmd
+            :symbol-name "clank_rtc_ext_cmd"
+            :params [{:name "handle", :tag i64, :abi :i64}
+                     {:name "cmd_ptr", :tag i64, :abi :i64}
+                     {:name "cmd_len", :tag i32, :abi :i32}]
+            :ret-abi :i32
+            :fip? false}
+           {:clank-name paradise.engine.discord.call-driver-entry/clank-rtc-ext-poll-event
+            :symbol-name "clank_rtc_ext_poll_event"
+            :params [{:name "handle", :tag i64, :abi :i64}
+                     {:name "out_ptr", :tag i64, :abi :i64}
+                     {:name "out_cap", :tag i32, :abi :i32}]
+            :ret-abi :i32
+            :fip? false}
+           {:clank-name paradise.engine.discord.call-driver-entry/clank-rtc-ext-poll-video
+            :symbol-name "clank_rtc_ext_poll_video"
+            :params [{:name "_handle", :tag i64, :abi :i64}
+                     {:name "sid_ptr", :tag i64, :abi :i64}
+                     {:name "sid_len", :tag i32, :abi :i32}
+                     {:name "min_gen", :tag i64, :abi :i64}
+                     {:name "out_w_ptr", :tag i64, :abi :i64}
+                     {:name "out_h_ptr", :tag i64, :abi :i64}
+                     {:name "out_gen_ptr", :tag i64, :abi :i64}
+                     {:name "out_bgra_ptr", :tag i64, :abi :i64}
+                     {:name "out_cap", :tag i32, :abi :i32}]
+            :ret-abi :i32
+            :fip? false}
+           {:clank-name paradise.engine.discord.call-driver-entry/clank-rtc-ext-stop
+            :symbol-name "clank_rtc_ext_stop"
+            :params [{:name "handle", :tag i64, :abi :i64}]
+            :ret-abi :i32
+            :fip? false}]}

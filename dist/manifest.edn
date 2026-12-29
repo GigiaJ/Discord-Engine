@@ -7,6 +7,8 @@
  :deps-sym      paradise/discord-engine
  :config-key    "discord"
  :path          "/engine-discord.js"
+ :wasm          "/engine-discord.wasm"
+ :native        {:linux-x86_64 "/engine-discord-linux-x86_64.so"}
  :i18n          "./i18n-discord.edn"
  :shadow-module {:entries    [paradise.engine.discord.core]
                  :web-worker true
@@ -20,6 +22,9 @@
                   :to   "call-driver-discord.js"}
                  {:from "dist/call-encoder-discord.js"
                   :to   "call-encoder-discord.js"}]
+ :plugins       [{:id               :discord-core-settings
+                  :manifest         "./plugins/discord-core-settings/manifest.edn"
+                  :default-enabled? true}]
  :engine-config
  {:login
   {:requires-proxy true
@@ -33,7 +38,7 @@
     {:id :mfa-code     :label "2FA / Backup Code (if enabled)" :type :text     :mode :credentials :autocomplete "one-time-code" :input-mode "numeric"}
     {:id :token        :label "Token"                          :type :password :mode :token :autocomplete "current-password"}
     {:id :qr-login     :label "Log in with QR Code"            :type :action   :action-id :qr-login :platforms [:desktop]}
-    {:id :open-browser :label "Open Discord in Browser"        :type :action   :action-id :open-browser}]
+    {:id :open-browser :label "Sign in with Browser"           :type :action   :action-id :open-browser}]
    :register {:prompt    "Need an account? "
               :label     "Register"
               :action-id :register}}
